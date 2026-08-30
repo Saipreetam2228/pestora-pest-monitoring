@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pestora — AI-Powered Rice Pest Detection</title>
+<meta name="description" content="Pestora is a confidence-aware AI assistant for rice pest detection. It analyzes crop images with a MobileNetV2 model and clearly abstains when uncertain.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<a class="skip-link" href="#detect">Skip to detection tool</a>
+
+<!-- ============================= NAV ============================= -->
+<header class="site-nav">
+  <div class="site-nav__inner">
+    <a class="wordmark" href="#top">
+      <span class="wordmark__mark">Pestora</span>
+      <span class="wordmark__tag">Smart Agriculture Assistant</span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#detect">Detect</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#pests">Supported pests</a></li>
+        <li><a href="#model">Model</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-right">
+      <span class="engine-status" id="engineStatus" data-state="checking" role="status">
+        <span class="engine-status__dot"></span>
+        <span id="engineStatusText">Checking engine…</span>
+      </span>
+      <a class="btn btn--primary btn--sm" href="#detect">Analyze image</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============================= HERO ============================= -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="wrap hero__inner">
+      <div class="hero__copy">
+        <span class="eyebrow">Smart Agriculture Assistant</span>
+        <h1 id="hero-heading">Understand rice crop health with <em>confidence-aware</em> AI.</h1>
+        <p class="hero__lede">
+          Pestora analyzes rice crop images with a trained MobileNetV2 model and identifies
+          the pest most likely present — but only presents a diagnosis when it's genuinely
+          confident. When it isn't, it says so.
+        </p>
+        <div class="hero__ctas">
+          <a href="#detect" class="btn btn--primary">Analyze rice image</a>
+          <a href="#how-it-works" class="btn btn--ghost">How it works</a>
+        </div>
+        <div class="hero__facts">
+          <div><strong>12</strong>rice pest classes</div>
+          <div><strong>224×224</strong>input resolution</div>
+          <div><strong>MobileNetV2</strong>architecture</div>
+          <div><strong>Confidence-aware</strong>ACCEPT / ABSTAIN</div>
+        </div>
+      </div>
+
+      <div class="hero__aside" aria-hidden="true">
+        <div class="gauge-card">
+          <div class="gauge-card__head">
+            <div>
+              <div class="gauge-card__title">Example reading</div>
+              <div class="gauge-card__pest">Rice leaf hopper</div>
+            </div>
+            <span class="badge badge--accept">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l3.5 3.5L16 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Accept
+            </span>
+          </div>
+
+          <div class="gauge">
+            <div class="gauge__track">
+              <div class="gauge__threshold"></div>
+              <div class="gauge__fill" style="width: 11.51%;"></div>
+            </div>
+            <div class="gauge__ticks"><span>0%</span><span>50%</span><span>100%</span></div>
+          </div>
+
+          <div class="gauge__readout">
+            <div class="gauge__confidence">11.51%</div>
+            <div class="gauge__label">threshold<br><b>10.4785%</b></div>
+          </div>
+
+          <div class="gauge-card__foot">
+            Confidence cleared the decision threshold, so Pestora presents this as a reliable read.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= DETECTION WORKSPACE ======================= -->
+  <section id="detect" aria-labelledby="detect-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Rice pest detection</span>
+        <h2 id="detect-heading">Upload a rice crop image</h2>
+        <p>Choose a clear, well-lit photo of the affected leaf, stem, or grain. Pestora runs it through the real inference pipeline and returns a confidence-aware result.</p>
+      </div>
+
+      <form class="workspace" id="detectionForm" novalidate>
+        <div class="panel" id="uploadPanel">
+          <h3>1. Select image</h3>
+          <p class="panel__hint">JPG, PNG or WEBP. One image at a time.</p>
+
+          <div class="dropzone" id="dropzone">
+            <svg class="dropzone__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect x="6" y="10" width="36" height="28" rx="4" stroke="currentColor" stroke-width="2"/>
+              <circle cx="17" cy="20" r="3.2" stroke="currentColor" stroke-width="2"/>
+              <path d="M6 32l10-9 8 7 6-5 12 10" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            <div class="dropzone__title">Drag and drop an image here</div>
+            <div class="dropzone__sub">or</div>
+            <span class="dropzone__browse">Browse files</span>
+            <input
+              type="file"
+              id="imageInput"
+              name="image"
+              accept="image/png, image/jpeg, image/webp"
+              aria-describedby="uploadHelp"
+            >
+          </div>
+          <p id="uploadHelp" class="visually-hidden">Select a rice crop image to analyze for pests.</p>
+
+          <div class="preview-card" id="previewCard">
+            <div class="preview-card__frame">
+              <img id="previewImage" alt="Preview of the selected rice crop image">
+              <button type="button" class="preview-card__remove" id="removeImageBtn" aria-label="Remove selected image">
+                <svg viewBox="0 0 20 20" fill="none" width="16" height="16"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+            <div class="preview-card__meta">
+              <span id="previewName">filename.jpg</span>
+              <span id="previewSize">— KB</span>
+            </div>
+          </div>
+
+          <div class="workspace__actions mt-lg">
+            <button type="submit" class="btn btn--primary" id="analyzeBtn" disabled>
+              Analyze image
+            </button>
+          </div>
+
+          <div class="form-error" id="formError" role="alert">
+            <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M10 6v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="10" cy="13.4" r="0.9" fill="currentColor"/></svg>
+            <span id="formErrorText">Something went wrong.</span>
+          </div>
+        </div>
+
+        <div class="panel result-panel" id="resultPanel" aria-live="polite">
+          <h3>2. Result</h3>
+          <p class="panel__hint">Pestora's confidence-aware decision appears here.</p>
+
+          <div class="result-panel__state is-active" id="stateEmpty">
+            <div class="result-empty">
+              <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="6" width="32" height="36" rx="3" stroke="currentColor" stroke-width="2"/><path d="M15 16h18M15 24h18M15 32h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <p>No image analyzed yet</p>
+              <p>Upload a rice crop image and select "Analyze image" to see the predicted pest, confidence, and decision.</p>
+            </div>
+          </div>
+
+          <div class="result-panel__state" id="stateLoading">
+            <div class="result-loading">
+              <div class="spinner" role="status" aria-label="Analyzing image"></div>
+              <div class="result-loading__title">Analyzing image…</div>
+              <div class="result-loading__sub">Running confidence-aware pest detection</div>
+            </div>
+          </div>
+
+          <div class="result-panel__state" id="stateResult">
+            <div class="result-live" id="resultLive">
+              <!-- populated by JS -->
+            </div>
+            <div class="result-panel__reset">
+              <button type="button" class="btn btn--ghost btn--sm" id="analyzeAnotherBtn">Analyze another image</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============================= HOW IT WORKS ============================= -->
+  <section id="how-it-works" class="section--tinted" aria-labelledby="how-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Pipeline</span>
+        <h2 id="how-heading">How Pestora reaches a decision</h2>
+        <p>Every image passes through the same six-stage pipeline, ending in an explicit accept-or-abstain call rather than a blind guess.</p>
+      </div>
+    </div>
+
+    <div class="filmstrip">
+      <div class="step wrap-cell"><h4>Upload a rice crop image</h4><p>You select or drag in a clear photo of the affected plant, leaf, or grain.</p></div>
+      <div class="step"><h4>Preprocessing</h4><p>The backend converts the image to RGB and resizes it to 224×224 pixels, matching the model's trained input.</p></div>
+      <div class="step"><h4>MobileNetV2 inference</h4><p>The trained MobileNetV2 network analyzes the image and produces a probability across all 12 pest classes.</p></div>
+      <div class="step"><h4>Confidence calculation</h4><p>Pestora reads the probability of the top-ranked class as the model's confidence in that prediction.</p></div>
+      <div class="step"><h4>Accept / abstain decision</h4><p>Confidence is compared against the validated threshold of 0.104785. Below it, Pestora abstains rather than guess.</p></div>
+      <div class="step"><h4>Result &amp; top‑3</h4><p>The decision, confidence, and the three most likely pests are returned and displayed.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================= SUPPORTED PESTS ============================= -->
+  <section id="pests" aria-labelledby="pests-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Coverage</span>
+        <h2 id="pests-heading">12 supported rice pests</h2>
+        <p>Pestora's current model recognizes exactly these classes. Support for additional crops may be added in future versions.</p>
+      </div>
+
+      <div class="specimen-grid">
+        <div class="specimen"><div class="specimen__index">01</div><div class="specimen__name">Rice leaf roller</div></div>
+        <div class="specimen"><div class="specimen__index">02</div><div class="specimen__name">Rice leaf caterpillar</div></div>
+        <div class="specimen"><div class="specimen__index">03</div><div class="specimen__name">Paddy stem maggot</div></div>
+        <div class="specimen"><div class="specimen__index">04</div><div class="specimen__name">Asiatic rice borer</div></div>
+        <div class="specimen"><div class="specimen__index">05</div><div class="specimen__name">Yellow rice borer</div></div>
+        <div class="specimen"><div class="specimen__index">06</div><div class="specimen__name">Rice gall midge</div></div>
+        <div class="specimen"><div class="specimen__index">07</div><div class="specimen__name">Brown plant hopper</div></div>
+        <div class="specimen"><div class="specimen__index">08</div><div class="specimen__name">Rice stem fly</div></div>
+        <div class="specimen"><div class="specimen__index">09</div><div class="specimen__name">Rice water weevil</div></div>
+        <div class="specimen"><div class="specimen__index">10</div><div class="specimen__name">Rice leaf hopper</div></div>
+        <div class="specimen"><div class="specimen__index">11</div><div class="specimen__name">Rice shell pest</div></div>
+        <div class="specimen"><div class="specimen__index">12</div><div class="specimen__name">Thrips</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= MODEL INFO ============================= -->
+  <section id="model" class="section--tinted" aria-labelledby="model-heading">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">System information</span>
+        <h2 id="model-heading">Model &amp; decision logic</h2>
+        <p>Technical details of the deployed model, shown as project information rather than a performance claim.</p>
+      </div>
+
+      <div class="datasheet">
+        <div class="datasheet__row"><div class="datasheet__key">Model</div><div class="datasheet__value mono">Pestora_Rice_MobileNetV2_Controlled</div></div>
+        <div class="datasheet__row"><div class="datasheet__key">Architecture</div><div class="datasheet__value">MobileNetV2-based controlled rice pest classifier</div></div>
+        <div class="datasheet__row"><div class="datasheet__key">Input</div><div class="datasheet__value mono">224 × 224 × 3 RGB</div></div>
+        <div class="datasheet__row"><div class="datasheet__key">Output</div><div class="datasheet__value">12 rice pest classes</div></div>
+        <div class="datasheet__row"><div class="datasheet__key">Decision threshold</div><div class="datasheet__value mono">0.104785</div></div>
+        <div class="datasheet__row"><div class="datasheet__key">Decision logic</div><div class="datasheet__value">Confidence-aware — ACCEPT if confidence ≥ threshold, otherwise ABSTAIN</div></div>
+        <div class="datasheet__row"><div class="datasheet__key">Inference</div><div class="datasheet__value">Runs on the Flask backend via <code>/predict</code>; CPU inference, no GPU required</div></div>
+      </div>
+
+      <div class="disclosure-card">
+        <strong>On accuracy.</strong> Pestora is a research prototype. Its confidence-aware design means it is built to abstain rather than force a guess when the image is ambiguous — coverage (how often it accepts) and accuracy on accepted predictions are both part of ongoing validation. Pestora does not claim high blanket accuracy; it claims to know when it doesn't know.
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <span class="wordmark"><span class="wordmark__mark">Pestora</span></span>
+    <span>Confidence-aware rice pest detection — academic prototype.</span>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

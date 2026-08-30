@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pestora — Rice Pest Detection</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .upload-box {
+            border: 2px dashed #aaa;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 24px;
+            cursor: pointer;
+        }
+
+        #preview {
+            max-width: 300px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        #result {
+            margin-top: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            display: none;
+        }
+
+        .error {
+            color: #b00020;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Pestora</h1>
+
+    <p class="subtitle">
+        Smart Agriculture Assistant — Rice Pest Detection
+    </p>
+
+    <div class="upload-box">
+
+        <h2>Upload Rice Crop Image</h2>
+
+        <input
+            type="file"
+            id="imageInput"
+            accept="image/*"
+        >
+
+        <br>
+
+        <img
+            id="preview"
+            alt="Selected rice crop image"
+        >
+
+        <br>
+
+        <button id="predictButton">
+            Analyze Image
+        </button>
+
+    </div>
+
+    <div id="result"></div>
+
+    <script>
+
+        const imageInput = document.getElementById("imageInput");
+        const preview = document.getElementById("preview");
+        const predictButton = document.getElementById("predictButton");
+        const result = document.getElementById("result");
+
+
+        imageInput.addEventListener("change", function () {
+
+            const file = imageInput.files[0];
+
+            if (!file) {
+                preview.style.display = "none";
+                return;
+            }
+
+            preview.src = URL.createObjectURL(file);
+            preview.style.display = "block";
+        });
+
+
+        predictButton.addEventListener("click", async function () {
+
+            const file = imageInput.files[0];
+
+            if (!file) {
+
+                result.style.display = "block";
+
+                result.innerHTML =
+                    '<p class="error">Please select an image first.</p>';
+
+                return;
+            }
+
+
+            result.style.display = "block";
+
+            result.innerHTML = "<p>Analyzing image...</p>";
+
+
+            const formData = new FormData();
+
+            formData.append("image", file);
+
+
+            try {
+
+                const response = await fetch(
+                    "/predict",
+                    {
+                        method: "POST",
+                        body: formData
+                    }
+                );
+
+
+                const data = await response.json();
+
+
+                if (!response.ok || !data.success) {
+
+                    throw new Error(
+                        data.error || "Prediction failed."
+                    );
+                }
+
+
+                const prediction = data.result;
+
+
+                let top3HTML = "";
+
+                prediction.top_3_predictions.forEach(
+                    function (item) {
+
+                        top3HTML += `
+                            <li>
+                                ${item.pest_name}
+                                — ${(item.confidence * 100).toFixed(2)}%
+                            </li>
+                        `;
+                    }
+                );
+
+
+                result.innerHTML = `
+
+                    <h2>Prediction Result</h2>
+
+                    <p>
+                        <strong>Pest:</strong>
+                        ${prediction.predicted_pest}
+                    </p>
+
+                    <p>
+                        <strong>Confidence:</strong>
+                        ${(prediction.confidence * 100).toFixed(2)}%
+                    </p>
+
+                    <p>
+                        <strong>Decision:</strong>
+                        ${prediction.decision}
+                    </p>
+
+                    <p>
+                        <strong>Decision Threshold:</strong>
+                        ${prediction.decision_threshold}
+                    </p>
+
+                    <h3>Top 3 Predictions</h3>
+
+                    <ol>
+                        ${top3HTML}
+                    </ol>
+                `;
+
+            } catch (error) {
+
+                result.innerHTML =
+                    `<p class="error">
+                        Error: ${error.message}
+                    </p>`;
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
