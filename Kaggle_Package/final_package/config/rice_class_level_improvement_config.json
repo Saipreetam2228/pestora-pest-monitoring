@@ -1,0 +1,59 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "experiment": "Controlled Class-Level Improvement",
+    "image_size": [
+        224,
+        224
+    ],
+    "batch_size": 32,
+    "epochs": 20,
+    "learning_rate": 1e-05,
+    "num_classes": 12,
+    "augmentation": "Controlled [0,1] augmentation",
+    "class_weighting": true,
+    "target_class_multipliers": {
+        "0": 1.5,
+        "2": 2.0,
+        "3": 1.5,
+        "7": 1.75,
+        "11": 1.5
+    },
+    "original_class_weights": {
+        "0": 1.065255,
+        "1": 1.356798,
+        "2": 1.983013,
+        "3": 0.865073,
+        "4": 1.416438,
+        "5": 0.815796,
+        "6": 2.222342,
+        "7": 0.580612,
+        "8": 0.539878,
+        "9": 0.940845,
+        "10": 1.342665,
+        "11": 1.111171
+    },
+    "adjusted_class_weights": {
+        "0": 1.5978825,
+        "1": 1.356798,
+        "2": 3.966026,
+        "3": 1.2976095,
+        "4": 1.416438,
+        "5": 0.815796,
+        "6": 2.222342,
+        "7": 1.016071,
+        "8": 0.539878,
+        "9": 0.940845,
+        "10": 1.342665,
+        "11": 1.6667565
+    },
+    "seed": 42,
+    "baseline_model_preserved": true,
+    "controlled_model_preserved": true,
+    "dataset_unchanged": true,
+    "backbone": "mobilenetv2_1.00_224",
+    "fine_tune_start": 124,
+    "fine_tune_last_layers": 30,
+    "trainable_backbone_layers": 19,
+    "frozen_backbone_layers": 135
+}

@@ -1,0 +1,21 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "analysis_cell": 23,
+    "best_model": "Controlled",
+    "best_model_path": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_controlled_best.keras",
+    "test_samples": 779,
+    "num_classes": 12,
+    "confidence_thresholds": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+    ],
+    "high_confidence_threshold": 0.8,
+    "model_training_performed": false,
+    "model_modified": false,
+    "baseline_modified": false,
+    "controlled_modified": false
+}

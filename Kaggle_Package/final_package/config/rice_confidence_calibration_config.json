@@ -1,0 +1,17 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "num_classes": 12,
+    "test_samples": 779,
+    "overall_accuracy": 0.2490372272143774,
+    "mean_confidence": 0.10360075943645698,
+    "median_confidence": 0.0977969,
+    "minimum_confidence": 0.0861137,
+    "maximum_confidence": 0.2490824,
+    "minimum_coverage_requirement": 0.25,
+    "recommended_threshold": 0.104785,
+    "recommended_coverage": 0.2503209242618742,
+    "recommended_accepted_accuracy": 0.3333333333333333,
+    "weighted_calibration_gap": 0.14543646777792038,
+    "decision_policy": "ACCEPT when confidence >= recommended threshold; otherwise ABSTAIN."
+}

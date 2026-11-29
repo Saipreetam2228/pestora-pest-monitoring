@@ -1,0 +1,19 @@
+{
+  "project": "Pestora",
+  "version": "Rice Pest Model v2",
+  "decision_layer": "confidence_aware_prediction",
+  "number_of_classes": 12,
+  "test_samples": 779,
+  "decision_threshold": 0.104785,
+  "decision_rule": {
+    "accept": "confidence >= decision_threshold",
+    "abstain": "confidence < decision_threshold"
+  },
+  "coverage": 0.2503209242618742,
+  "abstention_rate": 0.7496790757381258,
+  "accepted_accuracy": 0.3333333333333333,
+  "source_prediction_file": "/kaggle/working/pestora_rice/results/rice_best_model_confidence_predictions.csv",
+  "source_calibration_file": "/kaggle/working/pestora_rice/results/rice_confidence_calibrated_threshold_analysis.csv",
+  "model_trained": false,
+  "model_modified": false
+}

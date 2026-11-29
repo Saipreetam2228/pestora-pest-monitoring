@@ -1,0 +1,41 @@
+{
+    "project": "Pestora",
+    "dataset": "Rice Pest Detection",
+    "image_size": [
+        224,
+        224
+    ],
+    "channels": 3,
+    "batch_size": 32,
+    "num_classes": 12,
+    "class_names": [
+        "Rice leaf roller",
+        "Rice leaf caterpillar",
+        "Paddy stem maggot",
+        "Asiatic rice borer",
+        "Yellow rice borer",
+        "Rice gall midge",
+        "Brown plant hopper",
+        "Rice stem fly",
+        "Rice water weevil",
+        "Rice leaf hopper",
+        "Rice shell pest",
+        "Thrips"
+    ],
+    "random_seed": 42,
+    "train_images": 6187,
+    "validation_images": 770,
+    "test_images": 779,
+    "preprocessing": {
+        "decode": "TensorFlow image decoder",
+        "resize": [
+            224,
+            224
+        ],
+        "normalization": "float32 range 0-1"
+    },
+    "performance": {
+        "shuffle_training": true,
+        "prefetch": "AUTOTUNE"
+    }
+}

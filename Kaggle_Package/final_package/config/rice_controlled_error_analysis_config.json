@@ -1,0 +1,15 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "cell": 19,
+    "analysis": "Controlled Improved Model Error & Confusion Analysis",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "num_classes": 12,
+    "test_samples": 779,
+    "confidence_threshold": 0.5,
+    "baseline_comparison_available": true,
+    "model_training_performed": false,
+    "dataset_modified": false,
+    "baseline_model_modified": false,
+    "fine_tuned_model_modified": false
+}

@@ -1,0 +1,94 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "model_name": "Pestora_Rice_MobileNetV2",
+    "test_samples": 779,
+    "correct_predictions": 163,
+    "incorrect_predictions": 616,
+    "accuracy": 0.2092426187419769,
+    "accuracy_percentage": 20.92426187419769,
+    "low_confidence_threshold": 0.5,
+    "low_confidence_count": 779,
+    "best_class": {
+        "class_id": 8,
+        "pest_name": "Rice water weevil",
+        "accuracy_percentage": 57.49999999999999
+    },
+    "worst_class": {
+        "class_id": 0,
+        "pest_name": "Rice leaf roller",
+        "accuracy_percentage": 0.0
+    },
+    "top_confusions": [
+        {
+            "true_class_id": 7,
+            "true_pest": "Rice stem fly",
+            "predicted_class_id": 8,
+            "predicted_pest": "Rice water weevil",
+            "confusion_count": 30
+        },
+        {
+            "true_class_id": 5,
+            "true_pest": "Rice gall midge",
+            "predicted_class_id": 7,
+            "predicted_pest": "Rice stem fly",
+            "confusion_count": 30
+        },
+        {
+            "true_class_id": 11,
+            "true_pest": "Thrips",
+            "predicted_class_id": 8,
+            "predicted_pest": "Rice water weevil",
+            "confusion_count": 27
+        },
+        {
+            "true_class_id": 7,
+            "true_pest": "Rice stem fly",
+            "predicted_class_id": 3,
+            "predicted_pest": "Asiatic rice borer",
+            "confusion_count": 25
+        },
+        {
+            "true_class_id": 9,
+            "true_pest": "Rice leaf hopper",
+            "predicted_class_id": 3,
+            "predicted_pest": "Asiatic rice borer",
+            "confusion_count": 25
+        },
+        {
+            "true_class_id": 8,
+            "true_pest": "Rice water weevil",
+            "predicted_class_id": 7,
+            "predicted_pest": "Rice stem fly",
+            "confusion_count": 24
+        },
+        {
+            "true_class_id": 5,
+            "true_pest": "Rice gall midge",
+            "predicted_class_id": 8,
+            "predicted_pest": "Rice water weevil",
+            "confusion_count": 23
+        },
+        {
+            "true_class_id": 0,
+            "true_pest": "Rice leaf roller",
+            "predicted_class_id": 7,
+            "predicted_pest": "Rice stem fly",
+            "confusion_count": 20
+        },
+        {
+            "true_class_id": 9,
+            "true_pest": "Rice leaf hopper",
+            "predicted_class_id": 8,
+            "predicted_pest": "Rice water weevil",
+            "confusion_count": 20
+        },
+        {
+            "true_class_id": 5,
+            "true_pest": "Rice gall midge",
+            "predicted_class_id": 3,
+            "predicted_pest": "Asiatic rice borer",
+            "confusion_count": 19
+        }
+    ]
+}

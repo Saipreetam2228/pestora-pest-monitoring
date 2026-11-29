@@ -1,0 +1,25 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "model_name": "Pestora_Rice_MobileNetV2",
+    "baseline_model": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_best.keras",
+    "fine_tuned_model": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_finetuned_best.keras",
+    "image_size": [
+        224,
+        224
+    ],
+    "num_classes": 12,
+    "total_backbone_layers": 154,
+    "fine_tune_last_layers": 40,
+    "fine_tune_start_layer": 114,
+    "trainable_backbone_layers": 26,
+    "frozen_backbone_layers": 128,
+    "learning_rate": 1e-05,
+    "optimizer": "Adam",
+    "class_weighting": true,
+    "augmentation": true,
+    "early_stopping": true,
+    "early_stopping_patience": 6,
+    "reduce_lr_on_plateau": true,
+    "baseline_preserved": true
+}

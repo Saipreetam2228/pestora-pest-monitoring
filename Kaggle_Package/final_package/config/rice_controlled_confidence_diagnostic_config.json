@@ -1,0 +1,47 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "source_predictions": "/kaggle/working/pestora_rice/results/rice_controlled_test_predictions.csv",
+    "test_samples": 779,
+    "num_classes": 12,
+    "low_confidence_threshold": 0.5,
+    "thresholds_analyzed": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+    ],
+    "confidence_bins": [
+        "0.00\u20130.05",
+        "0.05\u20130.10",
+        "0.10\u20130.15",
+        "0.15\u20130.20",
+        "0.20\u20130.25",
+        "0.25\u20130.30",
+        "0.30\u20130.40",
+        "0.40\u20130.50",
+        "0.50\u20130.60",
+        "0.60\u20130.70",
+        "0.70\u20130.80",
+        "0.80\u20130.90",
+        "0.90\u20131.00"
+    ],
+    "plots_generated": [
+        "rice_controlled_confidence_distribution.png",
+        "rice_controlled_correct_vs_incorrect_confidence.png",
+        "rice_controlled_confidence_calibration.png",
+        "rice_controlled_per_class_confidence.png"
+    ],
+    "models_modified": false,
+    "models_trained": false
+}

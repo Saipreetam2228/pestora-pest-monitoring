@@ -1,0 +1,32 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "dataset_name": "Rice Pest Detection",
+    "dataset_path": "/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset",
+    "number_of_classes": 12,
+    "total_images": 7736,
+    "class_mapping": {
+        "0": "Rice leaf roller",
+        "1": "Rice leaf caterpillar",
+        "2": "Paddy stem maggot",
+        "3": "Asiatic rice borer",
+        "4": "Yellow rice borer",
+        "5": "Rice gall midge",
+        "6": "Brown plant hopper",
+        "7": "Rice stem fly",
+        "8": "Rice water weevil",
+        "9": "Rice leaf hopper",
+        "10": "Rice shell pest",
+        "11": "Thrips"
+    },
+    "largest_class": {
+        "class_id": 8,
+        "pest_name": "Rice water weevil",
+        "image_count": 1194
+    },
+    "smallest_class": {
+        "class_id": 6,
+        "pest_name": "Brown plant hopper",
+        "image_count": 290
+    }
+}

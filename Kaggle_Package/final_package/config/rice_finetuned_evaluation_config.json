@@ -1,0 +1,28 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "model_name": "Pestora_Rice_MobileNetV2",
+    "model_type": "MobileNetV2 Fine-Tuned",
+    "test_samples": 779,
+    "test_loss": 2.4692463874816895,
+    "test_accuracy": 0.17586649954319,
+    "test_accuracy_percentage": 17.586649954319,
+    "independent_accuracy": 0.17586649550706032,
+    "baseline_test_loss": 2.415018320083618,
+    "baseline_test_accuracy": 0.20924261212348938,
+    "accuracy_change_percentage_points": -3.3376112580299377,
+    "loss_change": 0.05422806739807129,
+    "improvement_status": "WORSE",
+    "best_f1_class": {
+        "class_id": 8,
+        "pest_name": "Rice water weevil",
+        "f1_score": 0.3209
+    },
+    "worst_f1_class": {
+        "class_id": 0,
+        "pest_name": "Rice leaf roller",
+        "f1_score": 0.0
+    },
+    "model_path": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_finetuned_best.keras",
+    "evaluation_type": "Fine-tuned model evaluation on the same unseen test set used for baseline comparison."
+}

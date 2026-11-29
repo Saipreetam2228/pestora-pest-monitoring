@@ -1,0 +1,16 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "cell": 22,
+    "analysis": "Confidence-Aware Prediction Quality Analysis",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "test_samples": 779,
+    "confidence_threshold_range": [
+        0.08,
+        0.2
+    ],
+    "minimum_threshold_coverage": 5.0,
+    "model_training_performed": false,
+    "model_modified": false,
+    "baseline_modified": false
+}

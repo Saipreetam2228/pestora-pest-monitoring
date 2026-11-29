@@ -1,0 +1,22 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "model_name": "Pestora_Rice_MobileNetV2",
+    "model_path": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_best.keras",
+    "test_samples": 779,
+    "num_classes": 12,
+    "test_loss": 2.415018320083618,
+    "test_accuracy": 0.20924261212348938,
+    "test_accuracy_percentage": 20.924261212348938,
+    "independent_accuracy": 0.2092426187419769,
+    "best_f1_class": {
+        "class_id": 8,
+        "pest_name": "Rice water weevil",
+        "f1_score": 0.36507936507936506
+    },
+    "lowest_f1_class": {
+        "class_id": 0,
+        "pest_name": "Rice leaf roller",
+        "f1_score": 0.0
+    }
+}

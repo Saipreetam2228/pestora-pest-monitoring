@@ -1,0 +1,20 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "cell": 15,
+    "purpose": "Dataset quality, split integrity, image preprocessing and augmentation diagnostic",
+    "image_size": [
+        224,
+        224
+    ],
+    "training_images": 484,
+    "validation_images": 60,
+    "testing_images": 61,
+    "normalization": "[0,1]",
+    "model_training_performed": false,
+    "results_file": "/kaggle/working/pestora_rice/results/rice_dataset_preprocessing_diagnostic.json",
+    "report_file": "/kaggle/working/pestora_rice/results/rice_dataset_preprocessing_diagnostic.txt",
+    "image_statistics_file": "/kaggle/working/pestora_rice/results/rice_dataset_image_statistics.csv",
+    "duplicate_analysis_file": "/kaggle/working/pestora_rice/results/rice_dataset_duplicate_hash_analysis.csv",
+    "visual_diagnostic_file": "/kaggle/working/pestora_rice/plots/rice_dataset_visual_diagnostic.png"
+}

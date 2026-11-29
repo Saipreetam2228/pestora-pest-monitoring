@@ -1,0 +1,20 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "model_name": "Pestora_Rice_MobileNetV2",
+    "architecture": "MobileNetV2",
+    "pretrained_weights": "ImageNet",
+    "input_width": 224,
+    "input_height": 224,
+    "channels": 3,
+    "num_classes": 12,
+    "learning_rate": 0.001,
+    "dropout_rate": 0.3,
+    "optimizer": "Adam",
+    "loss": "SparseCategoricalCrossentropy",
+    "base_model_frozen": true,
+    "total_parameters": 2273358,
+    "trainable_parameters": 15372,
+    "non_trainable_parameters": 2257986,
+    "tensorflow_version": "2.20.0"
+}

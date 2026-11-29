@@ -1,0 +1,22 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "random_seed": 42,
+    "number_of_classes": 12,
+    "total_training_images": 6187,
+    "weight_formula": "total_training_images / (number_of_classes * class_images)",
+    "class_weights": {
+        "0": 1.065255,
+        "1": 1.356798,
+        "2": 1.983013,
+        "3": 0.865073,
+        "4": 1.416438,
+        "5": 0.815796,
+        "6": 2.222342,
+        "7": 0.580612,
+        "8": 0.539878,
+        "9": 0.940845,
+        "10": 1.342665,
+        "11": 1.111171
+    }
+}

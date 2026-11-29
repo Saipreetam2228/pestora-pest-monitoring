@@ -1,0 +1,48 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "models_compared": [
+        "Baseline",
+        "Fine-Tuned",
+        "Controlled"
+    ],
+    "test_samples": 779,
+    "overall_results": {
+        "baseline": {
+            "accuracy": 0.2092,
+            "accuracy_percentage": 20.919999999999998,
+            "loss": 2.415018,
+            "macro_f1": 0.14140815130530557,
+            "weighted_f1": 0.16222962627254184
+        },
+        "fine_tuned": {
+            "accuracy": 0.18,
+            "accuracy_percentage": 18.0,
+            "loss": 2.469246,
+            "macro_f1": 0.05368333333333333,
+            "weighted_f1": 0.18
+        },
+        "controlled": {
+            "accuracy": 0.2285,
+            "accuracy_percentage": 22.85,
+            "loss": 2.415985,
+            "macro_f1": 0.17959043731046367,
+            "weighted_f1": 0.2285
+        }
+    },
+    "accuracy_change_percentage_points": {
+        "fine_tuned_vs_baseline": -2.9200000000000004,
+        "controlled_vs_baseline": 1.930000000000001,
+        "controlled_vs_fine_tuned": 4.850000000000001
+    },
+    "dataset": {
+        "training_imbalance_ratio": 4.116379310344827
+    },
+    "decision": {
+        "best_current_model": "Controlled",
+        "controlled_decision": "KEEP_CONTROLLED_MODEL",
+        "fine_tuning_decision": "DO_NOT_USE_CURRENT_FINETUNING_CONFIGURATION",
+        "next_stage": "Controlled confidence and class-level improvement experiment"
+    },
+    "important_note": "The Controlled model improves over the baseline, but performance remains insufficient for final deployment. Further controlled experiments are required before final confidence-aware deployment."
+}

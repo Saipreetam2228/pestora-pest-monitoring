@@ -1,0 +1,45 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "analysis": "Rice Pest Data Distribution & Class-Balance Analysis",
+    "dataset": {
+        "total_images": 7736,
+        "training_images": 6187,
+        "validation_images": 770,
+        "testing_images": 779,
+        "number_of_classes": 12
+    },
+    "class_balance": {
+        "smallest_training_class": {
+            "class_id": 6,
+            "pest_name": "Brown plant hopper",
+            "images": 232
+        },
+        "largest_training_class": {
+            "class_id": 8,
+            "pest_name": "Rice water weevil",
+            "images": 955
+        },
+        "imbalance_ratio": 4.116379
+    },
+    "class_weights": {
+        "0": 1.065255,
+        "1": 1.356798,
+        "2": 1.983013,
+        "3": 0.865073,
+        "4": 1.416438,
+        "5": 0.815796,
+        "6": 2.222342,
+        "7": 0.580612,
+        "8": 0.539878,
+        "9": 0.940845,
+        "10": 1.342665,
+        "11": 1.111171
+    },
+    "outputs": {
+        "distribution_csv": "/kaggle/working/pestora_rice/results/rice_dataset_class_distribution_analysis.csv",
+        "performance_csv": "/kaggle/working/pestora_rice/results/rice_class_balance_performance_analysis.csv",
+        "training_distribution_plot": "/kaggle/working/pestora_rice/plots/rice_training_class_distribution.png",
+        "class_weight_plot": "/kaggle/working/pestora_rice/plots/rice_class_weights_distribution.png"
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "baseline_model": {
+        "name": "Pestora_Rice_MobileNetV2",
+        "status": "preserved",
+        "test_accuracy": 0.2092426187419769,
+        "test_accuracy_percentage": 20.92426187419769
+    },
+    "diagnostic": {
+        "test_samples": 779,
+        "correct_predictions": 163,
+        "incorrect_predictions": 616,
+        "critical_classes": 6,
+        "weak_classes": 2,
+        "low_confidence_samples": 779,
+        "low_confidence_percentage": 100.0
+    },
+    "next_stage": {
+        "name": "MobileNetV2 Fine-Tuning",
+        "status": "next",
+        "learning_rate": 1e-05,
+        "backbone": "MobileNetV2",
+        "purpose": "Adapt pretrained ImageNet features to the rice-pest dataset."
+    },
+    "rules": [
+        "Do not overwrite the baseline model.",
+        "Save the fine-tuned model separately.",
+        "Compare fine-tuned performance with baseline.",
+        "Do not proceed to final prototype until model performance is evaluated."
+    ]
+}

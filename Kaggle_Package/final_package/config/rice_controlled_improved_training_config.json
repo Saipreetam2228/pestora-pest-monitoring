@@ -1,0 +1,50 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "experiment": "Controlled Improved Model",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "baseline_model": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_best.keras",
+    "output_model": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_controlled_best.keras",
+    "dataset": "/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset",
+    "num_classes": 12,
+    "class_names": [
+        "Rice leaf roller",
+        "Rice leaf caterpillar",
+        "Paddy stem maggot",
+        "Asiatic rice borer",
+        "Yellow rice borer",
+        "Rice gall midge",
+        "Brown plant hopper",
+        "Rice stem fly",
+        "Rice water weevil",
+        "Rice leaf hopper",
+        "Rice shell pest",
+        "Thrips"
+    ],
+    "image_size": [
+        224,
+        224
+    ],
+    "batch_size": 32,
+    "epochs": 20,
+    "learning_rate": 1e-05,
+    "augmentation": {
+        "enabled": true,
+        "horizontal_and_vertical_flip": true,
+        "rotation": 0.1,
+        "zoom": 0.1,
+        "contrast": 0.1,
+        "clip_to_range": [
+            0.0,
+            1.0
+        ]
+    },
+    "class_weighting": true,
+    "early_stopping": true,
+    "baseline_preserved": true,
+    "dataset_total_images": 7736,
+    "training_images": 6187,
+    "validation_images": 770,
+    "testing_images": 779,
+    "seed": 42
+}

@@ -1,0 +1,46 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "cell": 16,
+    "diagnostic_name": "Rice Pest Preprocessing & Augmentation Validation",
+    "diagnostic_sample_images": 32,
+    "image_shape": [
+        224,
+        224,
+        3
+    ],
+    "raw_range": {
+        "minimum": 0.0,
+        "maximum": 255.0,
+        "mean": 133.85519409179688
+    },
+    "normalized_range": {
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "mean": 0.5249224305152893
+    },
+    "augmentation": {
+        "horizontal_flip": true,
+        "rotation_factor": 0.1,
+        "zoom_factor": 0.1,
+        "contrast_factor": 0.1,
+        "clip_min": 0.0,
+        "clip_max": 1.0,
+        "clipping_enabled": true
+    },
+    "augmented_range": {
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "mean": 0.525409996509552
+    },
+    "augmentation_effect": {
+        "mean_pixel_difference": 0.13996469974517822,
+        "maximum_pixel_difference": 1.0
+    },
+    "validation": {
+        "range_valid": true,
+        "shape_valid": true
+    },
+    "existing_models_modified": false,
+    "recommendation": "Use explicit clipping after augmentation to keep normalized inputs inside [0,1]."
+}

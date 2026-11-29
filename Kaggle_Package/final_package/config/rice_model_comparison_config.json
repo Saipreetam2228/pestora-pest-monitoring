@@ -1,0 +1,24 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "cell": 20,
+    "purpose": "Compare baseline, fine-tuned and controlled rice pest models and determine the next controlled improvement stage.",
+    "models": [
+        "Baseline",
+        "Fine-Tuned",
+        "Controlled"
+    ],
+    "test_samples": 779,
+    "no_training_performed": true,
+    "baseline_preserved": true,
+    "fine_tuned_preserved": true,
+    "controlled_preserved": true,
+    "outputs": [
+        "/kaggle/working/pestora_rice/results/rice_model_overall_comparison.csv",
+        "/kaggle/working/pestora_rice/results/rice_model_per_class_comparison.csv",
+        "/kaggle/working/pestora_rice/plots/rice_model_accuracy_comparison.png",
+        "/kaggle/working/pestora_rice/plots/rice_model_macro_f1_comparison.png",
+        "/kaggle/working/pestora_rice/config/rice_model_comparison_decision.json",
+        "/kaggle/working/pestora_rice/results/rice_model_comparison_summary.txt"
+    ]
+}

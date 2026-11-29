@@ -1,0 +1,35 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "api": {
+        "framework": "Flask",
+        "health_endpoint": "/health",
+        "prediction_endpoint": "/predict",
+        "prediction_method": "POST",
+        "image_form_field": "image"
+    },
+    "model": {
+        "name": "Pestora_Rice_MobileNetV2_Controlled",
+        "path": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_controlled_best.keras",
+        "input_size": [
+            224,
+            224
+        ],
+        "num_classes": 12
+    },
+    "decision": {
+        "threshold": 0.104785,
+        "accept_rule": "confidence >= 0.104785",
+        "abstain_rule": "confidence < 0.104785"
+    },
+    "features": [
+        "image_upload",
+        "image_preprocessing",
+        "model_inference",
+        "class_prediction",
+        "confidence_extraction",
+        "top_3_predictions",
+        "confidence_aware_decision",
+        "accept_abstain"
+    ]
+}

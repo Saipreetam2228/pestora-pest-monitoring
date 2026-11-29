@@ -1,0 +1,10 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "model_name": "Pestora_Rice_MobileNetV2",
+    "total_test_samples": 779,
+    "correct_predictions": 163,
+    "incorrect_predictions": 616,
+    "accuracy": 0.2092426187419769,
+    "accuracy_percentage": 20.92426187419769
+}

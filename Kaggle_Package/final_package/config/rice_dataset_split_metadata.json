@@ -1,0 +1,103 @@
+{
+    "project": "Pestora",
+    "dataset": "Rice Pest Detection",
+    "dataset_path": "/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset",
+    "random_seed": 42,
+    "split_ratios": {
+        "train": 0.8,
+        "validation": 0.1,
+        "test": 0.1
+    },
+    "total_images": 7736,
+    "split_totals": {
+        "train": 6187,
+        "validation": 770,
+        "test": 779
+    },
+    "class_distribution": {
+        "0": {
+            "pest_name": "Rice leaf roller",
+            "total": 605,
+            "train": 484,
+            "validation": 60,
+            "test": 61
+        },
+        "1": {
+            "pest_name": "Rice leaf caterpillar",
+            "total": 475,
+            "train": 380,
+            "validation": 47,
+            "test": 48
+        },
+        "2": {
+            "pest_name": "Paddy stem maggot",
+            "total": 325,
+            "train": 260,
+            "validation": 32,
+            "test": 33
+        },
+        "3": {
+            "pest_name": "Asiatic rice borer",
+            "total": 745,
+            "train": 596,
+            "validation": 74,
+            "test": 75
+        },
+        "4": {
+            "pest_name": "Yellow rice borer",
+            "total": 455,
+            "train": 364,
+            "validation": 45,
+            "test": 46
+        },
+        "5": {
+            "pest_name": "Rice gall midge",
+            "total": 791,
+            "train": 632,
+            "validation": 79,
+            "test": 80
+        },
+        "6": {
+            "pest_name": "Brown plant hopper",
+            "total": 290,
+            "train": 232,
+            "validation": 29,
+            "test": 29
+        },
+        "7": {
+            "pest_name": "Rice stem fly",
+            "total": 1110,
+            "train": 888,
+            "validation": 111,
+            "test": 111
+        },
+        "8": {
+            "pest_name": "Rice water weevil",
+            "total": 1194,
+            "train": 955,
+            "validation": 119,
+            "test": 120
+        },
+        "9": {
+            "pest_name": "Rice leaf hopper",
+            "total": 686,
+            "train": 548,
+            "validation": 68,
+            "test": 70
+        },
+        "10": {
+            "pest_name": "Rice shell pest",
+            "total": 480,
+            "train": 384,
+            "validation": 48,
+            "test": 48
+        },
+        "11": {
+            "pest_name": "Thrips",
+            "total": 580,
+            "train": 464,
+            "validation": 58,
+            "test": 58
+        }
+    }
+}

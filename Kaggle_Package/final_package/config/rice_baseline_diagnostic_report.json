@@ -1,0 +1,71 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "baseline_performance": {
+        "test_samples": 779,
+        "correct_predictions": 163,
+        "incorrect_predictions": 616,
+        "accuracy": 0.2092426187419769,
+        "accuracy_percentage": 20.92426187419769,
+        "error_rate": 0.7907573812580231
+    },
+    "class_diagnostics": {
+        "critical_class_count": 6,
+        "weak_class_count": 2,
+        "better_class_count": 4,
+        "worst_class": {
+            "class_id": 0,
+            "pest_name": "Rice leaf roller",
+            "accuracy": 0.0
+        },
+        "best_class": {
+            "class_id": 8,
+            "pest_name": "Rice water weevil",
+            "accuracy": 57.49999999999999
+        }
+    },
+    "confidence": {
+        "threshold": 0.5,
+        "low_confidence_samples": 779,
+        "low_confidence_percentage": 100.0
+    },
+    "findings": [
+        "Baseline accuracy is below 40%, so the model is not suitable for final deployment.",
+        "6 classes have accuracy at or below 10%: Rice leaf roller, Paddy stem maggot, Rice gall midge, Thrips, Rice shell pest, Rice leaf caterpillar.",
+        "The model shows substantial confusion between multiple rice-pest classes.",
+        "More than 80% of test predictions are below the 0.50 confidence threshold."
+    ],
+    "recommended_action": "MobileNetV2 fine-tuning with a low learning rate",
+    "improvement_plan": {
+        "project_name": "Pestora",
+        "project_version": "Rice Pest Model v2",
+        "baseline_model": {
+            "name": "Pestora_Rice_MobileNetV2",
+            "status": "preserved",
+            "test_accuracy": 0.2092426187419769,
+            "test_accuracy_percentage": 20.92426187419769
+        },
+        "diagnostic": {
+            "test_samples": 779,
+            "correct_predictions": 163,
+            "incorrect_predictions": 616,
+            "critical_classes": 6,
+            "weak_classes": 2,
+            "low_confidence_samples": 779,
+            "low_confidence_percentage": 100.0
+        },
+        "next_stage": {
+            "name": "MobileNetV2 Fine-Tuning",
+            "status": "next",
+            "learning_rate": 1e-05,
+            "backbone": "MobileNetV2",
+            "purpose": "Adapt pretrained ImageNet features to the rice-pest dataset."
+        },
+        "rules": [
+            "Do not overwrite the baseline model.",
+            "Save the fine-tuned model separately.",
+            "Compare fine-tuned performance with baseline.",
+            "Do not proceed to final prototype until model performance is evaluated."
+        ]
+    }
+}
