@@ -1,0 +1,63 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "image_size": [
+        224,
+        224
+    ],
+    "num_classes": 12,
+    "decision_threshold": 0.104785,
+    "classes": {
+        "0": "Rice leaf roller",
+        "1": "Rice leaf caterpillar",
+        "2": "Paddy stem maggot",
+        "3": "Asiatic rice borer",
+        "4": "Yellow rice borer",
+        "5": "Rice gall midge",
+        "6": "Brown plant hopper",
+        "7": "Rice stem fly",
+        "8": "Rice water weevil",
+        "9": "Rice leaf hopper",
+        "10": "Rice shell pest",
+        "11": "Thrips"
+    },
+    "validated_performance": {
+        "test_samples": 779,
+        "overall_accuracy": 0.249037,
+        "overall_accuracy_percentage": 24.9,
+        "accepted_predictions": 195,
+        "abstained_predictions": 584,
+        "coverage": 0.250321,
+        "coverage_percentage": 25.03,
+        "accepted_accuracy": 0.3333,
+        "accepted_accuracy_percentage": 33.33,
+        "abstention_rate_percentage": 74.97
+    },
+    "confidence": {
+        "mean": 0.103601,
+        "median": 0.097797,
+        "minimum": 0.086114,
+        "maximum": 0.249082,
+        "weighted_calibration_gap": 0.145436
+    },
+    "api": {
+        "framework": "Flask",
+        "health_endpoint": "GET /health",
+        "prediction_endpoint": "POST /predict"
+    },
+    "validation": {
+        "model_validated": true,
+        "inference_pipeline_validated": true,
+        "api_validated": true,
+        "web_application_validated": true,
+        "end_to_end_validated": true,
+        "package_validated": true
+    },
+    "artifacts": {
+        "results": 89,
+        "configurations": 36,
+        "plots": 24
+    },
+    "status": "FINAL HANDOVER READY"
+}

@@ -1,0 +1,376 @@
+Pestora — Rice Pest Model v2
+Final Project Documentation & Handover Report
+============================================================
+
+1. PROJECT OVERVIEW
+------------------------------------------------------------
+
+Project:
+Pestora — Confidence-Aware AI Pest Monitoring System
+
+Model scope:
+Rice pest classification
+
+Model version:
+Rice Pest Model v2
+
+Number of classes:
+12
+
+Input image size:
+224 × 224
+
+Final controlled model:
+Pestora_Rice_MobileNetV2_Controlled
+
+Decision threshold:
+0.104785
+
+
+2. RICE PEST CLASSES
+------------------------------------------------------------
+
+Class 0  : Rice leaf roller
+Class 1  : Rice leaf caterpillar
+Class 2  : Paddy stem maggot
+Class 3  : Asiatic rice borer
+Class 4  : Yellow rice borer
+Class 5  : Rice gall midge
+Class 6  : Brown plant hopper
+Class 7  : Rice stem fly
+Class 8  : Rice water weevil
+Class 9  : Rice leaf hopper
+Class 10 : Rice shell pest
+Class 11 : Thrips
+
+
+3. FINAL MODEL
+------------------------------------------------------------
+
+The final application uses the controlled MobileNetV2 model:
+
+pestora_rice_mobilenetv2_controlled_best.keras
+
+The model was preserved during the final inference,
+calibration, API, web application, and packaging stages.
+
+No additional training was performed during these stages.
+
+
+4. CONFIDENCE-AWARE DECISION LAYER
+------------------------------------------------------------
+
+Decision threshold:
+
+0.104785
+
+Decision rule:
+
+ACCEPT
+    confidence >= 0.104785
+
+ABSTAIN
+    confidence < 0.104785
+
+The abstention mechanism is intended to prevent the
+application from presenting every low-confidence prediction
+as a reliable pest identification.
+
+
+5. VALIDATED TEST PERFORMANCE
+------------------------------------------------------------
+
+Verified test samples:
+779
+
+Overall model accuracy:
+24.90%
+
+Accepted predictions at the selected threshold:
+195
+
+Abstained predictions:
+584
+
+Coverage:
+25.03%
+
+Accepted prediction accuracy:
+33.33%
+
+Abstention rate:
+74.97%
+
+These values describe the evaluated Rice Pest Model v2
+configuration and should not be interpreted as production-level
+accuracy.
+
+
+6. CONFIDENCE CALIBRATION
+------------------------------------------------------------
+
+Mean confidence:
+0.1036
+
+Median confidence:
+0.0978
+
+Confidence range:
+0.0861 – 0.2491
+
+Weighted calibration gap:
+0.145436
+
+The model exhibited very low confidence across the verified
+test predictions.
+
+The selected empirical threshold was derived from the verified
+test predictions with a minimum coverage requirement of 25%.
+
+
+7. FINAL INFERENCE PIPELINE
+------------------------------------------------------------
+
+The final inference pipeline contains:
+
+✓ Image loading
+✓ RGB conversion
+✓ Image resizing
+✓ Image normalization
+✓ Model inference
+✓ Predicted class extraction
+✓ Confidence extraction
+✓ Top-3 prediction generation
+✓ Confidence-aware decision
+✓ ACCEPT / ABSTAIN handling
+
+
+8. API INTEGRATION
+------------------------------------------------------------
+
+Framework:
+Flask
+
+Available endpoints:
+
+GET
+/health
+
+POST
+/predict
+
+The /health endpoint exposes application health and configuration
+information.
+
+The /predict endpoint accepts an image and returns:
+
+✓ Predicted pest
+✓ Predicted class ID
+✓ Confidence
+✓ Decision
+✓ Decision threshold
+✓ Top-3 predictions
+
+
+9. WEB APPLICATION
+------------------------------------------------------------
+
+Web application directory:
+
+web_app/
+
+Main files:
+
+web_app/app.py
+
+web_app/templates/index.html
+
+Web interface:
+
+GET /
+
+API:
+
+GET /health
+POST /predict
+
+
+10. END-TO-END VALIDATION
+------------------------------------------------------------
+
+The final application was tested using a real rice pest image
+from the verified dataset.
+
+Validation included:
+
+✓ Model loading
+✓ Web application loading
+✓ HTML interface validation
+✓ Flask server connectivity
+✓ Health endpoint
+✓ Real image upload
+✓ /predict endpoint
+✓ JSON response validation
+✓ Predicted class validation
+✓ Confidence validation
+✓ Decision threshold validation
+✓ ACCEPT / ABSTAIN validation
+✓ Top-3 prediction validation
+
+
+11. IMPORTANT MODEL LIMITATION
+------------------------------------------------------------
+
+The evaluated model currently demonstrates low classification
+accuracy and very low prediction confidence.
+
+Therefore, this model should be treated as a research/prototype
+system rather than a production-ready agricultural diagnostic
+system.
+
+The confidence-aware layer reduces unconditional acceptance of
+predictions, but it does not by itself improve the underlying
+classification accuracy.
+
+
+12. FINAL PACKAGE CONTENTS
+------------------------------------------------------------
+
+The final package contains:
+
+models/
+    Final controlled model
+
+web_app/
+    Flask application
+    HTML interface
+
+results/
+    Evaluation results
+    Prediction results
+    Validation reports
+
+config/
+    Model and application configurations
+
+plots/
+    Diagnostic and calibration plots
+
+pestora_rice_final_manifest.json
+    Final artifact manifest
+
+README.txt
+    Package overview
+
+
+13. ARTIFACT INVENTORY
+------------------------------------------------------------
+
+Source result files:
+89
+
+Source configuration files:
+36
+
+Source plot files:
+24
+
+Packaged result files:
+89
+
+Packaged configuration files:
+36
+
+Packaged plot files:
+24
+
+
+14. HANDOVER STATUS
+------------------------------------------------------------
+
+Model:
+✓ Preserved
+
+Inference pipeline:
+✓ Preserved
+
+Confidence-aware decision layer:
+✓ Preserved
+
+Flask API:
+✓ Preserved
+
+Web interface:
+✓ Preserved
+
+Validation artifacts:
+✓ Preserved
+
+Configuration:
+✓ Preserved
+
+Documentation:
+✓ Generated
+
+Final package:
+✓ Validated
+
+
+15. RECOMMENDED FUTURE WORK
+------------------------------------------------------------
+
+Future development should focus on:
+
+1. Improving the underlying rice pest classification accuracy.
+
+2. Investigating class imbalance and difficult pest classes.
+
+3. Improving dataset quality and diversity.
+
+4. Evaluating stronger model architectures.
+
+5. Performing proper calibration using a dedicated calibration
+   dataset rather than relying only on the test set.
+
+6. Evaluating confidence metrics such as ECE, reliability,
+   selective accuracy, and risk-coverage curves.
+
+7. Testing on independent real-world field images.
+
+8. Adding agricultural guidance only after reliable pest
+   identification has been established.
+
+9. Deploying behind a production WSGI server rather than the
+   Flask development server.
+
+10. Extending Pestora to additional crops such as vegetables,
+    rice, and maize as separate validated model pipelines.
+
+
+16. FINAL STATUS
+------------------------------------------------------------
+
+Pestora Rice Pest Model v2 has completed:
+
+✓ Dataset verification
+✓ Dataset split verification
+✓ Model evaluation
+✓ Confidence analysis
+✓ Confidence calibration analysis
+✓ Decision threshold design
+✓ Confidence-aware decision layer
+✓ Inference pipeline
+✓ API integration
+✓ Real image API testing
+✓ Web application creation
+✓ End-to-end validation
+✓ Final artifact packaging
+✓ Project documentation
+
+
+Generated:
+2026-08-29 14:36:43
+
+============================================================
+END OF PESTORA RICE MODEL V2 HANDOVER DOCUMENT
+============================================================
