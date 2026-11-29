@@ -1,0 +1,41 @@
+🧺 pandas → The Organizer
+
+Like a notebook or Excel sheet.
+Helps you store and clean data.
+
+👉 “Put all student marks neatly in a table.”
+-------------------
+
+🔢 numpy → The Math Genius
+
+Very fast at math and numbers.
+
+👉 “Calculate averages, totals, big calculations quickly.”
+
+------------------
+🧠 tensorflow → The Brain Builder
+
+Helps you make computer programs that can learn from data.
+
+👉 “Teach computer to recognize cats in photos.”
+
+-----------------------
+📊 matplotlib → The Drawing Teacher
+
+Helps you draw graphs and charts.
+
+👉 “Turn marks into bar charts or line graphs.”
+
+----------------
+☁️ wordcloud → The Word Artist
+
+Shows important words bigger, less important words smaller.
+
+👉 “If many people say ‘good’ in reviews → GOOD appears big.”
+
+--------------------------
+📖 nltk → The Language Teacher
+
+Helps computer understand human language.
+
+👉 “Break sentence into words, remove common words like ‘is’, ‘the’.”

@@ -1,0 +1,16 @@
+Plant Species,Disease or Pest Name,Model Architecture,Accuracy (%),Precision (%),Recall (%),F1-Score (%),Dataset Used,Explainability Method,Source
+Malus pumila,Apple Aphis spp.,ResNet-9,97.40%,96.80%,96.80%,96.80%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Malus pumila,Apple  Eriosoma lanigerum,ResNet-9,97.40%,98.60%,100%,99.30%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Malus pumila,Apple  Monilinia laxa,ResNet-9,97.40%,87.20%,94.10%,90.50%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Malus pumila,Apple  Venturia inaequalis,ResNet-9,97.40%,98.40%,97.60%,98.00%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Prunus armeniaca,Apricot  Coryneum beijerinckii,ResNet-9,97.40%,99.00%,99.50%,99.30%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Prunus armeniaca,Apricot  Monilinia laxa,ResNet-9,97.40%,100%,100%,100%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Prunus padus,Cherry Aphis spp.,ResNet-9,97.40%,95.90%,100%,97.90%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Prunus persica  L. Batsch.,Peach  Monilinia laxa,ResNet-9,97.40%,100%,92.00%,95.80%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Prunus persica  L. Batsch.,Peach  Parthenolecanium corni,ResNet-9,97.40%,97.70%,100%,98.80%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Pyrus communis  L.,Pear  Erwinia amylovora,ResNet-9,97.40%,94.70%,83.70%,88.80%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Juglans regia,Walnut  Eriophyes erineus,ResNet-9,97.40%,100%,100%,100%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Juglans regia,Walnut  Gnomonia leptostyla,ResNet-9,97.40%,100%,100%,100%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Not in source,Cancer symptom,ResNet-9,97.40%,100%,100%,100%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Not in source,Drying symptom,ResNet-9,97.40%,100%,96.40%,98.10%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
+Not in source,Plum Aphis spp.,ResNet-9,97.40%,80.00%,85.70%,82.70%,Turkey Plant Pests and Diseases (TPPD),SHAP saliency maps,1
