@@ -1,0 +1,29 @@
+============================================================
+Pestora — Rice Pest Preprocessing Correction Report
+============================================================
+
+Project : Pestora
+Version : Rice Pest Model v2
+
+Images inspected : 32
+
+Raw image range
+Minimum : 0.000000
+Maximum : 255.000000
+
+Normalized range
+Minimum : 0.000000
+Maximum : 1.000000
+
+Corrected augmentation range
+Minimum : 0.000000
+Maximum : 1.000000
+
+Range validation : True
+Clipping enabled : True
+
+Mean pixel difference : 0.139965
+Maximum pixel difference : 1.000000
+
+Existing models modified : False
+Dataset files modified   : False

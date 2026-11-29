@@ -1,0 +1,39 @@
+============================================================
+Pestora — Rice Pest Model Comparison Summary
+============================================================
+
+Project        : Pestora
+Version        : Rice Pest Model v2
+Test samples   : 779
+
+MODEL PERFORMANCE
+------------------------------------------------------------
+Baseline       : 20.92%
+Fine-Tuned     : 18.00%
+Controlled     : 22.85%
+
+ACCURACY CHANGE
+------------------------------------------------------------
+Fine-Tuned vs Baseline : -2.92 percentage points
+Controlled vs Baseline : +1.93 percentage points
+Controlled vs Fine-Tuned : +4.85 percentage points
+
+CURRENT DECISION
+------------------------------------------------------------
+Best current model : Controlled
+Controlled decision : KEEP_CONTROLLED_MODEL
+Fine-tuning decision : DO_NOT_USE_CURRENT_FINETUNING_CONFIGURATION
+
+NEXT STAGE
+------------------------------------------------------------
+Perform a controlled confidence and class-level improvement experiment.
+
+IMPORTANT
+------------------------------------------------------------
+The baseline model remains preserved.
+The fine-tuned model remains preserved.
+The controlled model remains preserved.
+No model was trained in this cell.
+No dataset was modified in this cell.
+
+============================================================

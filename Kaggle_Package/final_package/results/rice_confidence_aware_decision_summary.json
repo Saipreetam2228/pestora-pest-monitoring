@@ -1,0 +1,22 @@
+{
+  "project": "Pestora",
+  "version": "Rice Pest Model v2",
+  "decision_layer": "confidence_aware_prediction",
+  "total_test_samples": 779,
+  "decision_threshold": 0.104785,
+  "overall_accuracy": 0.2490372272143774,
+  "overall_accuracy_percentage": 24.90372272143774,
+  "accepted_predictions": 195,
+  "abstained_predictions": 584,
+  "coverage": 0.2503209242618742,
+  "coverage_percentage": 25.03209242618742,
+  "abstention_rate": 0.7496790757381258,
+  "accepted_accuracy": 0.3333333333333333,
+  "accepted_accuracy_percentage": 33.33333333333333,
+  "accepted_correct": 65,
+  "accepted_incorrect": 130,
+  "accepted_error_rate": 0.6666666666666666,
+  "decision_rule": "ACCEPT if confidence >= calibrated threshold; otherwise ABSTAIN",
+  "model_modified": false,
+  "model_trained": false
+}

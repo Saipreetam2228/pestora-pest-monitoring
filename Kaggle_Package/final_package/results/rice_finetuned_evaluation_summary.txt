@@ -1,0 +1,48 @@
+Pestora — Rice Pest Fine-Tuned Model Evaluation
+============================================================
+
+Project             : Pestora
+Version             : Rice Pest Model v2
+Model               : Pestora_Rice_MobileNetV2
+
+Test samples        : 779
+
+Fine-Tuned Test Loss:
+  2.469246
+
+Fine-Tuned Test Accuracy:
+  17.59%
+
+Baseline Test Loss:
+  2.415018
+
+Baseline Test Accuracy:
+  20.92%
+
+Accuracy Change:
+  -3.34 percentage points
+
+Loss Change:
+  +0.054228
+
+Fine-Tuning Result:
+  WORSE
+
+Best F1 Class:
+  8
+  Rice water weevil
+  F1 = 0.3209
+
+Lowest F1 Class:
+  0
+  Rice leaf roller
+  F1 = 0.0000
+
+Important:
+The original baseline model was not modified or overwritten.
+
+Baseline Model:
+/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_best.keras
+
+Fine-Tuned Model:
+/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_finetuned_best.keras

@@ -1,0 +1,22 @@
+Pestora — Confidence-Aware Prediction Decision Layer
+============================================================
+
+Project                  : Pestora
+Version                  : Rice Pest Model v2
+Test samples             : 779
+Decision threshold       : 0.104785
+Overall accuracy         : 24.90%
+Accepted predictions     : 195
+Abstained predictions    : 584
+Coverage                 : 25.03%
+Abstention rate          : 74.97%
+Accepted accuracy       : 33.33%
+
+Decision rule:
+ACCEPT when confidence >= calibrated threshold.
+ABSTAIN when confidence < calibrated threshold.
+
+Model integrity:
+No model was trained.
+No model was modified.
+Original models preserved.

@@ -1,0 +1,20 @@
+Pestora — Rice Pest Controlled Improved Model Classification Report
+
+                       precision    recall  f1-score   support
+
+     Rice leaf roller     0.1786    0.0820    0.1124        61
+Rice leaf caterpillar     0.1667    0.1042    0.1282        48
+    Paddy stem maggot     0.0000    0.0000    0.0000        33
+   Asiatic rice borer     0.1500    0.0800    0.1043        75
+    Yellow rice borer     0.1793    0.5652    0.2723        46
+      Rice gall midge     0.1905    0.3000    0.2330        80
+   Brown plant hopper     0.3200    0.2759    0.2963        29
+        Rice stem fly     0.1739    0.0360    0.0597       111
+    Rice water weevil     0.3463    0.5917    0.4369       120
+     Rice leaf hopper     0.1868    0.2429    0.2112        70
+      Rice shell pest     0.3200    0.1667    0.2192        48
+               Thrips     0.1000    0.0690    0.0816        58
+
+             accuracy                         0.2285       779
+            macro avg     0.1927    0.2095    0.1796       779
+         weighted avg     0.2028    0.2285    0.1922       779

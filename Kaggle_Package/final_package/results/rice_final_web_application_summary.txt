@@ -1,0 +1,47 @@
+Pestora — Final Rice Pest Web Application
+==========================================
+
+Project:
+Pestora
+
+Version:
+Rice Pest Model v2
+
+Model:
+Pestora_Rice_MobileNetV2_Controlled
+
+Input:
+224 × 224 RGB image
+
+Classes:
+12
+
+Decision threshold:
+0.104785
+
+Decision rule:
+ACCEPT  when confidence >= 0.104785
+ABSTAIN when confidence <  0.104785
+
+Web interface:
+GET /
+
+API:
+GET  /health
+POST /predict
+
+Prediction features:
+- Image upload
+- Image preprocessing
+- Pest classification
+- Confidence extraction
+- Top-3 predictions
+- Confidence-aware decision
+- ACCEPT / ABSTAIN
+- JSON API response
+
+Model status:
+Preserved and unchanged.
+
+Training:
+No model training performed.

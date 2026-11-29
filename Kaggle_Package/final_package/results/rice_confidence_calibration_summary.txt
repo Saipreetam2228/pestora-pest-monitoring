@@ -1,0 +1,17 @@
+Pestora — Rice Pest Confidence Calibration Summary
+============================================================
+
+Test samples: 779
+Overall accuracy: 24.90%
+Mean confidence: 0.103601
+Median confidence: 0.097797
+Observed confidence range: 0.086114 - 0.249082
+
+Recommended threshold: 0.104785
+Expected coverage: 25.03%
+Accepted accuracy: 33.33%
+Weighted calibration gap: 0.145436
+
+Decision policy:
+ACCEPT prediction when confidence is at or above the empirical threshold.
+ABSTAIN when confidence is below the threshold.

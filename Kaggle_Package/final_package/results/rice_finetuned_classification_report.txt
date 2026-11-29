@@ -1,0 +1,18 @@
+                       precision    recall  f1-score   support
+
+     Rice leaf roller       0.00      0.00      0.00        61
+Rice leaf caterpillar       0.00      0.00      0.00        48
+    Paddy stem maggot       0.00      0.00      0.00        33
+   Asiatic rice borer       0.00      0.00      0.00        75
+    Yellow rice borer       0.00      0.00      0.00        46
+      Rice gall midge       0.14      0.59      0.22        80
+   Brown plant hopper       0.00      0.00      0.00        29
+        Rice stem fly       0.00      0.00      0.00       111
+    Rice water weevil       0.21      0.72      0.32       120
+     Rice leaf hopper       0.00      0.00      0.00        70
+      Rice shell pest       0.00      0.00      0.00        48
+               Thrips       0.18      0.07      0.10        58
+
+             accuracy                           0.18       779
+            macro avg       0.04      0.11      0.05       779
+         weighted avg       0.06      0.18      0.08       779

@@ -1,0 +1,4 @@
+model,test_accuracy,test_accuracy_percentage,test_loss,macro_f1,weighted_f1,accuracy_change_vs_baseline,accuracy_change_percentage_points,loss_change_vs_baseline
+Baseline,0.2092,20.92,2.415018,0.141408,0.16223,0.0,0.0,0.0
+Fine-Tuned,0.18,18.0,2.469246,0.053683,0.18,-0.029200000000000004,-2.9200000000000004,0.054228000000000165
+Controlled,0.2285,22.85,2.415985,0.17959,0.2285,0.01930000000000001,1.930000000000001,0.0009670000000001622

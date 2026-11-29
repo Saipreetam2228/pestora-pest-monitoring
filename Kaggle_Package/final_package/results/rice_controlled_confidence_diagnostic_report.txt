@@ -1,0 +1,39 @@
+============================================================
+Pestora — Rice Pest Confidence & Calibration Diagnostic
+============================================================
+
+MODEL
+Pestora_Rice_MobileNetV2_Controlled
+
+OVERALL PERFORMANCE
+Test samples          : 779
+Correct predictions   : 178
+Incorrect predictions : 601
+Accuracy              : 22.85%
+
+CONFIDENCE STATISTICS
+Minimum confidence : 0.085620
+Maximum confidence : 0.193872
+Mean confidence    : 0.103197
+Median confidence  : 0.098207
+Std confidence     : 0.016147
+
+CORRECT VS INCORRECT
+Correct mean confidence   : 0.107062
+Incorrect mean confidence : 0.102052
+Confidence separation     : 0.005010
+
+LOW-CONFIDENCE ANALYSIS
+Threshold         : 0.50
+Low-confidence    : 779
+Low-confidence %  : 100.00%
+
+CALIBRATION
+Expected Calibration Error : 0.125301
+
+DIAGNOSTIC FINDINGS
+1. Correct predictions have higher average confidence than incorrect predictions.
+2. At least 90% of predictions are below the 0.50 confidence threshold.
+3. The model never reaches 0.50 confidence on the evaluated test predictions.
+4. Mean confidence across test predictions is 0.1032.
+5. Expected Calibration Error is 0.125301.

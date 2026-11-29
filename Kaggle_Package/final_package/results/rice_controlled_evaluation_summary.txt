@@ -1,0 +1,14 @@
+Pestora — Rice Pest Controlled Improved Model Evaluation
+============================================================
+
+Test samples       : 779
+Test loss          : 2.415985
+Controlled accuracy: 22.85%
+Baseline accuracy  : 20.92%
+Fine-tuned accuracy: 17.59%
+Change vs baseline : +1.93 pp
+Change vs fine-tuned: +5.26 pp
+Result             : IMPROVED
+
+Best F1 class      : Rice water weevil (0.4369)
+Lowest F1 class    : Paddy stem maggot (0.0000)

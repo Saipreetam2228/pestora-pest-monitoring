@@ -1,0 +1,146 @@
+Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=Pestora — Rice Pest Baseline Model
+Classification Report
+=
+
+Project       : Pestora
+Version       : Rice Pest Model v2
+Model         : Pestora_Rice_MobileNetV2
+Test Accuracy : 0.209243
+Test Loss     : 2.415018
+
+                       precision    recall  f1-score   support
+
+     Rice leaf roller     0.0000    0.0000    0.0000        61
+Rice leaf caterpillar     0.3333    0.0417    0.0741        48
+    Paddy stem maggot     0.0000    0.0000    0.0000        33
+   Asiatic rice borer     0.1667    0.3600    0.2278        75
+    Yellow rice borer     0.7000    0.1522    0.2500        46
+      Rice gall midge     0.0000    0.0000    0.0000        80
+   Brown plant hopper     0.2381    0.3448    0.2817        29
+        Rice stem fly     0.1818    0.3063    0.2282       111
+    Rice water weevil     0.2674    0.5750    0.3651       120
+     Rice leaf hopper     0.1818    0.1429    0.1600        70
+      Rice shell pest     0.1538    0.0417    0.0656        48
+               Thrips     0.0625    0.0345    0.0444        58
+
+             accuracy                         0.2092       779
+            macro avg     0.1905    0.1666    0.1414       779
+         weighted avg     0.1844    0.2092    0.1622       779

@@ -1,0 +1,39 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "test_image": "0 (0).jpg",
+    "true_class_id": 0,
+    "true_pest": "Rice leaf roller",
+    "predicted_class_id": 0,
+    "predicted_pest": "Rice leaf roller",
+    "confidence": 0.09023518115282059,
+    "decision": "ABSTAIN",
+    "decision_threshold": 0.104785,
+    "prediction_correct": true,
+    "top_3_predictions": [
+        {
+            "class_id": 0,
+            "confidence": 0.09023518115282059,
+            "pest_name": "Rice leaf roller",
+            "rank": 1
+        },
+        {
+            "class_id": 11,
+            "confidence": 0.08798299729824066,
+            "pest_name": "Thrips",
+            "rank": 2
+        },
+        {
+            "class_id": 7,
+            "confidence": 0.08596526831388474,
+            "pest_name": "Rice stem fly",
+            "rank": 3
+        }
+    ],
+    "health_status": "healthy",
+    "health_http_status": 200,
+    "home_http_status": 200,
+    "predict_http_status": 200,
+    "validation_status": "PASSED"
+}

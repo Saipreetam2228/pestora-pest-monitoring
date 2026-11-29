@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Pestora — Rice Pest Detection</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family:
+        Inter,
+        Arial,
+        sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f5f7f2,
+            #e8f1e8
+        );
+
+    min-height: 100vh;
+    color: #1f2933;
+}
+
+.container {
+    width: min(1000px, 92%);
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+.header p {
+    margin-top: 10px;
+    color: #667085;
+    font-size: 17px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow:
+        0 12px 40px
+        rgba(0, 0, 0, 0.08);
+}
+
+.upload-area {
+    border: 2px dashed #b8c2b8;
+    border-radius: 16px;
+    padding: 45px 25px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.upload-area:hover {
+    border-color: #6b8e6b;
+    background: #f8fbf8;
+}
+
+.upload-area input {
+    display: none;
+}
+
+.preview {
+    display: none;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.preview img {
+    max-width: 320px;
+    max-height: 320px;
+    border-radius: 14px;
+}
+
+.button {
+    display: block;
+    margin: 25px auto 0;
+
+    padding: 14px 28px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.results {
+    display: none;
+    margin-top: 30px;
+}
+
+.result-main {
+    text-align: center;
+    padding: 25px;
+    border-radius: 16px;
+    background: #f7faf7;
+}
+
+.result-main h2 {
+    margin-bottom: 10px;
+}
+
+.confidence {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.decision {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.top3 {
+    margin-top: 25px;
+}
+
+.prediction {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.info {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 12px;
+    background: #f5f6f7;
+    font-size: 14px;
+    color: #667085;
+}
+
+.error {
+    margin-top: 20px;
+    color: #b42318;
+    text-align: center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>Pestora</h1>
+
+        <p>
+            Confidence-Aware Rice Pest Detection
+        </p>
+
+    </div>
+
+
+    <div class="card">
+
+        <label class="upload-area">
+
+            <strong>
+                Upload a rice pest image
+            </strong>
+
+            <p>
+                Click here to select an image
+            </p>
+
+            <input
+                id="imageInput"
+                type="file"
+                accept="image/*"
+            >
+
+        </label>
+
+
+        <div
+            id="preview"
+            class="preview"
+        >
+
+            <img id="previewImage">
+
+        </div>
+
+
+        <button
+            id="predictButton"
+            class="button"
+            disabled
+        >
+            Analyze Image
+        </button>
+
+
+        <div
+            id="error"
+            class="error"
+        ></div>
+
+
+        <div
+            id="results"
+            class="results"
+        >
+
+            <div class="result-main">
+
+                <h2 id="prediction"></h2>
+
+                <div
+                    id="confidence"
+                    class="confidence"
+                ></div>
+
+                <div
+                    id="decision"
+                    class="decision"
+                ></div>
+
+            </div>
+
+
+            <div class="top3">
+
+                <h3>
+                    Top-3 Predictions
+                </h3>
+
+                <div id="top3List"></div>
+
+            </div>
+
+
+            <div class="info">
+
+                Decision threshold:
+                <strong>0.104785</strong>
+
+                <br><br>
+
+                Pestora accepts a prediction only
+                when confidence reaches the validated
+                threshold. Otherwise, the system
+                abstains rather than presenting the
+                prediction as reliable.
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+const imageInput =
+    document.getElementById("imageInput");
+
+const preview =
+    document.getElementById("preview");
+
+const previewImage =
+    document.getElementById("previewImage");
+
+const predictButton =
+    document.getElementById("predictButton");
+
+const results =
+    document.getElementById("results");
+
+const prediction =
+    document.getElementById("prediction");
+
+const confidence =
+    document.getElementById("confidence");
+
+const decision =
+    document.getElementById("decision");
+
+const top3List =
+    document.getElementById("top3List");
+
+const errorBox =
+    document.getElementById("error");
+
+
+imageInput.addEventListener(
+    "change",
+    function () {
+
+        const file =
+            imageInput.files[0];
+
+        if (!file) {
+            return;
+        }
+
+        previewImage.src =
+            URL.createObjectURL(file);
+
+        preview.style.display =
+            "block";
+
+        predictButton.disabled =
+            false;
+
+        results.style.display =
+            "none";
+
+        errorBox.textContent =
+            "";
+
+    }
+);
+
+
+predictButton.addEventListener(
+    "click",
+    async function () {
+
+        const file =
+            imageInput.files[0];
+
+        if (!file) {
+            return;
+        }
+
+        const formData =
+            new FormData();
+
+        formData.append(
+            "image",
+            file
+        );
+
+        predictButton.disabled =
+            true;
+
+        predictButton.textContent =
+            "Analyzing...";
+
+        errorBox.textContent =
+            "";
+
+        try {
+
+            const response =
+                await fetch(
+                    "/predict",
+                    {
+                        method: "POST",
+                        body: formData
+                    }
+                );
+
+            const data =
+                await response.json();
+
+            if (!response.ok) {
+                throw new Error(
+                    data.error ||
+                    "Prediction failed"
+                );
+            }
+
+            const result =
+                data.result;
+
+            prediction.textContent =
+                result.predicted_pest;
+
+            confidence.textContent =
+                (
+                    result.confidence * 100
+                ).toFixed(2) + "% confidence";
+
+            decision.textContent =
+                result.decision;
+
+            top3List.innerHTML = "";
+
+            result.top_3_predictions
+                .forEach(
+                    function (item) {
+
+                        const row =
+                            document.createElement(
+                                "div"
+                            );
+
+                        row.className =
+                            "prediction";
+
+                        row.innerHTML =
+                            `
+                            <span>
+                                #${item.rank}
+                                ${item.pest_name}
+                            </span>
+
+                            <strong>
+                                ${(item.confidence * 100)
+                                    .toFixed(2)}%
+                            </strong>
+                            `;
+
+                        top3List.appendChild(row);
+
+                    }
+                );
+
+            results.style.display =
+                "block";
+
+        }
+        catch (error) {
+
+            errorBox.textContent =
+                error.message;
+
+        }
+        finally {
+
+            predictButton.disabled =
+                false;
+
+            predictButton.textContent =
+                "Analyze Image";
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+
+</html>

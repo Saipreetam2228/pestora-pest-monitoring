@@ -1,0 +1,2 @@
+true_class_id,true_pest,predicted_class_id,predicted_pest,confidence,decision,decision_threshold,prediction_correct,health_http_status,home_http_status,predict_http_status,validation_status
+0,Rice leaf roller,0,Rice leaf roller,0.09023518115282059,ABSTAIN,0.104785,True,200,200,200,PASSED

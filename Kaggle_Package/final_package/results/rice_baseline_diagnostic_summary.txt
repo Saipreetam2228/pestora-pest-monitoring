@@ -1,0 +1,29 @@
+============================================================
+Pestora — Baseline Diagnostic Summary
+============================================================
+
+Project  : Pestora
+Version  : Rice Pest Model v2
+
+BASELINE PERFORMANCE
+------------------------------------------------------------
+Test samples : 779
+Correct      : 163
+Incorrect    : 616
+Accuracy     : 20.92%
+Error rate   : 79.08%
+
+DIAGNOSTIC FINDINGS
+------------------------------------------------------------
+1. Baseline accuracy is below 40%, so the model is not suitable for final deployment.
+2. 6 classes have accuracy at or below 10%: Rice leaf roller, Paddy stem maggot, Rice gall midge, Thrips, Rice shell pest, Rice leaf caterpillar.
+3. The model shows substantial confusion between multiple rice-pest classes.
+4. More than 80% of test predictions are below the 0.50 confidence threshold.
+
+RECOMMENDED NEXT STEP
+------------------------------------------------------------
+MobileNetV2 fine-tuning using a low learning rate.
+
+BASELINE PROTECTION
+------------------------------------------------------------
+The baseline model must remain unchanged and will be used as the comparison model.

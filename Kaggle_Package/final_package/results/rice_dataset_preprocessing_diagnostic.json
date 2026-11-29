@@ -1,0 +1,30 @@
+{
+    "project_name": "Pestora",
+    "project_version": "Rice Pest Model v2",
+    "total_references": 605,
+    "training_images": 484,
+    "validation_images": 60,
+    "testing_images": 61,
+    "missing_files": 0,
+    "corrupt_files": 0,
+    "train_validation_overlap": 0,
+    "train_test_overlap": 0,
+    "validation_test_overlap": 0,
+    "duplicate_groups": 0,
+    "additional_duplicate_files": 0,
+    "unique_image_dimensions": 1,
+    "image_modes": {
+        "RGB": 605
+    },
+    "raw_pixel_min": 0.0,
+    "raw_pixel_max": 255.0,
+    "raw_pixel_mean": 133.49053955078125,
+    "normalized_pixel_min": 0.0,
+    "normalized_pixel_max": 1.0,
+    "normalized_pixel_mean": 0.5234923362731934,
+    "augmented_pixel_min": 0.0,
+    "augmented_pixel_max": 1.0625081062316895,
+    "augmented_pixel_mean": 0.5242770910263062,
+    "augmentation_exceeds_zero_one": true,
+    "diagnostic_status": "COMPLETED"
+}

@@ -1,0 +1,36 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "model_file": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_controlled_best.keras",
+    "num_classes": 12,
+    "test_samples": 779,
+    "decision_threshold": 0.104785,
+    "overall_accuracy": 0.2490372272143774,
+    "overall_accuracy_percentage": 24.90372272143774,
+    "accepted_predictions": 195,
+    "abstained_predictions": 584,
+    "coverage": 0.2503209242618742,
+    "coverage_percentage": 25.03209242618742,
+    "abstention_rate": 0.7496790757381258,
+    "abstention_rate_percentage": 74.96790757381258,
+    "accepted_correct": 65,
+    "accepted_incorrect": 130,
+    "accepted_accuracy": 0.3333333333333333,
+    "accepted_accuracy_percentage": 33.33333333333333,
+    "accepted_error_rate": 0.6666666666666666,
+    "accepted_error_rate_percentage": 66.66666666666666,
+    "decision_rule": {
+        "accept": "confidence >= 0.104785",
+        "abstain": "confidence < 0.104785"
+    },
+    "validation": {
+        "same_verified_test_predictions": true,
+        "decision_rule_validated": true,
+        "threshold_constraints_validated": true,
+        "confidence_range_validated": true,
+        "no_model_training": true,
+        "no_model_modification": true
+    },
+    "generated_at": "2026-08-29T14:13:22.365708"
+}

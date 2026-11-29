@@ -1,0 +1,36 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "test_samples": 779,
+    "correct_predictions": 178,
+    "incorrect_predictions": 601,
+    "accuracy": 0.22849807445442877,
+    "confidence_statistics": {
+        "total_samples": 779,
+        "correct_predictions": 178,
+        "incorrect_predictions": 601,
+        "accuracy": 0.22849807445442877,
+        "minimum_confidence": 0.0856195166707038,
+        "maximum_confidence": 0.1938721388578415,
+        "mean_confidence": 0.10319684793041664,
+        "median_confidence": 0.0982069000601768,
+        "std_confidence": 0.016146933131730584,
+        "q25_confidence": 0.0935120061039924,
+        "q75_confidence": 0.104474451392889
+    },
+    "correct_mean_confidence": 0.10706212974331349,
+    "incorrect_mean_confidence": 0.10205205564639726,
+    "confidence_separation": 0.005010074096916228,
+    "low_confidence_threshold": 0.5,
+    "low_confidence_samples": 779,
+    "low_confidence_rate": 1.0,
+    "expected_calibration_error": 0.12530122652401213,
+    "diagnostic_findings": [
+        "Correct predictions have higher average confidence than incorrect predictions.",
+        "At least 90% of predictions are below the 0.50 confidence threshold.",
+        "The model never reaches 0.50 confidence on the evaluated test predictions.",
+        "Mean confidence across test predictions is 0.1032.",
+        "Expected Calibration Error is 0.125301."
+    ]
+}

@@ -1,0 +1,18 @@
+Pestora — Rice Pest Confidence & Prediction Reliability Analysis
+============================================================
+
+Best model: Controlled
+Test samples: 779
+Test accuracy: 24.90%
+Mean confidence: 0.103601
+Median confidence: 0.097797
+Minimum confidence: 0.086114
+Maximum confidence: 0.249082
+High-confidence wrong predictions: 0
+Confidence status: VERY_LOW_CONFIDENCE
+
+Interpretation:
+- Model predictions are generally low-confidence.
+- Confidence calibration should be investigated.
+
+Next stage: confidence calibration and confidence-aware decision threshold design.

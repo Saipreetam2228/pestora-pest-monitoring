@@ -1,0 +1,30 @@
+Pestora — Final Confidence-Aware Rice Pest Inference Validation
+======================================================================
+
+Project        : Pestora
+Version        : Rice Pest Model v2
+Model          : Pestora_Rice_MobileNetV2_Controlled
+Test samples   : 779
+
+Decision threshold : 0.104785
+Overall accuracy   : 24.90%
+Accepted           : 195
+Abstained          : 584
+Coverage           : 25.03%
+Accepted accuracy  : 33.33%
+Accepted error rate: 66.67%
+
+Decision Rule
+----------------------------------------------------------------------
+ACCEPT  when confidence >= 0.104785
+ABSTAIN when confidence < 0.104785
+
+Validation Status
+----------------------------------------------------------------------
+✓ Same verified test predictions used
+✓ Decision threshold validated
+✓ Confidence range validated
+✓ Accepted predictions validated
+✓ Abstained predictions validated
+✓ No model trained
+✓ No model modified

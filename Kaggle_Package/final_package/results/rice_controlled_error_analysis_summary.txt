@@ -1,0 +1,59 @@
+
+============================================================
+Pestora — Controlled Improved Model Error Analysis
+============================================================
+
+Project        : Pestora
+Version        : Rice Pest Model v2
+Model          : Pestora_Rice_MobileNetV2_Controlled
+
+Test samples   : 779
+
+Correct        : 178
+Incorrect      : 601
+
+Accuracy       : 22.85%
+Error rate     : 77.15%
+
+------------------------------------------------------------
+Class Performance
+------------------------------------------------------------
+
+Best class:
+  8 → Rice water weevil
+  Accuracy: 59.17%
+
+Worst class:
+  2 → Paddy stem maggot
+  Accuracy: 0.00%
+
+Critical classes (≤10%) : 5
+Weak classes (10–30%)   : 4
+Classes ≥30%            : 3
+
+------------------------------------------------------------
+Confidence
+------------------------------------------------------------
+
+Threshold             : 0.50
+Low-confidence samples: 779
+Low-confidence rate   : 100.00%
+
+------------------------------------------------------------
+Top Confusion Patterns
+------------------------------------------------------------
+
+Asiatic rice borer → Yellow rice borer (34 samples)
+Rice stem fly → Rice gall midge (27 samples)
+Rice stem fly → Rice water weevil (26 samples)
+Rice leaf hopper → Yellow rice borer (21 samples)
+Rice gall midge → Rice water weevil (21 samples)
+Thrips → Rice water weevil (21 samples)
+Rice stem fly → Yellow rice borer (17 samples)
+Rice leaf caterpillar → Yellow rice borer (15 samples)
+Rice water weevil → Rice gall midge (15 samples)
+Rice leaf roller → Rice gall midge (15 samples)
+
+============================================================
+Controlled Model Error Analysis Completed
+============================================================

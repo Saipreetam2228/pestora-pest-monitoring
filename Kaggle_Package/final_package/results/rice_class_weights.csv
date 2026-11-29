@@ -1,0 +1,13 @@
+class_id,pest_name,training_images,class_weight
+0,Rice leaf roller,484,1.065255
+1,Rice leaf caterpillar,380,1.356798
+2,Paddy stem maggot,260,1.983013
+3,Asiatic rice borer,596,0.865073
+4,Yellow rice borer,364,1.416438
+5,Rice gall midge,632,0.815796
+6,Brown plant hopper,232,2.222342
+7,Rice stem fly,888,0.580612
+8,Rice water weevil,955,0.539878
+9,Rice leaf hopper,548,0.940845
+10,Rice shell pest,384,1.342665
+11,Thrips,464,1.111171

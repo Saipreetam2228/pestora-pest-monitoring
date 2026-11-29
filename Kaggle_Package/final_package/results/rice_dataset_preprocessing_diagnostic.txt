@@ -1,0 +1,27 @@
+Pestora — Rice Pest Dataset & Preprocessing Diagnostic
+============================================================
+Project       : Pestora
+Version       : Rice Pest Model v2
+
+Training      : 484
+Validation    : 60
+Testing       : 61
+
+Missing files : 0
+Corrupt files : 0
+Duplicate groups : 0
+
+Image dimensions:
+  Unique dimensions : 1
+  Width range       : 416 - 416
+  Height range      : 416 - 416
+
+Pixel range diagnostic:
+  Raw       : 0.000000 - 255.000000
+  [0,1]     : 0.000000 - 1.000000
+  Augmented : 0.000000 - 1.062508
+
+WARNING: Augmentation produces values outside [0,1].
+
+No model training was performed in Cell 15.
+This cell is diagnostic only.

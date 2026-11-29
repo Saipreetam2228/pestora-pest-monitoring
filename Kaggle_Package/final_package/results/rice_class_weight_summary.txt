@@ -1,0 +1,20 @@
+Pestora — Rice Pest Class Weight Summary
+============================================================
+
+Total training images: 6187
+Number of classes: 12
+
+Class distribution and weights:
+
+00 | Rice leaf roller             | Images:  484 | Weight: 1.065255
+01 | Rice leaf caterpillar        | Images:  380 | Weight: 1.356798
+02 | Paddy stem maggot            | Images:  260 | Weight: 1.983013
+03 | Asiatic rice borer           | Images:  596 | Weight: 0.865073
+04 | Yellow rice borer            | Images:  364 | Weight: 1.416438
+05 | Rice gall midge              | Images:  632 | Weight: 0.815796
+06 | Brown plant hopper           | Images:  232 | Weight: 2.222342
+07 | Rice stem fly                | Images:  888 | Weight: 0.580612
+08 | Rice water weevil            | Images:  955 | Weight: 0.539878
+09 | Rice leaf hopper             | Images:  548 | Weight: 0.940845
+10 | Rice shell pest              | Images:  384 | Weight: 1.342665
+11 | Thrips                       | Images:  464 | Weight: 1.111171

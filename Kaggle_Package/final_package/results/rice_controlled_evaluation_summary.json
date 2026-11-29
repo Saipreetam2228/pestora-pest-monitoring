@@ -1,0 +1,30 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "test_samples": 779,
+    "test_loss": 2.415985107421875,
+    "test_accuracy": 0.22849807445442877,
+    "test_accuracy_percentage": 22.849807445442877,
+    "baseline_test_accuracy": 0.209243,
+    "baseline_test_accuracy_percentage": 20.924300000000002,
+    "finetuned_test_accuracy": 0.175866,
+    "finetuned_test_accuracy_percentage": 17.5866,
+    "controlled_vs_baseline_percentage_points": 1.925507445442875,
+    "controlled_vs_finetuned_percentage_points": 5.263207445442877,
+    "result_vs_baseline": "IMPROVED",
+    "best_f1_class": {
+        "class_id": 8,
+        "pest_name": "Rice water weevil",
+        "f1_score": 0.4369230769230769
+    },
+    "lowest_f1_class": {
+        "class_id": 2,
+        "pest_name": "Paddy stem maggot",
+        "f1_score": 0.0
+    },
+    "same_unseen_test_set": true,
+    "baseline_preserved": true,
+    "finetuned_model_preserved": true,
+    "controlled_model_evaluated_separately": true
+}

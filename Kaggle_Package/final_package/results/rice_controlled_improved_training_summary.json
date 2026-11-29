@@ -1,0 +1,18 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "experiment": "Controlled Improved Model",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "baseline_model": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_best.keras",
+    "controlled_model": "/kaggle/working/pestora_rice/models/pestora_rice_mobilenetv2_controlled_best.keras",
+    "training_history": "/kaggle/working/pestora_rice/history/pestora_rice_controlled_training.json",
+    "training_config": "/kaggle/working/pestora_rice/config/rice_controlled_improved_training_config.json",
+    "completed_epochs": 7,
+    "best_epoch": 2,
+    "best_validation_accuracy": 0.27272728085517883,
+    "best_validation_loss": 2.3958516120910645,
+    "test_dataset_images": 779,
+    "baseline_preserved": true,
+    "preprocessing": "Corrected [0,1] augmentation pipeline",
+    "class_weighting": true
+}

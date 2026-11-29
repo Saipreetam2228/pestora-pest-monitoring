@@ -1,0 +1,110 @@
+true_class_id,true_pest,predicted_class_id,predicted_pest,confusion_count
+3,Asiatic rice borer,4,Yellow rice borer,34
+7,Rice stem fly,5,Rice gall midge,27
+7,Rice stem fly,8,Rice water weevil,26
+9,Rice leaf hopper,4,Yellow rice borer,21
+5,Rice gall midge,8,Rice water weevil,21
+11,Thrips,8,Rice water weevil,21
+7,Rice stem fly,4,Yellow rice borer,17
+1,Rice leaf caterpillar,4,Yellow rice borer,15
+8,Rice water weevil,5,Rice gall midge,15
+0,Rice leaf roller,5,Rice gall midge,15
+10,Rice shell pest,8,Rice water weevil,13
+9,Rice leaf hopper,8,Rice water weevil,12
+7,Rice stem fly,9,Rice leaf hopper,10
+5,Rice gall midge,4,Yellow rice borer,10
+8,Rice water weevil,9,Rice leaf hopper,10
+11,Thrips,3,Asiatic rice borer,9
+4,Yellow rice borer,9,Rice leaf hopper,9
+1,Rice leaf caterpillar,8,Rice water weevil,9
+3,Asiatic rice borer,9,Rice leaf hopper,9
+0,Rice leaf roller,8,Rice water weevil,9
+0,Rice leaf roller,4,Yellow rice borer,9
+6,Brown plant hopper,5,Rice gall midge,8
+11,Thrips,5,Rice gall midge,8
+2,Paddy stem maggot,8,Rice water weevil,8
+3,Asiatic rice borer,5,Rice gall midge,8
+11,Thrips,9,Rice leaf hopper,8
+3,Asiatic rice borer,8,Rice water weevil,7
+7,Rice stem fly,10,Rice shell pest,6
+10,Rice shell pest,9,Rice leaf hopper,6
+2,Paddy stem maggot,11,Thrips,6
+2,Paddy stem maggot,9,Rice leaf hopper,6
+1,Rice leaf caterpillar,9,Rice leaf hopper,6
+0,Rice leaf roller,3,Asiatic rice borer,6
+7,Rice stem fly,3,Asiatic rice borer,6
+2,Paddy stem maggot,5,Rice gall midge,6
+0,Rice leaf roller,9,Rice leaf hopper,5
+5,Rice gall midge,11,Thrips,5
+8,Rice water weevil,11,Thrips,5
+9,Rice leaf hopper,5,Rice gall midge,5
+9,Rice leaf hopper,1,Rice leaf caterpillar,5
+10,Rice shell pest,5,Rice gall midge,5
+7,Rice stem fly,6,Brown plant hopper,5
+7,Rice stem fly,11,Thrips,5
+6,Brown plant hopper,8,Rice water weevil,5
+8,Rice water weevil,1,Rice leaf caterpillar,5
+5,Rice gall midge,0,Rice leaf roller,5
+8,Rice water weevil,4,Yellow rice borer,5
+10,Rice shell pest,4,Yellow rice borer,4
+9,Rice leaf hopper,3,Asiatic rice borer,4
+1,Rice leaf caterpillar,5,Rice gall midge,4
+5,Rice gall midge,9,Rice leaf hopper,4
+10,Rice shell pest,0,Rice leaf roller,4
+5,Rice gall midge,6,Brown plant hopper,4
+0,Rice leaf roller,11,Thrips,4
+0,Rice leaf roller,7,Rice stem fly,4
+7,Rice stem fly,1,Rice leaf caterpillar,3
+8,Rice water weevil,6,Brown plant hopper,3
+8,Rice water weevil,7,Rice stem fly,3
+10,Rice shell pest,7,Rice stem fly,3
+9,Rice leaf hopper,0,Rice leaf roller,3
+11,Thrips,0,Rice leaf roller,3
+3,Asiatic rice borer,1,Rice leaf caterpillar,3
+1,Rice leaf caterpillar,3,Asiatic rice borer,3
+5,Rice gall midge,7,Rice stem fly,3
+3,Asiatic rice borer,10,Rice shell pest,3
+1,Rice leaf caterpillar,11,Thrips,3
+4,Yellow rice borer,8,Rice water weevil,3
+4,Yellow rice borer,1,Rice leaf caterpillar,3
+4,Yellow rice borer,0,Rice leaf roller,2
+0,Rice leaf roller,1,Rice leaf caterpillar,2
+2,Paddy stem maggot,7,Rice stem fly,2
+3,Asiatic rice borer,11,Thrips,2
+6,Brown plant hopper,4,Yellow rice borer,2
+6,Brown plant hopper,11,Thrips,2
+5,Rice gall midge,3,Asiatic rice borer,2
+9,Rice leaf hopper,11,Thrips,2
+7,Rice stem fly,0,Rice leaf roller,2
+11,Thrips,1,Rice leaf caterpillar,2
+10,Rice shell pest,3,Asiatic rice borer,2
+10,Rice shell pest,11,Thrips,2
+8,Rice water weevil,10,Rice shell pest,2
+3,Asiatic rice borer,7,Rice stem fly,1
+3,Asiatic rice borer,0,Rice leaf roller,1
+2,Paddy stem maggot,6,Brown plant hopper,1
+2,Paddy stem maggot,10,Rice shell pest,1
+2,Paddy stem maggot,3,Asiatic rice borer,1
+2,Paddy stem maggot,0,Rice leaf roller,1
+1,Rice leaf caterpillar,10,Rice shell pest,1
+1,Rice leaf caterpillar,7,Rice stem fly,1
+2,Paddy stem maggot,4,Yellow rice borer,1
+0,Rice leaf roller,6,Brown plant hopper,1
+0,Rice leaf roller,10,Rice shell pest,1
+1,Rice leaf caterpillar,0,Rice leaf roller,1
+4,Yellow rice borer,7,Rice stem fly,1
+4,Yellow rice borer,6,Brown plant hopper,1
+4,Yellow rice borer,5,Rice gall midge,1
+3,Asiatic rice borer,6,Brown plant hopper,1
+5,Rice gall midge,1,Rice leaf caterpillar,1
+5,Rice gall midge,10,Rice shell pest,1
+6,Brown plant hopper,1,Rice leaf caterpillar,1
+6,Brown plant hopper,3,Asiatic rice borer,1
+8,Rice water weevil,0,Rice leaf roller,1
+6,Brown plant hopper,10,Rice shell pest,1
+6,Brown plant hopper,9,Rice leaf hopper,1
+9,Rice leaf hopper,7,Rice stem fly,1
+10,Rice shell pest,6,Brown plant hopper,1
+11,Thrips,2,Paddy stem maggot,1
+11,Thrips,4,Yellow rice borer,1
+11,Thrips,10,Rice shell pest,1

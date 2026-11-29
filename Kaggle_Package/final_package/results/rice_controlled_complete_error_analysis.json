@@ -1,0 +1,135 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "analysis": "Controlled Improved Model Error & Confusion Analysis",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "test_samples": 779,
+    "correct_predictions": 178,
+    "incorrect_predictions": 601,
+    "accuracy": 0.228498,
+    "accuracy_percentage": 22.8498,
+    "error_rate_percentage": 77.1502,
+    "confidence_threshold": 0.5,
+    "low_confidence_samples": 779,
+    "low_confidence_rate_percentage": 100.0,
+    "critical_classes_count": 5,
+    "weak_classes_count": 4,
+    "classes_at_or_above_30_percent": 3,
+    "best_class": {
+        "class_id": 8,
+        "pest_name": "Rice water weevil",
+        "accuracy_percentage": 59.1667
+    },
+    "worst_class": {
+        "class_id": 2,
+        "pest_name": "Paddy stem maggot",
+        "accuracy_percentage": 0.0
+    },
+    "top_confusions": [
+        {
+            "true_class_id": 3,
+            "true_pest": "Asiatic rice borer",
+            "predicted_class_id": 4,
+            "predicted_pest": "Yellow rice borer",
+            "count": 34
+        },
+        {
+            "true_class_id": 7,
+            "true_pest": "Rice stem fly",
+            "predicted_class_id": 5,
+            "predicted_pest": "Rice gall midge",
+            "count": 27
+        },
+        {
+            "true_class_id": 7,
+            "true_pest": "Rice stem fly",
+            "predicted_class_id": 8,
+            "predicted_pest": "Rice water weevil",
+            "count": 26
+        },
+        {
+            "true_class_id": 9,
+            "true_pest": "Rice leaf hopper",
+            "predicted_class_id": 4,
+            "predicted_pest": "Yellow rice borer",
+            "count": 21
+        },
+        {
+            "true_class_id": 5,
+            "true_pest": "Rice gall midge",
+            "predicted_class_id": 8,
+            "predicted_pest": "Rice water weevil",
+            "count": 21
+        },
+        {
+            "true_class_id": 11,
+            "true_pest": "Thrips",
+            "predicted_class_id": 8,
+            "predicted_pest": "Rice water weevil",
+            "count": 21
+        },
+        {
+            "true_class_id": 7,
+            "true_pest": "Rice stem fly",
+            "predicted_class_id": 4,
+            "predicted_pest": "Yellow rice borer",
+            "count": 17
+        },
+        {
+            "true_class_id": 1,
+            "true_pest": "Rice leaf caterpillar",
+            "predicted_class_id": 4,
+            "predicted_pest": "Yellow rice borer",
+            "count": 15
+        },
+        {
+            "true_class_id": 8,
+            "true_pest": "Rice water weevil",
+            "predicted_class_id": 5,
+            "predicted_pest": "Rice gall midge",
+            "count": 15
+        },
+        {
+            "true_class_id": 0,
+            "true_pest": "Rice leaf roller",
+            "predicted_class_id": 5,
+            "predicted_pest": "Rice gall midge",
+            "count": 15
+        },
+        {
+            "true_class_id": 10,
+            "true_pest": "Rice shell pest",
+            "predicted_class_id": 8,
+            "predicted_pest": "Rice water weevil",
+            "count": 13
+        },
+        {
+            "true_class_id": 9,
+            "true_pest": "Rice leaf hopper",
+            "predicted_class_id": 8,
+            "predicted_pest": "Rice water weevil",
+            "count": 12
+        },
+        {
+            "true_class_id": 7,
+            "true_pest": "Rice stem fly",
+            "predicted_class_id": 9,
+            "predicted_pest": "Rice leaf hopper",
+            "count": 10
+        },
+        {
+            "true_class_id": 5,
+            "true_pest": "Rice gall midge",
+            "predicted_class_id": 4,
+            "predicted_pest": "Yellow rice borer",
+            "count": 10
+        },
+        {
+            "true_class_id": 8,
+            "true_pest": "Rice water weevil",
+            "predicted_class_id": 9,
+            "predicted_pest": "Rice leaf hopper",
+            "count": 10
+        }
+    ]
+}

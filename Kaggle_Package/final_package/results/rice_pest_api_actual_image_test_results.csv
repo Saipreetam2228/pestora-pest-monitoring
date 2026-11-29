@@ -1,0 +1,13 @@
+true_class_id,true_pest,predicted_class_id,predicted_pest,confidence,decision,prediction_correct,decision_rule_valid,image_path
+0,Rice leaf roller,0,Rice leaf roller,0.090235,ABSTAIN,True,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (0).jpg
+1,Rice leaf caterpillar,8,Rice water weevil,0.091559,ABSTAIN,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (0).jpg
+2,Paddy stem maggot,0,Rice leaf roller,0.093937,ABSTAIN,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (0).jpg
+3,Asiatic rice borer,9,Rice leaf hopper,0.098148,ABSTAIN,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (0).jpg
+4,Yellow rice borer,7,Rice stem fly,0.095508,ABSTAIN,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (0).jpg
+5,Rice gall midge,9,Rice leaf hopper,0.10702,ACCEPT,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (0).jpg
+6,Brown plant hopper,4,Yellow rice borer,0.098246,ABSTAIN,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (0).jpg
+7,Rice stem fly,6,Brown plant hopper,0.09644,ABSTAIN,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (0).jpg
+8,Rice water weevil,8,Rice water weevil,0.179548,ACCEPT,True,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (0).jpg
+9,Rice leaf hopper,5,Rice gall midge,0.093994,ABSTAIN,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (0).jpg
+10,Rice shell pest,1,Rice leaf caterpillar,0.098766,ABSTAIN,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (0).jpg
+11,Thrips,5,Rice gall midge,0.094665,ABSTAIN,False,True,/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (0).jpg

@@ -1,0 +1,54 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "created_at": "2026-08-29T14:35:35.162868",
+    "model": {
+        "name": "Pestora_Rice_MobileNetV2_Controlled",
+        "file": "pestora_rice_mobilenetv2_controlled_best.keras",
+        "input_size": [
+            224,
+            224
+        ],
+        "num_classes": 12,
+        "class_names": [
+            "Rice leaf roller",
+            "Rice leaf caterpillar",
+            "Paddy stem maggot",
+            "Asiatic rice borer",
+            "Yellow rice borer",
+            "Rice gall midge",
+            "Brown plant hopper",
+            "Rice stem fly",
+            "Rice water weevil",
+            "Rice leaf hopper",
+            "Rice shell pest",
+            "Thrips"
+        ]
+    },
+    "confidence_aware_decision": {
+        "threshold": 0.104785,
+        "rule_accept": "confidence >= 0.104785",
+        "rule_abstain": "confidence < 0.104785"
+    },
+    "application": {
+        "framework": "Flask",
+        "web_interface": "templates/index.html",
+        "health_endpoint": "/health",
+        "prediction_endpoint": "/predict"
+    },
+    "validation": {
+        "end_to_end_validation": true,
+        "real_image_test": true,
+        "api_validation": true,
+        "confidence_aware_decision_validation": true,
+        "model_modified": false,
+        "model_retrained": false
+    },
+    "package_contents": {
+        "model": true,
+        "web_application": true,
+        "results": 89,
+        "configurations": 36,
+        "plots": 24
+    }
+}

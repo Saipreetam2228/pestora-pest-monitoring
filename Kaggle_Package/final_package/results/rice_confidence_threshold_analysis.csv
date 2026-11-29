@@ -1,0 +1,6 @@
+confidence_threshold,accepted_predictions,rejected_predictions,coverage,coverage_percentage,accepted_accuracy,accepted_accuracy_percentage
+0.5,0,779,0.0,0.0,,
+0.6,0,779,0.0,0.0,,
+0.7,0,779,0.0,0.0,,
+0.8,0,779,0.0,0.0,,
+0.9,0,779,0.0,0.0,,

@@ -1,0 +1,19 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "model_verified": true,
+    "model_modified": false,
+    "model_trained": false,
+    "class_count": 12,
+    "image_size": [
+        224,
+        224
+    ],
+    "decision_threshold": 0.104785,
+    "health_endpoint_verified": true,
+    "prediction_endpoint_verified": true,
+    "missing_image_validation": true,
+    "top_3_supported": true,
+    "confidence_aware_decision_supported": true,
+    "status": "READY"
+}

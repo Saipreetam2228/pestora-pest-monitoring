@@ -1,0 +1,28 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "images_inspected": 32,
+    "raw_range": [
+        0.0,
+        255.0
+    ],
+    "normalized_range": [
+        0.0,
+        1.0
+    ],
+    "augmented_range": [
+        0.0,
+        1.0
+    ],
+    "augmentation_range_valid": true,
+    "mean_pixel_difference": 0.13996469974517822,
+    "max_pixel_difference": 1.0,
+    "shape": [
+        32,
+        224,
+        224,
+        3
+    ],
+    "models_modified": false,
+    "dataset_modified": false
+}

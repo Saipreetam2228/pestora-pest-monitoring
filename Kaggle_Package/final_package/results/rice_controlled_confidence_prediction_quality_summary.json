@@ -1,0 +1,30 @@
+{
+    "project": "Pestora",
+    "version": "Rice Pest Model v2",
+    "model": "Pestora_Rice_MobileNetV2_Controlled",
+    "test_samples": 779,
+    "accuracy": 0.22849807445442877,
+    "accuracy_percentage": 22.849807445442877,
+    "confidence_min": 0.0856195166707038,
+    "confidence_max": 0.1938721388578415,
+    "confidence_mean": 0.10319684793041664,
+    "confidence_median": 0.0982069000601768,
+    "confidence_std": 0.016157307005676896,
+    "correct_mean_confidence": 0.10706212974331349,
+    "incorrect_mean_confidence": 0.10205205564639726,
+    "confidence_separation": 0.005010074096916228,
+    "confidence_correctness_correlation": 0.1302758398659961,
+    "best_threshold_with_minimum_5_percent_coverage": 0.105,
+    "best_threshold_accuracy_percentage": 35.294117647058826,
+    "best_threshold_coverage_percentage": 24.005134788189988,
+    "diagnostic_findings": [
+        "The controlled model's saved top-1 confidence ranges from 0.085620 to 0.193872.",
+        "Mean top-1 confidence is 0.103197, while overall test accuracy is 22.85%.",
+        "Correct predictions have mean confidence 0.107062; incorrect predictions have mean confidence 0.102052.",
+        "The confidence-correctness correlation is 0.130276.",
+        "Best threshold among tested values with at least 5% coverage was 0.105, producing 35.29% accepted accuracy at 24.01% coverage."
+    ],
+    "model_modified": false,
+    "model_trained": false,
+    "baseline_modified": false
+}

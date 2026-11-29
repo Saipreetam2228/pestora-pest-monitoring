@@ -1,0 +1,780 @@
+sample_index,true_class_id,true_pest,predicted_class_id,predicted_pest,confidence,correct,error,confidence_category,correct_prediction,decision,decision_reason,accepted_prediction,accepted_class_id
+0,0,Rice leaf roller,6,Brown plant hopper,0.09126679,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+1,0,Rice leaf roller,4,Yellow rice borer,0.092711255,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+2,0,Rice leaf roller,0,Rice leaf roller,0.09017554,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+3,0,Rice leaf roller,9,Rice leaf hopper,0.08917414,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+4,0,Rice leaf roller,9,Rice leaf hopper,0.1095106,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+5,0,Rice leaf roller,9,Rice leaf hopper,0.09380374,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+6,0,Rice leaf roller,8,Rice water weevil,0.089839,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+7,0,Rice leaf roller,6,Brown plant hopper,0.09101792,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+8,0,Rice leaf roller,9,Rice leaf hopper,0.09959881,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+9,0,Rice leaf roller,3,Asiatic rice borer,0.09233441,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+10,0,Rice leaf roller,7,Rice stem fly,0.094683714,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+11,0,Rice leaf roller,7,Rice stem fly,0.09535445,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+12,0,Rice leaf roller,8,Rice water weevil,0.092640534,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+13,0,Rice leaf roller,9,Rice leaf hopper,0.09868344,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+14,0,Rice leaf roller,7,Rice stem fly,0.0914946,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+15,0,Rice leaf roller,6,Brown plant hopper,0.09141849,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+16,0,Rice leaf roller,5,Rice gall midge,0.103436925,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+17,0,Rice leaf roller,0,Rice leaf roller,0.08747721,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+18,0,Rice leaf roller,3,Asiatic rice borer,0.094782546,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+19,0,Rice leaf roller,4,Yellow rice borer,0.09585346,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+20,0,Rice leaf roller,3,Asiatic rice borer,0.094823785,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+21,0,Rice leaf roller,6,Brown plant hopper,0.09269206,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+22,0,Rice leaf roller,5,Rice gall midge,0.0929843,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+23,0,Rice leaf roller,5,Rice gall midge,0.101208955,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+24,0,Rice leaf roller,10,Rice shell pest,0.10361758,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+25,0,Rice leaf roller,6,Brown plant hopper,0.0887979,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+26,0,Rice leaf roller,9,Rice leaf hopper,0.08926092,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+27,0,Rice leaf roller,0,Rice leaf roller,0.09345769,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+28,0,Rice leaf roller,8,Rice water weevil,0.11693382,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+29,0,Rice leaf roller,0,Rice leaf roller,0.09284832,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+30,0,Rice leaf roller,8,Rice water weevil,0.15875155,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+31,0,Rice leaf roller,7,Rice stem fly,0.09328742,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+32,0,Rice leaf roller,0,Rice leaf roller,0.09079596,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+33,0,Rice leaf roller,5,Rice gall midge,0.08927135,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+34,0,Rice leaf roller,3,Asiatic rice borer,0.09358056,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+35,0,Rice leaf roller,9,Rice leaf hopper,0.09572539,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+36,0,Rice leaf roller,8,Rice water weevil,0.09251969,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+37,0,Rice leaf roller,4,Yellow rice borer,0.096395224,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+38,0,Rice leaf roller,4,Yellow rice borer,0.09509063,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+39,0,Rice leaf roller,0,Rice leaf roller,0.08907119,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+40,0,Rice leaf roller,5,Rice gall midge,0.097978786,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+41,0,Rice leaf roller,8,Rice water weevil,0.09965564,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+42,0,Rice leaf roller,5,Rice gall midge,0.10403634,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+43,0,Rice leaf roller,6,Brown plant hopper,0.09941693,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+44,0,Rice leaf roller,5,Rice gall midge,0.0964889,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+45,0,Rice leaf roller,1,Rice leaf caterpillar,0.0894238,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+46,0,Rice leaf roller,5,Rice gall midge,0.09028481,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+47,0,Rice leaf roller,8,Rice water weevil,0.1098137,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+48,0,Rice leaf roller,0,Rice leaf roller,0.08977095,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+49,0,Rice leaf roller,9,Rice leaf hopper,0.09957462,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+50,0,Rice leaf roller,4,Yellow rice borer,0.09338785,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+51,0,Rice leaf roller,0,Rice leaf roller,0.09046568,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+52,0,Rice leaf roller,8,Rice water weevil,0.091759294,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+53,0,Rice leaf roller,8,Rice water weevil,0.14419816,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+54,0,Rice leaf roller,8,Rice water weevil,0.10020206,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+55,0,Rice leaf roller,5,Rice gall midge,0.08955198,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+56,0,Rice leaf roller,8,Rice water weevil,0.14694412,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+57,0,Rice leaf roller,10,Rice shell pest,0.09831005,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+58,0,Rice leaf roller,1,Rice leaf caterpillar,0.08951091,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+59,0,Rice leaf roller,4,Yellow rice borer,0.09140666,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+60,0,Rice leaf roller,8,Rice water weevil,0.12132063,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+61,1,Rice leaf caterpillar,1,Rice leaf caterpillar,0.092546836,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+62,1,Rice leaf caterpillar,4,Yellow rice borer,0.09072401,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+63,1,Rice leaf caterpillar,1,Rice leaf caterpillar,0.12348171,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice leaf caterpillar,1
+64,1,Rice leaf caterpillar,11,Thrips,0.0916242,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+65,1,Rice leaf caterpillar,8,Rice water weevil,0.115281105,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+66,1,Rice leaf caterpillar,3,Asiatic rice borer,0.09803371,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+67,1,Rice leaf caterpillar,9,Rice leaf hopper,0.12474531,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+68,1,Rice leaf caterpillar,8,Rice water weevil,0.12919608,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+69,1,Rice leaf caterpillar,8,Rice water weevil,0.14390779,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+70,1,Rice leaf caterpillar,8,Rice water weevil,0.122171514,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+71,1,Rice leaf caterpillar,5,Rice gall midge,0.09477691,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+72,1,Rice leaf caterpillar,1,Rice leaf caterpillar,0.09114553,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+73,1,Rice leaf caterpillar,8,Rice water weevil,0.1038498,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+74,1,Rice leaf caterpillar,4,Yellow rice borer,0.09101578,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+75,1,Rice leaf caterpillar,8,Rice water weevil,0.09399572,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+76,1,Rice leaf caterpillar,10,Rice shell pest,0.09804227,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+77,1,Rice leaf caterpillar,5,Rice gall midge,0.09384199,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+78,1,Rice leaf caterpillar,1,Rice leaf caterpillar,0.09861649,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+79,1,Rice leaf caterpillar,8,Rice water weevil,0.10285505,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+80,1,Rice leaf caterpillar,8,Rice water weevil,0.18017684,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+81,1,Rice leaf caterpillar,4,Yellow rice borer,0.09428452,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+82,1,Rice leaf caterpillar,11,Thrips,0.09525475,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+83,1,Rice leaf caterpillar,1,Rice leaf caterpillar,0.09331531,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+84,1,Rice leaf caterpillar,9,Rice leaf hopper,0.09590993,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+85,1,Rice leaf caterpillar,8,Rice water weevil,0.12603132,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+86,1,Rice leaf caterpillar,4,Yellow rice borer,0.09942119,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+87,1,Rice leaf caterpillar,5,Rice gall midge,0.098541774,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+88,1,Rice leaf caterpillar,4,Yellow rice borer,0.103850655,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+89,1,Rice leaf caterpillar,4,Yellow rice borer,0.095186554,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+90,1,Rice leaf caterpillar,9,Rice leaf hopper,0.09912745,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+91,1,Rice leaf caterpillar,10,Rice shell pest,0.09461332,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+92,1,Rice leaf caterpillar,8,Rice water weevil,0.10145852,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+93,1,Rice leaf caterpillar,4,Yellow rice borer,0.09262765,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+94,1,Rice leaf caterpillar,1,Rice leaf caterpillar,0.09514996,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+95,1,Rice leaf caterpillar,10,Rice shell pest,0.10816041,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+96,1,Rice leaf caterpillar,4,Yellow rice borer,0.09302159,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+97,1,Rice leaf caterpillar,4,Yellow rice borer,0.08900017,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+98,1,Rice leaf caterpillar,5,Rice gall midge,0.102574,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+99,1,Rice leaf caterpillar,1,Rice leaf caterpillar,0.09476777,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+100,1,Rice leaf caterpillar,9,Rice leaf hopper,0.11040388,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+101,1,Rice leaf caterpillar,9,Rice leaf hopper,0.109295934,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+102,1,Rice leaf caterpillar,4,Yellow rice borer,0.095433384,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+103,1,Rice leaf caterpillar,5,Rice gall midge,0.10093008,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+104,1,Rice leaf caterpillar,4,Yellow rice borer,0.09801258,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+105,1,Rice leaf caterpillar,9,Rice leaf hopper,0.091533266,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+106,1,Rice leaf caterpillar,8,Rice water weevil,0.08856442,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+107,1,Rice leaf caterpillar,1,Rice leaf caterpillar,0.090811156,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+108,1,Rice leaf caterpillar,8,Rice water weevil,0.12259884,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+109,2,Paddy stem maggot,10,Rice shell pest,0.09892698,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+110,2,Paddy stem maggot,8,Rice water weevil,0.1332034,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+111,2,Paddy stem maggot,11,Thrips,0.087684184,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+112,2,Paddy stem maggot,8,Rice water weevil,0.1034148,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+113,2,Paddy stem maggot,8,Rice water weevil,0.09594789,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+114,2,Paddy stem maggot,5,Rice gall midge,0.09356317,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+115,2,Paddy stem maggot,5,Rice gall midge,0.091923945,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+116,2,Paddy stem maggot,8,Rice water weevil,0.11499341,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+117,2,Paddy stem maggot,5,Rice gall midge,0.09827665,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+118,2,Paddy stem maggot,8,Rice water weevil,0.10539272,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+119,2,Paddy stem maggot,4,Yellow rice borer,0.096593276,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+120,2,Paddy stem maggot,8,Rice water weevil,0.18441679,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+121,2,Paddy stem maggot,8,Rice water weevil,0.16815989,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+122,2,Paddy stem maggot,8,Rice water weevil,0.1324843,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+123,2,Paddy stem maggot,8,Rice water weevil,0.11444709,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+124,2,Paddy stem maggot,8,Rice water weevil,0.11067311,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+125,2,Paddy stem maggot,5,Rice gall midge,0.092890896,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+126,2,Paddy stem maggot,9,Rice leaf hopper,0.08702246,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+127,2,Paddy stem maggot,11,Thrips,0.092849396,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+128,2,Paddy stem maggot,6,Brown plant hopper,0.09731097,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+129,2,Paddy stem maggot,8,Rice water weevil,0.09247513,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+130,2,Paddy stem maggot,5,Rice gall midge,0.09299428,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+131,2,Paddy stem maggot,8,Rice water weevil,0.10900578,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+132,2,Paddy stem maggot,9,Rice leaf hopper,0.09413603,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+133,2,Paddy stem maggot,5,Rice gall midge,0.0932881,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+134,2,Paddy stem maggot,11,Thrips,0.089807615,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+135,2,Paddy stem maggot,8,Rice water weevil,0.09883332,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+136,2,Paddy stem maggot,8,Rice water weevil,0.11008134,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+137,2,Paddy stem maggot,11,Thrips,0.09322683,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+138,2,Paddy stem maggot,7,Rice stem fly,0.095682755,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+139,2,Paddy stem maggot,11,Thrips,0.08693883,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+140,2,Paddy stem maggot,11,Thrips,0.103810735,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+141,2,Paddy stem maggot,4,Yellow rice borer,0.09989288,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+142,3,Asiatic rice borer,8,Rice water weevil,0.10322187,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+143,3,Asiatic rice borer,8,Rice water weevil,0.116090566,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+144,3,Asiatic rice borer,1,Rice leaf caterpillar,0.09389906,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+145,3,Asiatic rice borer,4,Yellow rice borer,0.10341493,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+146,3,Asiatic rice borer,4,Yellow rice borer,0.10080659,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+147,3,Asiatic rice borer,5,Rice gall midge,0.10479181,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice gall midge,5
+148,3,Asiatic rice borer,4,Yellow rice borer,0.10255222,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+149,3,Asiatic rice borer,8,Rice water weevil,0.10502404,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+150,3,Asiatic rice borer,4,Yellow rice borer,0.09671048,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+151,3,Asiatic rice borer,8,Rice water weevil,0.11641224,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+152,3,Asiatic rice borer,4,Yellow rice borer,0.097816065,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+153,3,Asiatic rice borer,4,Yellow rice borer,0.09242468,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+154,3,Asiatic rice borer,8,Rice water weevil,0.09423996,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+155,3,Asiatic rice borer,9,Rice leaf hopper,0.09763149,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+156,3,Asiatic rice borer,10,Rice shell pest,0.093356706,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+157,3,Asiatic rice borer,9,Rice leaf hopper,0.11126234,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+158,3,Asiatic rice borer,4,Yellow rice borer,0.09634998,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+159,3,Asiatic rice borer,4,Yellow rice borer,0.10205728,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+160,3,Asiatic rice borer,4,Yellow rice borer,0.09731381,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+161,3,Asiatic rice borer,5,Rice gall midge,0.09895562,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+162,3,Asiatic rice borer,9,Rice leaf hopper,0.12259583,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+163,3,Asiatic rice borer,4,Yellow rice borer,0.098698035,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+164,3,Asiatic rice borer,4,Yellow rice borer,0.098839454,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+165,3,Asiatic rice borer,10,Rice shell pest,0.10907369,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+166,3,Asiatic rice borer,10,Rice shell pest,0.10083534,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+167,3,Asiatic rice borer,3,Asiatic rice borer,0.09217177,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+168,3,Asiatic rice borer,3,Asiatic rice borer,0.10155559,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+169,3,Asiatic rice borer,8,Rice water weevil,0.11043904,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+170,3,Asiatic rice borer,0,Rice leaf roller,0.09016872,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+171,3,Asiatic rice borer,4,Yellow rice borer,0.09326812,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+172,3,Asiatic rice borer,8,Rice water weevil,0.096806645,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+173,3,Asiatic rice borer,4,Yellow rice borer,0.09347167,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+174,3,Asiatic rice borer,8,Rice water weevil,0.104346104,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+175,3,Asiatic rice borer,8,Rice water weevil,0.096469305,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+176,3,Asiatic rice borer,4,Yellow rice borer,0.10333917,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+177,3,Asiatic rice borer,4,Yellow rice borer,0.093846746,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+178,3,Asiatic rice borer,5,Rice gall midge,0.101736896,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+179,3,Asiatic rice borer,4,Yellow rice borer,0.10248532,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+180,3,Asiatic rice borer,8,Rice water weevil,0.10357463,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+181,3,Asiatic rice borer,3,Asiatic rice borer,0.092661954,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+182,3,Asiatic rice borer,4,Yellow rice borer,0.09285051,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+183,3,Asiatic rice borer,3,Asiatic rice borer,0.09445652,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+184,3,Asiatic rice borer,5,Rice gall midge,0.10085425,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+185,3,Asiatic rice borer,9,Rice leaf hopper,0.09721196,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+186,3,Asiatic rice borer,8,Rice water weevil,0.12961397,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+187,3,Asiatic rice borer,9,Rice leaf hopper,0.10988875,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+188,3,Asiatic rice borer,4,Yellow rice borer,0.096791424,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+189,3,Asiatic rice borer,4,Yellow rice borer,0.09717161,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+190,3,Asiatic rice borer,0,Rice leaf roller,0.093609735,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+191,3,Asiatic rice borer,4,Yellow rice borer,0.093947865,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+192,3,Asiatic rice borer,4,Yellow rice borer,0.095988475,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+193,3,Asiatic rice borer,9,Rice leaf hopper,0.09675007,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+194,3,Asiatic rice borer,4,Yellow rice borer,0.091127016,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+195,3,Asiatic rice borer,3,Asiatic rice borer,0.09712948,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+196,3,Asiatic rice borer,11,Thrips,0.091872774,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+197,3,Asiatic rice borer,9,Rice leaf hopper,0.1104054,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+198,3,Asiatic rice borer,4,Yellow rice borer,0.10036375,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+199,3,Asiatic rice borer,9,Rice leaf hopper,0.12347913,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+200,3,Asiatic rice borer,4,Yellow rice borer,0.103631884,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+201,3,Asiatic rice borer,4,Yellow rice borer,0.10254503,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+202,3,Asiatic rice borer,1,Rice leaf caterpillar,0.09374471,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+203,3,Asiatic rice borer,3,Asiatic rice borer,0.100573376,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+204,3,Asiatic rice borer,1,Rice leaf caterpillar,0.09582724,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+205,3,Asiatic rice borer,4,Yellow rice borer,0.10035373,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+206,3,Asiatic rice borer,3,Asiatic rice borer,0.098939136,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+207,3,Asiatic rice borer,3,Asiatic rice borer,0.09562321,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+208,3,Asiatic rice borer,1,Rice leaf caterpillar,0.098600484,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+209,3,Asiatic rice borer,9,Rice leaf hopper,0.10041161,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+210,3,Asiatic rice borer,8,Rice water weevil,0.10145392,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+211,3,Asiatic rice borer,10,Rice shell pest,0.09210755,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+212,3,Asiatic rice borer,8,Rice water weevil,0.12526466,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+213,3,Asiatic rice borer,4,Yellow rice borer,0.098774046,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+214,3,Asiatic rice borer,8,Rice water weevil,0.10106465,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+215,3,Asiatic rice borer,3,Asiatic rice borer,0.09492646,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+216,3,Asiatic rice borer,8,Rice water weevil,0.1100844,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+217,4,Yellow rice borer,4,Yellow rice borer,0.0980091,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+218,4,Yellow rice borer,8,Rice water weevil,0.095737286,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+219,4,Yellow rice borer,3,Asiatic rice borer,0.09909935,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+220,4,Yellow rice borer,4,Yellow rice borer,0.099388614,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+221,4,Yellow rice borer,4,Yellow rice borer,0.091293,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+222,4,Yellow rice borer,1,Rice leaf caterpillar,0.1001537,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+223,4,Yellow rice borer,1,Rice leaf caterpillar,0.09560227,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+224,4,Yellow rice borer,4,Yellow rice borer,0.10201666,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+225,4,Yellow rice borer,9,Rice leaf hopper,0.10878479,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+226,4,Yellow rice borer,4,Yellow rice borer,0.10774906,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Yellow rice borer,4
+227,4,Yellow rice borer,4,Yellow rice borer,0.109683655,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Yellow rice borer,4
+228,4,Yellow rice borer,4,Yellow rice borer,0.09612713,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+229,4,Yellow rice borer,8,Rice water weevil,0.112653084,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+230,4,Yellow rice borer,8,Rice water weevil,0.103801586,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+231,4,Yellow rice borer,4,Yellow rice borer,0.099154964,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+232,4,Yellow rice borer,9,Rice leaf hopper,0.10456157,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+233,4,Yellow rice borer,4,Yellow rice borer,0.10653019,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Yellow rice borer,4
+234,4,Yellow rice borer,4,Yellow rice borer,0.10683116,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Yellow rice borer,4
+235,4,Yellow rice borer,4,Yellow rice borer,0.09770866,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+236,4,Yellow rice borer,4,Yellow rice borer,0.10788371,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Yellow rice borer,4
+237,4,Yellow rice borer,4,Yellow rice borer,0.09865965,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+238,4,Yellow rice borer,9,Rice leaf hopper,0.10972086,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+239,4,Yellow rice borer,4,Yellow rice borer,0.09881745,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+240,4,Yellow rice borer,4,Yellow rice borer,0.10025143,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+241,4,Yellow rice borer,4,Yellow rice borer,0.094795875,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+242,4,Yellow rice borer,4,Yellow rice borer,0.10026737,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+243,4,Yellow rice borer,4,Yellow rice borer,0.09267617,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+244,4,Yellow rice borer,4,Yellow rice borer,0.10489721,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Yellow rice borer,4
+245,4,Yellow rice borer,4,Yellow rice borer,0.10609892,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Yellow rice borer,4
+246,4,Yellow rice borer,4,Yellow rice borer,0.09855182,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+247,4,Yellow rice borer,4,Yellow rice borer,0.105151005,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Yellow rice borer,4
+248,4,Yellow rice borer,10,Rice shell pest,0.14866629,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+249,4,Yellow rice borer,9,Rice leaf hopper,0.15987974,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+250,4,Yellow rice borer,4,Yellow rice borer,0.097316906,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+251,4,Yellow rice borer,5,Rice gall midge,0.095921814,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+252,4,Yellow rice borer,8,Rice water weevil,0.107309625,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+253,4,Yellow rice borer,4,Yellow rice borer,0.10208786,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+254,4,Yellow rice borer,4,Yellow rice borer,0.095231056,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+255,4,Yellow rice borer,8,Rice water weevil,0.09661993,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+256,4,Yellow rice borer,9,Rice leaf hopper,0.09234322,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+257,4,Yellow rice borer,8,Rice water weevil,0.09361431,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+258,4,Yellow rice borer,4,Yellow rice borer,0.10500574,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Yellow rice borer,4
+259,4,Yellow rice borer,4,Yellow rice borer,0.09553957,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+260,4,Yellow rice borer,4,Yellow rice borer,0.09901694,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+261,4,Yellow rice borer,9,Rice leaf hopper,0.12286683,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+262,4,Yellow rice borer,10,Rice shell pest,0.1097546,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+263,5,Rice gall midge,8,Rice water weevil,0.08960554,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+264,5,Rice gall midge,4,Yellow rice borer,0.10081602,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+265,5,Rice gall midge,7,Rice stem fly,0.09309413,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+266,5,Rice gall midge,5,Rice gall midge,0.09980937,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+267,5,Rice gall midge,7,Rice stem fly,0.093193404,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+268,5,Rice gall midge,5,Rice gall midge,0.10231767,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+269,5,Rice gall midge,5,Rice gall midge,0.10075891,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+270,5,Rice gall midge,5,Rice gall midge,0.10001361,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+271,5,Rice gall midge,3,Asiatic rice borer,0.09983895,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+272,5,Rice gall midge,5,Rice gall midge,0.0928333,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+273,5,Rice gall midge,4,Yellow rice borer,0.09412469,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+274,5,Rice gall midge,3,Asiatic rice borer,0.095323615,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+275,5,Rice gall midge,5,Rice gall midge,0.09271801,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+276,5,Rice gall midge,5,Rice gall midge,0.104197584,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+277,5,Rice gall midge,5,Rice gall midge,0.09942956,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+278,5,Rice gall midge,8,Rice water weevil,0.10521229,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+279,5,Rice gall midge,5,Rice gall midge,0.103032894,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+280,5,Rice gall midge,5,Rice gall midge,0.09371951,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+281,5,Rice gall midge,5,Rice gall midge,0.10014884,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+282,5,Rice gall midge,8,Rice water weevil,0.09035477,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+283,5,Rice gall midge,5,Rice gall midge,0.09903942,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+284,5,Rice gall midge,9,Rice leaf hopper,0.11945379,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+285,5,Rice gall midge,11,Thrips,0.09382764,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+286,5,Rice gall midge,4,Yellow rice borer,0.09259214,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+287,5,Rice gall midge,11,Thrips,0.0861137,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+288,5,Rice gall midge,4,Yellow rice borer,0.10019312,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+289,5,Rice gall midge,5,Rice gall midge,0.09937877,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+290,5,Rice gall midge,3,Asiatic rice borer,0.09253165,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+291,5,Rice gall midge,8,Rice water weevil,0.092579246,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+292,5,Rice gall midge,5,Rice gall midge,0.09905163,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+293,5,Rice gall midge,5,Rice gall midge,0.09264598,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+294,5,Rice gall midge,11,Thrips,0.08975575,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+295,5,Rice gall midge,8,Rice water weevil,0.12394197,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+296,5,Rice gall midge,7,Rice stem fly,0.089747846,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+297,5,Rice gall midge,4,Yellow rice borer,0.097049445,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+298,5,Rice gall midge,3,Asiatic rice borer,0.099359594,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+299,5,Rice gall midge,2,Paddy stem maggot,0.08632447,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+300,5,Rice gall midge,4,Yellow rice borer,0.098318,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+301,5,Rice gall midge,3,Asiatic rice borer,0.09209695,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+302,5,Rice gall midge,5,Rice gall midge,0.10226509,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+303,5,Rice gall midge,9,Rice leaf hopper,0.10236824,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+304,5,Rice gall midge,5,Rice gall midge,0.09112975,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+305,5,Rice gall midge,5,Rice gall midge,0.09753644,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+306,5,Rice gall midge,5,Rice gall midge,0.099809594,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+307,5,Rice gall midge,7,Rice stem fly,0.08833709,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+308,5,Rice gall midge,8,Rice water weevil,0.1703972,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+309,5,Rice gall midge,3,Asiatic rice borer,0.093832254,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+310,5,Rice gall midge,9,Rice leaf hopper,0.11297304,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+311,5,Rice gall midge,5,Rice gall midge,0.08925458,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+312,5,Rice gall midge,8,Rice water weevil,0.09426487,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+313,5,Rice gall midge,4,Yellow rice borer,0.09900147,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+314,5,Rice gall midge,3,Asiatic rice borer,0.091179304,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+315,5,Rice gall midge,8,Rice water weevil,0.101024196,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+316,5,Rice gall midge,5,Rice gall midge,0.09420708,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+317,5,Rice gall midge,5,Rice gall midge,0.09726702,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+318,5,Rice gall midge,11,Thrips,0.088643655,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+319,5,Rice gall midge,5,Rice gall midge,0.08925581,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+320,5,Rice gall midge,11,Thrips,0.100683704,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+321,5,Rice gall midge,3,Asiatic rice borer,0.091898896,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+322,5,Rice gall midge,0,Rice leaf roller,0.09390459,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+323,5,Rice gall midge,4,Yellow rice borer,0.09157788,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+324,5,Rice gall midge,5,Rice gall midge,0.09952477,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+325,5,Rice gall midge,5,Rice gall midge,0.10277131,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+326,5,Rice gall midge,5,Rice gall midge,0.10088531,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+327,5,Rice gall midge,8,Rice water weevil,0.09935163,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+328,5,Rice gall midge,5,Rice gall midge,0.09237908,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+329,5,Rice gall midge,6,Brown plant hopper,0.08812473,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+330,5,Rice gall midge,5,Rice gall midge,0.09857113,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+331,5,Rice gall midge,3,Asiatic rice borer,0.09169476,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+332,5,Rice gall midge,3,Asiatic rice borer,0.09714901,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+333,5,Rice gall midge,8,Rice water weevil,0.10586277,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+334,5,Rice gall midge,0,Rice leaf roller,0.093764886,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+335,5,Rice gall midge,4,Yellow rice borer,0.097485,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+336,5,Rice gall midge,10,Rice shell pest,0.093987845,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+337,5,Rice gall midge,5,Rice gall midge,0.10041423,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+338,5,Rice gall midge,8,Rice water weevil,0.122362494,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+339,5,Rice gall midge,0,Rice leaf roller,0.09187152,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+340,5,Rice gall midge,8,Rice water weevil,0.1293296,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+341,5,Rice gall midge,5,Rice gall midge,0.101220116,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+342,5,Rice gall midge,9,Rice leaf hopper,0.09646194,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+343,6,Brown plant hopper,8,Rice water weevil,0.103083156,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+344,6,Brown plant hopper,5,Rice gall midge,0.10115634,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+345,6,Brown plant hopper,1,Rice leaf caterpillar,0.086676724,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+346,6,Brown plant hopper,8,Rice water weevil,0.10513261,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+347,6,Brown plant hopper,5,Rice gall midge,0.09305431,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+348,6,Brown plant hopper,5,Rice gall midge,0.10022631,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+349,6,Brown plant hopper,5,Rice gall midge,0.0973099,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+350,6,Brown plant hopper,0,Rice leaf roller,0.08794095,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+351,6,Brown plant hopper,6,Brown plant hopper,0.09741409,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+352,6,Brown plant hopper,3,Asiatic rice borer,0.09564659,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+353,6,Brown plant hopper,5,Rice gall midge,0.094147876,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+354,6,Brown plant hopper,9,Rice leaf hopper,0.09710324,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+355,6,Brown plant hopper,8,Rice water weevil,0.17684372,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+356,6,Brown plant hopper,6,Brown plant hopper,0.09744206,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+357,6,Brown plant hopper,5,Rice gall midge,0.08958522,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+358,6,Brown plant hopper,6,Brown plant hopper,0.10410097,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+359,6,Brown plant hopper,5,Rice gall midge,0.09489003,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+360,6,Brown plant hopper,6,Brown plant hopper,0.099288,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+361,6,Brown plant hopper,8,Rice water weevil,0.113585055,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+362,6,Brown plant hopper,3,Asiatic rice borer,0.09628243,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+363,6,Brown plant hopper,6,Brown plant hopper,0.09644059,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+364,6,Brown plant hopper,8,Rice water weevil,0.13411017,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+365,6,Brown plant hopper,5,Rice gall midge,0.10149566,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+366,6,Brown plant hopper,6,Brown plant hopper,0.09673023,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+367,6,Brown plant hopper,4,Yellow rice borer,0.09576783,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+368,6,Brown plant hopper,4,Yellow rice borer,0.09808093,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+369,6,Brown plant hopper,6,Brown plant hopper,0.0963246,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+370,6,Brown plant hopper,6,Brown plant hopper,0.095701106,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+371,6,Brown plant hopper,8,Rice water weevil,0.13273971,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+372,7,Rice stem fly,1,Rice leaf caterpillar,0.093280956,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+373,7,Rice stem fly,3,Asiatic rice borer,0.08871367,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+374,7,Rice stem fly,4,Yellow rice borer,0.10067046,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+375,7,Rice stem fly,9,Rice leaf hopper,0.107989945,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+376,7,Rice stem fly,8,Rice water weevil,0.14068879,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+377,7,Rice stem fly,4,Yellow rice borer,0.095178336,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+378,7,Rice stem fly,5,Rice gall midge,0.09081674,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+379,7,Rice stem fly,4,Yellow rice borer,0.09486169,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+380,7,Rice stem fly,8,Rice water weevil,0.10728375,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+381,7,Rice stem fly,3,Asiatic rice borer,0.094740696,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+382,7,Rice stem fly,8,Rice water weevil,0.17621286,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+383,7,Rice stem fly,7,Rice stem fly,0.09155721,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+384,7,Rice stem fly,4,Yellow rice borer,0.10065645,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+385,7,Rice stem fly,5,Rice gall midge,0.100794435,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+386,7,Rice stem fly,8,Rice water weevil,0.11120636,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+387,7,Rice stem fly,10,Rice shell pest,0.09302348,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+388,7,Rice stem fly,4,Yellow rice borer,0.093025304,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+389,7,Rice stem fly,5,Rice gall midge,0.10272087,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+390,7,Rice stem fly,3,Asiatic rice borer,0.09245811,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+391,7,Rice stem fly,3,Asiatic rice borer,0.09807289,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+392,7,Rice stem fly,10,Rice shell pest,0.10636315,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+393,7,Rice stem fly,7,Rice stem fly,0.096724555,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+394,7,Rice stem fly,8,Rice water weevil,0.103080474,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+395,7,Rice stem fly,8,Rice water weevil,0.09442362,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+396,7,Rice stem fly,8,Rice water weevil,0.12598583,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+397,7,Rice stem fly,8,Rice water weevil,0.09955084,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+398,7,Rice stem fly,4,Yellow rice borer,0.09043036,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+399,7,Rice stem fly,4,Yellow rice borer,0.09217396,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+400,7,Rice stem fly,10,Rice shell pest,0.09040356,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+401,7,Rice stem fly,5,Rice gall midge,0.0889585,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+402,7,Rice stem fly,5,Rice gall midge,0.09954825,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+403,7,Rice stem fly,5,Rice gall midge,0.090882406,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+404,7,Rice stem fly,7,Rice stem fly,0.09093807,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+405,7,Rice stem fly,7,Rice stem fly,0.09323527,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+406,7,Rice stem fly,4,Yellow rice borer,0.09986475,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+407,7,Rice stem fly,4,Yellow rice borer,0.09570976,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+408,7,Rice stem fly,8,Rice water weevil,0.093543716,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+409,7,Rice stem fly,4,Yellow rice borer,0.10108691,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+410,7,Rice stem fly,10,Rice shell pest,0.13768725,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+411,7,Rice stem fly,5,Rice gall midge,0.10448553,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+412,7,Rice stem fly,8,Rice water weevil,0.10983044,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+413,7,Rice stem fly,6,Brown plant hopper,0.09668546,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+414,7,Rice stem fly,8,Rice water weevil,0.09693004,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+415,7,Rice stem fly,1,Rice leaf caterpillar,0.09300676,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+416,7,Rice stem fly,8,Rice water weevil,0.12893336,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+417,7,Rice stem fly,6,Brown plant hopper,0.09357511,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+418,7,Rice stem fly,4,Yellow rice borer,0.0963888,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+419,7,Rice stem fly,5,Rice gall midge,0.09302363,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+420,7,Rice stem fly,5,Rice gall midge,0.09346218,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+421,7,Rice stem fly,10,Rice shell pest,0.1034075,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+422,7,Rice stem fly,4,Yellow rice borer,0.10090747,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+423,7,Rice stem fly,10,Rice shell pest,0.08897635,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+424,7,Rice stem fly,4,Yellow rice borer,0.09771283,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+425,7,Rice stem fly,7,Rice stem fly,0.09226949,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+426,7,Rice stem fly,8,Rice water weevil,0.14887428,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+427,7,Rice stem fly,10,Rice shell pest,0.105379336,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+428,7,Rice stem fly,5,Rice gall midge,0.10447822,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+429,7,Rice stem fly,8,Rice water weevil,0.14946131,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+430,7,Rice stem fly,9,Rice leaf hopper,0.08668709,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+431,7,Rice stem fly,8,Rice water weevil,0.09787818,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+432,7,Rice stem fly,4,Yellow rice borer,0.09766662,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+433,7,Rice stem fly,7,Rice stem fly,0.09102788,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+434,7,Rice stem fly,8,Rice water weevil,0.10579759,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+435,7,Rice stem fly,4,Yellow rice borer,0.09434626,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+436,7,Rice stem fly,8,Rice water weevil,0.1270745,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+437,7,Rice stem fly,5,Rice gall midge,0.10193626,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+438,7,Rice stem fly,7,Rice stem fly,0.08787343,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+439,7,Rice stem fly,8,Rice water weevil,0.09396195,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+440,7,Rice stem fly,9,Rice leaf hopper,0.08952368,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+441,7,Rice stem fly,8,Rice water weevil,0.123486385,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+442,7,Rice stem fly,5,Rice gall midge,0.10016522,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+443,7,Rice stem fly,5,Rice gall midge,0.09471962,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+444,7,Rice stem fly,5,Rice gall midge,0.08921908,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+445,7,Rice stem fly,4,Yellow rice borer,0.10133585,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+446,7,Rice stem fly,5,Rice gall midge,0.09771206,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+447,7,Rice stem fly,8,Rice water weevil,0.10791216,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+448,7,Rice stem fly,4,Yellow rice borer,0.093941025,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+449,7,Rice stem fly,8,Rice water weevil,0.14740153,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+450,7,Rice stem fly,5,Rice gall midge,0.096951164,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+451,7,Rice stem fly,4,Yellow rice borer,0.10113571,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+452,7,Rice stem fly,9,Rice leaf hopper,0.08867539,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+453,7,Rice stem fly,5,Rice gall midge,0.09714572,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+454,7,Rice stem fly,11,Thrips,0.09344364,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+455,7,Rice stem fly,8,Rice water weevil,0.11165537,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+456,7,Rice stem fly,7,Rice stem fly,0.089940876,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+457,7,Rice stem fly,5,Rice gall midge,0.09136984,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+458,7,Rice stem fly,8,Rice water weevil,0.101781964,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+459,7,Rice stem fly,9,Rice leaf hopper,0.16813816,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+460,7,Rice stem fly,1,Rice leaf caterpillar,0.091160715,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+461,7,Rice stem fly,9,Rice leaf hopper,0.097533114,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+462,7,Rice stem fly,4,Yellow rice borer,0.09879345,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+463,7,Rice stem fly,4,Yellow rice borer,0.102698736,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+464,7,Rice stem fly,4,Yellow rice borer,0.10029362,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+465,7,Rice stem fly,8,Rice water weevil,0.1739125,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+466,7,Rice stem fly,3,Asiatic rice borer,0.095653534,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+467,7,Rice stem fly,4,Yellow rice borer,0.10117679,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+468,7,Rice stem fly,10,Rice shell pest,0.09111416,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+469,7,Rice stem fly,0,Rice leaf roller,0.089117244,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+470,7,Rice stem fly,8,Rice water weevil,0.12921019,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+471,7,Rice stem fly,0,Rice leaf roller,0.08957593,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+472,7,Rice stem fly,3,Asiatic rice borer,0.09617415,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+473,7,Rice stem fly,4,Yellow rice borer,0.10108299,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+474,7,Rice stem fly,8,Rice water weevil,0.12972234,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+475,7,Rice stem fly,5,Rice gall midge,0.10051604,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+476,7,Rice stem fly,9,Rice leaf hopper,0.096554175,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+477,7,Rice stem fly,1,Rice leaf caterpillar,0.098705076,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+478,7,Rice stem fly,5,Rice gall midge,0.094913505,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+479,7,Rice stem fly,1,Rice leaf caterpillar,0.09021458,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+480,7,Rice stem fly,4,Yellow rice borer,0.093882635,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+481,7,Rice stem fly,0,Rice leaf roller,0.08679364,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+482,7,Rice stem fly,3,Asiatic rice borer,0.09071462,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+483,8,Rice water weevil,5,Rice gall midge,0.09071919,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+484,8,Rice water weevil,6,Brown plant hopper,0.0912504,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+485,8,Rice water weevil,9,Rice leaf hopper,0.12278805,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+486,8,Rice water weevil,6,Brown plant hopper,0.08869873,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+487,8,Rice water weevil,5,Rice gall midge,0.09594997,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+488,8,Rice water weevil,4,Yellow rice borer,0.0926251,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+489,8,Rice water weevil,5,Rice gall midge,0.09921199,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+490,8,Rice water weevil,8,Rice water weevil,0.15333727,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+491,8,Rice water weevil,8,Rice water weevil,0.09555365,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+492,8,Rice water weevil,5,Rice gall midge,0.0967022,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+493,8,Rice water weevil,0,Rice leaf roller,0.08956722,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+494,8,Rice water weevil,8,Rice water weevil,0.15860559,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+495,8,Rice water weevil,9,Rice leaf hopper,0.08924967,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+496,8,Rice water weevil,8,Rice water weevil,0.110163406,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+497,8,Rice water weevil,8,Rice water weevil,0.120745495,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+498,8,Rice water weevil,8,Rice water weevil,0.13542163,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+499,8,Rice water weevil,11,Thrips,0.094178356,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+500,8,Rice water weevil,5,Rice gall midge,0.09516701,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+501,8,Rice water weevil,8,Rice water weevil,0.09375725,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+502,8,Rice water weevil,8,Rice water weevil,0.17609254,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+503,8,Rice water weevil,8,Rice water weevil,0.105970494,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+504,8,Rice water weevil,9,Rice leaf hopper,0.09765155,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+505,8,Rice water weevil,1,Rice leaf caterpillar,0.09149865,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+506,8,Rice water weevil,4,Yellow rice borer,0.09260837,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+507,8,Rice water weevil,8,Rice water weevil,0.14828528,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+508,8,Rice water weevil,8,Rice water weevil,0.10699465,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+509,8,Rice water weevil,8,Rice water weevil,0.11000987,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+510,8,Rice water weevil,6,Brown plant hopper,0.09151464,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+511,8,Rice water weevil,8,Rice water weevil,0.16191223,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+512,8,Rice water weevil,8,Rice water weevil,0.13970117,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+513,8,Rice water weevil,5,Rice gall midge,0.092667006,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+514,8,Rice water weevil,8,Rice water weevil,0.09638336,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+515,8,Rice water weevil,8,Rice water weevil,0.101230256,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+516,8,Rice water weevil,8,Rice water weevil,0.120120555,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+517,8,Rice water weevil,8,Rice water weevil,0.15182114,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+518,8,Rice water weevil,8,Rice water weevil,0.110554315,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+519,8,Rice water weevil,8,Rice water weevil,0.11287162,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+520,8,Rice water weevil,9,Rice leaf hopper,0.0879309,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+521,8,Rice water weevil,8,Rice water weevil,0.12688246,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+522,8,Rice water weevil,8,Rice water weevil,0.115698606,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+523,8,Rice water weevil,4,Yellow rice borer,0.10435789,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+524,8,Rice water weevil,8,Rice water weevil,0.116097175,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+525,8,Rice water weevil,8,Rice water weevil,0.091565736,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+526,8,Rice water weevil,1,Rice leaf caterpillar,0.10415571,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+527,8,Rice water weevil,8,Rice water weevil,0.11818326,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+528,8,Rice water weevil,5,Rice gall midge,0.09674536,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+529,8,Rice water weevil,8,Rice water weevil,0.17693235,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+530,8,Rice water weevil,8,Rice water weevil,0.09432982,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+531,8,Rice water weevil,8,Rice water weevil,0.097581975,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+532,8,Rice water weevil,5,Rice gall midge,0.0986232,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+533,8,Rice water weevil,8,Rice water weevil,0.121484,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+534,8,Rice water weevil,9,Rice leaf hopper,0.08883495,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+535,8,Rice water weevil,5,Rice gall midge,0.09681872,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+536,8,Rice water weevil,8,Rice water weevil,0.09206817,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+537,8,Rice water weevil,8,Rice water weevil,0.13556935,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+538,8,Rice water weevil,8,Rice water weevil,0.09677826,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+539,8,Rice water weevil,8,Rice water weevil,0.114605255,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+540,8,Rice water weevil,10,Rice shell pest,0.11280482,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+541,8,Rice water weevil,7,Rice stem fly,0.09173953,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+542,8,Rice water weevil,8,Rice water weevil,0.14803343,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+543,8,Rice water weevil,8,Rice water weevil,0.13179816,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+544,8,Rice water weevil,8,Rice water weevil,0.11799241,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+545,8,Rice water weevil,8,Rice water weevil,0.104083754,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+546,8,Rice water weevil,8,Rice water weevil,0.10576294,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+547,8,Rice water weevil,8,Rice water weevil,0.094173536,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+548,8,Rice water weevil,9,Rice leaf hopper,0.09852011,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+549,8,Rice water weevil,9,Rice leaf hopper,0.11440223,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+550,8,Rice water weevil,8,Rice water weevil,0.12164569,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+551,8,Rice water weevil,8,Rice water weevil,0.15696292,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+552,8,Rice water weevil,8,Rice water weevil,0.22057931,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+553,8,Rice water weevil,8,Rice water weevil,0.10859081,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+554,8,Rice water weevil,8,Rice water weevil,0.11107251,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+555,8,Rice water weevil,6,Brown plant hopper,0.09343117,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+556,8,Rice water weevil,8,Rice water weevil,0.100323446,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+557,8,Rice water weevil,8,Rice water weevil,0.13420074,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+558,8,Rice water weevil,9,Rice leaf hopper,0.115106404,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+559,8,Rice water weevil,8,Rice water weevil,0.09756709,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+560,8,Rice water weevil,8,Rice water weevil,0.10570935,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+561,8,Rice water weevil,8,Rice water weevil,0.09673114,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+562,8,Rice water weevil,11,Thrips,0.097394094,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+563,8,Rice water weevil,5,Rice gall midge,0.09605731,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+564,8,Rice water weevil,8,Rice water weevil,0.11916284,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+565,8,Rice water weevil,5,Rice gall midge,0.09756249,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+566,8,Rice water weevil,11,Thrips,0.094688356,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+567,8,Rice water weevil,8,Rice water weevil,0.09348059,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+568,8,Rice water weevil,4,Yellow rice borer,0.09316737,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+569,8,Rice water weevil,8,Rice water weevil,0.107232235,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+570,8,Rice water weevil,9,Rice leaf hopper,0.09815674,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+571,8,Rice water weevil,5,Rice gall midge,0.10095614,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+572,8,Rice water weevil,8,Rice water weevil,0.12939565,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+573,8,Rice water weevil,8,Rice water weevil,0.09529146,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+574,8,Rice water weevil,5,Rice gall midge,0.10104992,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+575,8,Rice water weevil,8,Rice water weevil,0.17326348,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+576,8,Rice water weevil,8,Rice water weevil,0.09460075,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+577,8,Rice water weevil,10,Rice shell pest,0.11700271,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+578,8,Rice water weevil,8,Rice water weevil,0.12626518,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+579,8,Rice water weevil,8,Rice water weevil,0.1405394,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+580,8,Rice water weevil,8,Rice water weevil,0.11602601,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+581,8,Rice water weevil,5,Rice gall midge,0.10117283,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+582,8,Rice water weevil,9,Rice leaf hopper,0.09839089,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+583,8,Rice water weevil,8,Rice water weevil,0.1375509,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+584,8,Rice water weevil,8,Rice water weevil,0.15241696,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+585,8,Rice water weevil,10,Rice shell pest,0.11109106,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+586,8,Rice water weevil,5,Rice gall midge,0.09531689,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+587,8,Rice water weevil,5,Rice gall midge,0.09865502,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+588,8,Rice water weevil,1,Rice leaf caterpillar,0.093469374,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+589,8,Rice water weevil,8,Rice water weevil,0.092339806,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+590,8,Rice water weevil,8,Rice water weevil,0.12609445,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+591,8,Rice water weevil,5,Rice gall midge,0.095487684,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+592,8,Rice water weevil,8,Rice water weevil,0.11274635,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+593,8,Rice water weevil,8,Rice water weevil,0.09377936,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+594,8,Rice water weevil,1,Rice leaf caterpillar,0.10000914,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+595,8,Rice water weevil,5,Rice gall midge,0.08866566,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+596,8,Rice water weevil,8,Rice water weevil,0.10746778,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+597,8,Rice water weevil,8,Rice water weevil,0.11693025,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+598,8,Rice water weevil,8,Rice water weevil,0.13221934,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+599,8,Rice water weevil,8,Rice water weevil,0.15853222,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+600,8,Rice water weevil,9,Rice leaf hopper,0.09885156,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+601,8,Rice water weevil,1,Rice leaf caterpillar,0.09645046,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+602,8,Rice water weevil,8,Rice water weevil,0.14789808,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+603,9,Rice leaf hopper,0,Rice leaf roller,0.09248096,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+604,9,Rice leaf hopper,4,Yellow rice borer,0.0939487,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+605,9,Rice leaf hopper,8,Rice water weevil,0.10753434,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+606,9,Rice leaf hopper,4,Yellow rice borer,0.098082446,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+607,9,Rice leaf hopper,8,Rice water weevil,0.14655867,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+608,9,Rice leaf hopper,11,Thrips,0.09687261,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+609,9,Rice leaf hopper,9,Rice leaf hopper,0.09136731,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+610,9,Rice leaf hopper,5,Rice gall midge,0.09551921,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+611,9,Rice leaf hopper,5,Rice gall midge,0.0976846,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+612,9,Rice leaf hopper,11,Thrips,0.10298208,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+613,9,Rice leaf hopper,5,Rice gall midge,0.09546967,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+614,9,Rice leaf hopper,4,Yellow rice borer,0.10060568,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+615,9,Rice leaf hopper,8,Rice water weevil,0.12033761,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+616,9,Rice leaf hopper,4,Yellow rice borer,0.10359564,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+617,9,Rice leaf hopper,4,Yellow rice borer,0.09705468,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+618,9,Rice leaf hopper,8,Rice water weevil,0.1323504,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+619,9,Rice leaf hopper,4,Yellow rice borer,0.10080684,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+620,9,Rice leaf hopper,9,Rice leaf hopper,0.12102652,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+621,9,Rice leaf hopper,8,Rice water weevil,0.10824373,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+622,9,Rice leaf hopper,9,Rice leaf hopper,0.09453214,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+623,9,Rice leaf hopper,11,Thrips,0.09138509,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+624,9,Rice leaf hopper,4,Yellow rice borer,0.09815488,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+625,9,Rice leaf hopper,1,Rice leaf caterpillar,0.10153092,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+626,9,Rice leaf hopper,11,Thrips,0.09331477,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+627,9,Rice leaf hopper,4,Yellow rice borer,0.096197024,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+628,9,Rice leaf hopper,8,Rice water weevil,0.10816948,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+629,9,Rice leaf hopper,4,Yellow rice borer,0.10100694,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+630,9,Rice leaf hopper,4,Yellow rice borer,0.09791225,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+631,9,Rice leaf hopper,8,Rice water weevil,0.11784953,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+632,9,Rice leaf hopper,8,Rice water weevil,0.0877241,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+633,9,Rice leaf hopper,4,Yellow rice borer,0.095587336,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+634,9,Rice leaf hopper,9,Rice leaf hopper,0.103785835,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+635,9,Rice leaf hopper,9,Rice leaf hopper,0.09331452,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+636,9,Rice leaf hopper,0,Rice leaf roller,0.0906957,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+637,9,Rice leaf hopper,3,Asiatic rice borer,0.09638012,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+638,9,Rice leaf hopper,8,Rice water weevil,0.107185915,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+639,9,Rice leaf hopper,4,Yellow rice borer,0.091758676,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+640,9,Rice leaf hopper,4,Yellow rice borer,0.10356434,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+641,9,Rice leaf hopper,9,Rice leaf hopper,0.098263115,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+642,9,Rice leaf hopper,9,Rice leaf hopper,0.08879015,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+643,9,Rice leaf hopper,11,Thrips,0.09621494,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+644,9,Rice leaf hopper,4,Yellow rice borer,0.09181372,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+645,9,Rice leaf hopper,11,Thrips,0.10003347,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+646,9,Rice leaf hopper,5,Rice gall midge,0.09819914,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+647,9,Rice leaf hopper,9,Rice leaf hopper,0.09893401,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+648,9,Rice leaf hopper,8,Rice water weevil,0.09379501,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+649,9,Rice leaf hopper,5,Rice gall midge,0.0929999,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+650,9,Rice leaf hopper,4,Yellow rice borer,0.09568174,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+651,9,Rice leaf hopper,5,Rice gall midge,0.09625438,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+652,9,Rice leaf hopper,9,Rice leaf hopper,0.09700812,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+653,9,Rice leaf hopper,5,Rice gall midge,0.099596985,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+654,9,Rice leaf hopper,4,Yellow rice borer,0.095080175,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+655,9,Rice leaf hopper,4,Yellow rice borer,0.0926153,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+656,9,Rice leaf hopper,7,Rice stem fly,0.10220862,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+657,9,Rice leaf hopper,8,Rice water weevil,0.16150694,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+658,9,Rice leaf hopper,9,Rice leaf hopper,0.093170084,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+659,9,Rice leaf hopper,9,Rice leaf hopper,0.103879996,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+660,9,Rice leaf hopper,8,Rice water weevil,0.090087324,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+661,9,Rice leaf hopper,8,Rice water weevil,0.106095865,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+662,9,Rice leaf hopper,4,Yellow rice borer,0.09885786,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+663,9,Rice leaf hopper,9,Rice leaf hopper,0.13222407,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+664,9,Rice leaf hopper,8,Rice water weevil,0.2490824,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+665,9,Rice leaf hopper,4,Yellow rice borer,0.09775571,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+666,9,Rice leaf hopper,11,Thrips,0.09755036,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+667,9,Rice leaf hopper,11,Thrips,0.09475518,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+668,9,Rice leaf hopper,8,Rice water weevil,0.1019379,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+669,9,Rice leaf hopper,4,Yellow rice borer,0.095801555,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+670,9,Rice leaf hopper,4,Yellow rice borer,0.10241467,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+671,9,Rice leaf hopper,4,Yellow rice borer,0.097147405,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+672,9,Rice leaf hopper,8,Rice water weevil,0.13451374,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+673,10,Rice shell pest,4,Yellow rice borer,0.097353294,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+674,10,Rice shell pest,0,Rice leaf roller,0.09040122,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+675,10,Rice shell pest,8,Rice water weevil,0.11111112,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+676,10,Rice shell pest,0,Rice leaf roller,0.0913732,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+677,10,Rice shell pest,10,Rice shell pest,0.09742492,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+678,10,Rice shell pest,10,Rice shell pest,0.106709056,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+679,10,Rice shell pest,8,Rice water weevil,0.0950177,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+680,10,Rice shell pest,11,Thrips,0.09234251,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+681,10,Rice shell pest,8,Rice water weevil,0.096802205,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+682,10,Rice shell pest,8,Rice water weevil,0.13597324,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+683,10,Rice shell pest,10,Rice shell pest,0.122574024,True,False,Low,True,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+684,10,Rice shell pest,6,Brown plant hopper,0.091384,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+685,10,Rice shell pest,10,Rice shell pest,0.10286647,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+686,10,Rice shell pest,8,Rice water weevil,0.14508298,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+687,10,Rice shell pest,7,Rice stem fly,0.08951595,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+688,10,Rice shell pest,0,Rice leaf roller,0.0900218,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+689,10,Rice shell pest,0,Rice leaf roller,0.08865358,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+690,10,Rice shell pest,11,Thrips,0.097558245,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+691,10,Rice shell pest,8,Rice water weevil,0.09387555,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+692,10,Rice shell pest,7,Rice stem fly,0.09304863,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+693,10,Rice shell pest,5,Rice gall midge,0.09403473,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+694,10,Rice shell pest,8,Rice water weevil,0.11028812,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+695,10,Rice shell pest,5,Rice gall midge,0.097254805,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+696,10,Rice shell pest,9,Rice leaf hopper,0.09090093,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+697,10,Rice shell pest,7,Rice stem fly,0.08758958,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+698,10,Rice shell pest,10,Rice shell pest,0.094194844,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+699,10,Rice shell pest,8,Rice water weevil,0.097710125,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+700,10,Rice shell pest,5,Rice gall midge,0.09073568,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+701,10,Rice shell pest,0,Rice leaf roller,0.09208731,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+702,10,Rice shell pest,4,Yellow rice borer,0.08819851,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+703,10,Rice shell pest,4,Yellow rice borer,0.09317243,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+704,10,Rice shell pest,8,Rice water weevil,0.09197795,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+705,10,Rice shell pest,4,Yellow rice borer,0.09961875,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+706,10,Rice shell pest,8,Rice water weevil,0.14468284,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+707,10,Rice shell pest,1,Rice leaf caterpillar,0.09338331,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+708,10,Rice shell pest,8,Rice water weevil,0.11599226,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+709,10,Rice shell pest,8,Rice water weevil,0.10264286,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+710,10,Rice shell pest,4,Yellow rice borer,0.09414506,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+711,10,Rice shell pest,9,Rice leaf hopper,0.09089066,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+712,10,Rice shell pest,3,Asiatic rice borer,0.089845374,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+713,10,Rice shell pest,0,Rice leaf roller,0.08925706,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+714,10,Rice shell pest,4,Yellow rice borer,0.09119432,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+715,10,Rice shell pest,0,Rice leaf roller,0.09121642,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+716,10,Rice shell pest,8,Rice water weevil,0.14602068,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+717,10,Rice shell pest,8,Rice water weevil,0.1231002,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+718,10,Rice shell pest,8,Rice water weevil,0.14347528,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+719,10,Rice shell pest,10,Rice shell pest,0.10349806,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+720,10,Rice shell pest,0,Rice leaf roller,0.08988791,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+721,11,Thrips,3,Asiatic rice borer,0.095453344,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+722,11,Thrips,5,Rice gall midge,0.09801804,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+723,11,Thrips,8,Rice water weevil,0.11996365,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+724,11,Thrips,8,Rice water weevil,0.15338193,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+725,11,Thrips,9,Rice leaf hopper,0.09428373,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+726,11,Thrips,1,Rice leaf caterpillar,0.08986704,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+727,11,Thrips,10,Rice shell pest,0.120917685,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice shell pest,10
+728,11,Thrips,11,Thrips,0.10362426,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+729,11,Thrips,8,Rice water weevil,0.14750734,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+730,11,Thrips,9,Rice leaf hopper,0.09182055,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+731,11,Thrips,9,Rice leaf hopper,0.09124076,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+732,11,Thrips,5,Rice gall midge,0.09741838,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+733,11,Thrips,4,Yellow rice borer,0.10216517,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+734,11,Thrips,11,Thrips,0.10208327,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+735,11,Thrips,11,Thrips,0.09189206,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+736,11,Thrips,9,Rice leaf hopper,0.09689661,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+737,11,Thrips,9,Rice leaf hopper,0.09702978,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+738,11,Thrips,11,Thrips,0.09363928,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+739,11,Thrips,9,Rice leaf hopper,0.10477898,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+740,11,Thrips,0,Rice leaf roller,0.088161886,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+741,11,Thrips,8,Rice water weevil,0.1314576,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+742,11,Thrips,11,Thrips,0.10004708,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+743,11,Thrips,3,Asiatic rice borer,0.094173275,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+744,11,Thrips,8,Rice water weevil,0.099222586,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+745,11,Thrips,8,Rice water weevil,0.12790716,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+746,11,Thrips,9,Rice leaf hopper,0.114737436,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice leaf hopper,9
+747,11,Thrips,8,Rice water weevil,0.16234078,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+748,11,Thrips,8,Rice water weevil,0.10334726,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+749,11,Thrips,5,Rice gall midge,0.09561332,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+750,11,Thrips,0,Rice leaf roller,0.09087783,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+751,11,Thrips,1,Rice leaf caterpillar,0.093064405,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+752,11,Thrips,8,Rice water weevil,0.117399335,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+753,11,Thrips,11,Thrips,0.0977969,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+754,11,Thrips,8,Rice water weevil,0.12155234,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+755,11,Thrips,4,Yellow rice borer,0.09445769,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+756,11,Thrips,0,Rice leaf roller,0.08863749,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+757,11,Thrips,8,Rice water weevil,0.14655511,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+758,11,Thrips,3,Asiatic rice borer,0.089056045,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+759,11,Thrips,8,Rice water weevil,0.11224313,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+760,11,Thrips,3,Asiatic rice borer,0.09869642,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+761,11,Thrips,4,Yellow rice borer,0.10307277,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+762,11,Thrips,5,Rice gall midge,0.098247156,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+763,11,Thrips,8,Rice water weevil,0.09091709,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+764,11,Thrips,8,Rice water weevil,0.10263436,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+765,11,Thrips,9,Rice leaf hopper,0.094301865,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+766,11,Thrips,11,Thrips,0.10287047,True,False,Low,True,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+767,11,Thrips,8,Rice water weevil,0.099646196,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+768,11,Thrips,1,Rice leaf caterpillar,0.10061617,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+769,11,Thrips,8,Rice water weevil,0.09851878,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+770,11,Thrips,0,Rice leaf roller,0.09330073,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+771,11,Thrips,3,Asiatic rice borer,0.093910545,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+772,11,Thrips,8,Rice water weevil,0.14484844,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+773,11,Thrips,4,Yellow rice borer,0.09660258,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+774,11,Thrips,8,Rice water weevil,0.13631599,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+775,11,Thrips,5,Rice gall midge,0.09268149,False,True,Low,False,ABSTAIN,Confidence below calibrated threshold,INSUFFICIENT_CONFIDENCE,-1
+776,11,Thrips,8,Rice water weevil,0.10870114,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+777,11,Thrips,8,Rice water weevil,0.15623349,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8
+778,11,Thrips,8,Rice water weevil,0.11369891,False,True,Low,False,ACCEPT,Confidence meets calibrated threshold,Rice water weevil,8

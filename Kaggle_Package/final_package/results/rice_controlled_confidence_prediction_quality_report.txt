@@ -1,0 +1,26 @@
+Pestora — Rice Pest Confidence-Aware Prediction Quality Analysis
+============================================================
+
+Model                  : Pestora_Rice_MobileNetV2_Controlled
+Test samples           : 779
+Accuracy               : 22.85%
+Mean confidence        : 0.103197
+Maximum confidence     : 0.193872
+Correct mean confidence: 0.107062
+Incorrect mean confidence: 0.102052
+Confidence gap         : 0.005010
+Confidence-correctness correlation: 0.130276
+
+Diagnostic Findings
+------------------------------------------------------------
+1. The controlled model's saved top-1 confidence ranges from 0.085620 to 0.193872.
+2. Mean top-1 confidence is 0.103197, while overall test accuracy is 22.85%.
+3. Correct predictions have mean confidence 0.107062; incorrect predictions have mean confidence 0.102052.
+4. The confidence-correctness correlation is 0.130276.
+5. Best threshold among tested values with at least 5% coverage was 0.105, producing 35.29% accepted accuracy at 24.01% coverage.
+
+IMPORTANT:
+No model was trained or modified in this cell.
+The baseline model remains unchanged.
+The fine-tuned model remains unchanged.
+The controlled model remains unchanged.

@@ -1,0 +1,62 @@
+Pestora — Final User-Facing Rice Pest Inference Pipeline
+=========================================================
+
+Project:
+Pestora
+
+Version:
+Rice Pest Model v2
+
+Model:
+Pestora_Rice_MobileNetV2_Controlled
+
+Input image size:
+224 x 224
+
+Number of classes:
+12
+
+Confidence decision threshold:
+0.104785
+
+Decision rule:
+ACCEPT  when confidence >= 0.104785
+ABSTAIN when confidence <  0.104785
+
+Preprocessing:
+1. Load image
+2. Resize to 224 x 224
+3. Convert image to array
+4. Normalize pixels to [0, 1]
+5. Add batch dimension
+
+Inference:
+1. Controlled MobileNetV2 model
+2. Generate class probabilities
+3. Select highest-probability class
+4. Extract prediction confidence
+5. Apply confidence-aware decision rule
+6. Return ACCEPT or ABSTAIN
+7. Return top-3 predictions
+
+Classes:
+0 → Rice leaf roller
+1 → Rice leaf caterpillar
+2 → Paddy stem maggot
+3 → Asiatic rice borer
+4 → Yellow rice borer
+5 → Rice gall midge
+6 → Brown plant hopper
+7 → Rice stem fly
+8 → Rice water weevil
+9 → Rice leaf hopper
+10 → Rice shell pest
+11 → Thrips
+
+
+Pipeline status:
+VALIDATED
+
+No model training performed.
+No existing model modified.
+Validated confidence threshold reused.

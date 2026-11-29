@@ -1,0 +1,59 @@
+Pestora — Rice Pest Inference API
+
+Project:
+Pestora
+
+Version:
+Rice Pest Model v2
+
+Framework:
+Flask
+
+Model:
+Pestora_Rice_MobileNetV2_Controlled
+
+Input:
+RGB image
+
+Input size:
+224 × 224
+
+Classes:
+12
+
+Decision threshold:
+0.104785
+
+Endpoints:
+
+GET /health
+    → API health and model status
+
+POST /predict
+    → Rice pest prediction
+
+Prediction response contains:
+
+✓ Predicted pest
+✓ Class ID
+✓ Confidence
+✓ Decision
+✓ Decision threshold
+✓ Top-3 predictions
+
+Decision rule:
+
+ACCEPT  when confidence >= 0.104785
+
+ABSTAIN when confidence < 0.104785
+
+Model status:
+
+✓ Controlled model loaded
+✓ No model training
+✓ No model modification
+✓ Validated threshold reused
+
+API integration status:
+
+READY

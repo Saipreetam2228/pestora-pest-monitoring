@@ -1,0 +1,780 @@
+image_path,true_class_id,true_pest,predicted_class_id,predicted_pest,confidence
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (589).jpg,0,Rice leaf roller,7,Rice stem fly,0.12718603
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (59).jpg,0,Rice leaf roller,7,Rice stem fly,0.12664513
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (590).jpg,0,Rice leaf roller,7,Rice stem fly,0.12838313
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (591).jpg,0,Rice leaf roller,7,Rice stem fly,0.12600961
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (592).jpg,0,Rice leaf roller,0,Rice leaf roller,0.11643711
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (593).jpg,0,Rice leaf roller,7,Rice stem fly,0.11880372
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (594).jpg,0,Rice leaf roller,7,Rice stem fly,0.1285035
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (595).jpg,0,Rice leaf roller,7,Rice stem fly,0.12853914
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (596).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.11764851
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (597).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.1278945
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (598).jpg,0,Rice leaf roller,7,Rice stem fly,0.13808922
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (599).jpg,0,Rice leaf roller,7,Rice stem fly,0.1391335
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (6).jpg,0,Rice leaf roller,2,Paddy stem maggot,0.14665382
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (60).jpg,0,Rice leaf roller,11,Thrips,0.12584108
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (600).jpg,0,Rice leaf roller,2,Paddy stem maggot,0.13129121
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (601).jpg,0,Rice leaf roller,7,Rice stem fly,0.1272464
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (602).jpg,0,Rice leaf roller,7,Rice stem fly,0.13673371
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (603).jpg,0,Rice leaf roller,7,Rice stem fly,0.123284586
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (604).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.13001767
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (61).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.14407523
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (62).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.12431877
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (63).jpg,0,Rice leaf roller,7,Rice stem fly,0.13038987
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (64).jpg,0,Rice leaf roller,7,Rice stem fly,0.13649431
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (65).jpg,0,Rice leaf roller,7,Rice stem fly,0.13972093
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (66).jpg,0,Rice leaf roller,7,Rice stem fly,0.1319512
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (67).jpg,0,Rice leaf roller,7,Rice stem fly,0.12499215
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (68).jpg,0,Rice leaf roller,7,Rice stem fly,0.12035688
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (69).jpg,0,Rice leaf roller,7,Rice stem fly,0.13065293
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (7).jpg,0,Rice leaf roller,11,Thrips,0.10823109
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (70).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.13249926
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (71).jpg,0,Rice leaf roller,8,Rice water weevil,0.17033139
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (72).jpg,0,Rice leaf roller,7,Rice stem fly,0.13618368
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (73).jpg,0,Rice leaf roller,7,Rice stem fly,0.12837912
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (74).jpg,0,Rice leaf roller,7,Rice stem fly,0.124914065
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (75).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.124703884
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (76).jpg,0,Rice leaf roller,7,Rice stem fly,0.11201194
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (77).jpg,0,Rice leaf roller,7,Rice stem fly,0.12145046
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (78).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.12922
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (79).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.13879852
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (8).jpg,0,Rice leaf roller,2,Paddy stem maggot,0.11709582
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (80).jpg,0,Rice leaf roller,7,Rice stem fly,0.1335377
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (81).jpg,0,Rice leaf roller,2,Paddy stem maggot,0.15208502
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (82).jpg,0,Rice leaf roller,7,Rice stem fly,0.13589385
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (83).jpg,0,Rice leaf roller,2,Paddy stem maggot,0.12760429
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (84).jpg,0,Rice leaf roller,7,Rice stem fly,0.13131857
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (85).jpg,0,Rice leaf roller,7,Rice stem fly,0.119721174
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (86).jpg,0,Rice leaf roller,2,Paddy stem maggot,0.13052209
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (87).jpg,0,Rice leaf roller,2,Paddy stem maggot,0.11714242
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (88).jpg,0,Rice leaf roller,7,Rice stem fly,0.13059647
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (89).jpg,0,Rice leaf roller,11,Thrips,0.12710439
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (9).jpg,0,Rice leaf roller,3,Asiatic rice borer,0.13571346
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (90).jpg,0,Rice leaf roller,7,Rice stem fly,0.124447785
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (91).jpg,0,Rice leaf roller,7,Rice stem fly,0.13130797
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (92).jpg,0,Rice leaf roller,2,Paddy stem maggot,0.1541707
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (93).jpg,0,Rice leaf roller,2,Paddy stem maggot,0.119741544
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (94).jpg,0,Rice leaf roller,7,Rice stem fly,0.12388891
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (95).jpg,0,Rice leaf roller,9,Rice leaf hopper,0.1159173
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (96).jpg,0,Rice leaf roller,7,Rice stem fly,0.12699085
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (97).jpg,0,Rice leaf roller,7,Rice stem fly,0.11761253
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (98).jpg,0,Rice leaf roller,7,Rice stem fly,0.13072199
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/0/0 (99).jpg,0,Rice leaf roller,11,Thrips,0.13100807
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (56).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.13492951
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (57).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.1358575
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (58).jpg,1,Rice leaf caterpillar,3,Asiatic rice borer,0.11755824
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (59).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.13404155
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (6).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.15335225
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (60).jpg,1,Rice leaf caterpillar,3,Asiatic rice borer,0.1503201
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (61).jpg,1,Rice leaf caterpillar,9,Rice leaf hopper,0.1176546
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (62).jpg,1,Rice leaf caterpillar,11,Thrips,0.14182329
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (63).jpg,1,Rice leaf caterpillar,8,Rice water weevil,0.13246104
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (64).jpg,1,Rice leaf caterpillar,11,Thrips,0.14202434
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (65).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.12047248
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (66).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.11795066
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (67).jpg,1,Rice leaf caterpillar,11,Thrips,0.12515724
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (68).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.13253313
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (69).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.1285339
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (7).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.13729647
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (70).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.13664874
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (71).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.110688806
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (72).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.11931083
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (73).jpg,1,Rice leaf caterpillar,9,Rice leaf hopper,0.17569087
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (74).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.12620842
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (75).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.14016026
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (76).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.11966815
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (77).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.12974338
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (78).jpg,1,Rice leaf caterpillar,11,Thrips,0.1373913
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (79).jpg,1,Rice leaf caterpillar,3,Asiatic rice borer,0.1408327
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (8).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.119938076
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (80).jpg,1,Rice leaf caterpillar,3,Asiatic rice borer,0.149158
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (81).jpg,1,Rice leaf caterpillar,3,Asiatic rice borer,0.1291257
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (82).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.12485888
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (83).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.12874779
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (84).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.1260657
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (85).jpg,1,Rice leaf caterpillar,3,Asiatic rice borer,0.1280517
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (86).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.11710852
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (87).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.13863304
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (88).jpg,1,Rice leaf caterpillar,3,Asiatic rice borer,0.13289654
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (89).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.13708214
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (9).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.14078476
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (90).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.116979115
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (91).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.13348258
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (92).jpg,1,Rice leaf caterpillar,11,Thrips,0.14121257
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (93).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.1356783
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (94).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.13460658
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (95).jpg,1,Rice leaf caterpillar,3,Asiatic rice borer,0.14009346
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (96).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.11592943
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (97).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.12982418
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (98).jpg,1,Rice leaf caterpillar,2,Paddy stem maggot,0.11728872
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/1/1 (99).jpg,1,Rice leaf caterpillar,7,Rice stem fly,0.11035654
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (7).jpg,2,Paddy stem maggot,7,Rice stem fly,0.13208167
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (70).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.12954511
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (71).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.13635097
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (72).jpg,2,Paddy stem maggot,11,Thrips,0.13514215
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (73).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.16068943
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (74).jpg,2,Paddy stem maggot,7,Rice stem fly,0.12465916
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (75).jpg,2,Paddy stem maggot,7,Rice stem fly,0.12493606
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (76).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.1602032
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (77).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.1274248
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (78).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.16166994
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (79).jpg,2,Paddy stem maggot,3,Asiatic rice borer,0.13312715
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (8).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.2712586
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (80).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.27293167
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (81).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.1287919
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (82).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.1658967
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (83).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.14980644
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (84).jpg,2,Paddy stem maggot,7,Rice stem fly,0.13124898
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (85).jpg,2,Paddy stem maggot,7,Rice stem fly,0.12515466
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (86).jpg,2,Paddy stem maggot,7,Rice stem fly,0.11848681
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (87).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.16737778
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (88).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.13629375
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (89).jpg,2,Paddy stem maggot,7,Rice stem fly,0.13332349
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (9).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.13406801
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (90).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.13349131
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (91).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.12846245
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (92).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.13719422
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (93).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.14097722
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (94).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.14544651
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (95).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.122959636
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (96).jpg,2,Paddy stem maggot,7,Rice stem fly,0.14212704
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (97).jpg,2,Paddy stem maggot,2,Paddy stem maggot,0.13479479
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (98).jpg,2,Paddy stem maggot,11,Thrips,0.14408876
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/2/2 (99).jpg,2,Paddy stem maggot,3,Asiatic rice borer,0.13537642
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (701).jpg,3,Asiatic rice borer,7,Rice stem fly,0.1327342
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (702).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.15464285
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (703).jpg,3,Asiatic rice borer,7,Rice stem fly,0.108595446
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (704).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.14087409
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (705).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.14113745
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (706).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13948123
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (707).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.14075097
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (708).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.1387996
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (709).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.13894428
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (71).jpg,3,Asiatic rice borer,11,Thrips,0.14718913
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (710).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13655035
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (711).jpg,3,Asiatic rice borer,7,Rice stem fly,0.14453095
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (712).jpg,3,Asiatic rice borer,7,Rice stem fly,0.14583173
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (713).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.12601022
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (714).jpg,3,Asiatic rice borer,7,Rice stem fly,0.12337137
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (715).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.12272214
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (716).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13762815
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (717).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.15042275
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (718).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.136916
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (719).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.13277724
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (72).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.12275477
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (720).jpg,3,Asiatic rice borer,7,Rice stem fly,0.137387
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (721).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.1534749
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (722).jpg,3,Asiatic rice borer,7,Rice stem fly,0.12841497
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (723).jpg,3,Asiatic rice borer,7,Rice stem fly,0.119737364
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (724).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.132301
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (725).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.13471489
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (726).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.15713768
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (727).jpg,3,Asiatic rice borer,7,Rice stem fly,0.12501104
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (728).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.12554228
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (729).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13342707
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (73).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.14086965
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (730).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.14874947
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (731).jpg,3,Asiatic rice borer,11,Thrips,0.11559983
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (732).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.14107546
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (733).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.1337918
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (734).jpg,3,Asiatic rice borer,7,Rice stem fly,0.14038129
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (735).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.1409097
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (736).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.137707
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (737).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.13403103
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (738).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13642116
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (739).jpg,3,Asiatic rice borer,7,Rice stem fly,0.14368895
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (74).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13183942
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (740).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.12634379
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (741).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.121375576
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (742).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.1324061
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (743).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13773048
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (744).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.15188237
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (75).jpg,3,Asiatic rice borer,0,Rice leaf roller,0.12537812
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (76).jpg,3,Asiatic rice borer,7,Rice stem fly,0.12838142
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (77).jpg,3,Asiatic rice borer,7,Rice stem fly,0.14475122
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (78).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.13037178
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (79).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13759312
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (8).jpg,3,Asiatic rice borer,7,Rice stem fly,0.12656577
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (80).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.13596292
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (81).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.13811913
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (82).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.14777856
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (83).jpg,3,Asiatic rice borer,11,Thrips,0.112471014
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (84).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.1624009
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (85).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.1518725
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (86).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.12973459
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (87).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.15275852
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (88).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.1199614
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (89).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.15389976
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (9).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.13745852
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (90).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.13935857
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (91).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.13168553
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (92).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13822828
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (93).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.13581523
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (94).jpg,3,Asiatic rice borer,7,Rice stem fly,0.1349632
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (95).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.14857267
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (96).jpg,3,Asiatic rice borer,3,Asiatic rice borer,0.15688232
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (97).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.1198248
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (98).jpg,3,Asiatic rice borer,7,Rice stem fly,0.13922143
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/3/3 (99).jpg,3,Asiatic rice borer,2,Paddy stem maggot,0.1386055
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (58).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.14799888
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (59).jpg,4,Yellow rice borer,7,Rice stem fly,0.12887108
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (6).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.15258177
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (60).jpg,4,Yellow rice borer,7,Rice stem fly,0.14778629
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (61).jpg,4,Yellow rice borer,7,Rice stem fly,0.13485032
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (62).jpg,4,Yellow rice borer,0,Rice leaf roller,0.11506124
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (63).jpg,4,Yellow rice borer,7,Rice stem fly,0.11760482
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (64).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.15396345
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (65).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.1427673
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (66).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.15471031
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (67).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.15190229
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (68).jpg,4,Yellow rice borer,7,Rice stem fly,0.1420458
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (69).jpg,4,Yellow rice borer,2,Paddy stem maggot,0.15435238
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (7).jpg,4,Yellow rice borer,7,Rice stem fly,0.12533453
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (70).jpg,4,Yellow rice borer,7,Rice stem fly,0.14218305
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (71).jpg,4,Yellow rice borer,7,Rice stem fly,0.122953594
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (72).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.15152432
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (73).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.1648406
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (74).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.13889354
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (75).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.16238852
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (76).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.14584039
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (77).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.14116716
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (78).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.15688083
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (79).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.14297806
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (8).jpg,4,Yellow rice borer,7,Rice stem fly,0.14209622
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (80).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.14636241
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (81).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.13369693
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (82).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.15698135
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (83).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.15689707
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (84).jpg,4,Yellow rice borer,7,Rice stem fly,0.13494632
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (85).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.14375357
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (86).jpg,4,Yellow rice borer,10,Rice shell pest,0.13584039
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (87).jpg,4,Yellow rice borer,9,Rice leaf hopper,0.16396864
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (88).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.13883193
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (89).jpg,4,Yellow rice borer,2,Paddy stem maggot,0.123238035
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (9).jpg,4,Yellow rice borer,7,Rice stem fly,0.11924308
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (90).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.15666859
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (91).jpg,4,Yellow rice borer,7,Rice stem fly,0.14279076
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (92).jpg,4,Yellow rice borer,2,Paddy stem maggot,0.1365126
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (93).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.13622113
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (94).jpg,4,Yellow rice borer,7,Rice stem fly,0.1408415
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (95).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.14210078
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (96).jpg,4,Yellow rice borer,7,Rice stem fly,0.13807864
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (97).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.13920009
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (98).jpg,4,Yellow rice borer,3,Asiatic rice borer,0.14239487
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/4/4 (99).jpg,4,Yellow rice borer,7,Rice stem fly,0.12264741
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (739).jpg,5,Rice gall midge,2,Paddy stem maggot,0.14985518
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (74).jpg,5,Rice gall midge,3,Asiatic rice borer,0.14102721
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (740).jpg,5,Rice gall midge,7,Rice stem fly,0.13584165
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (741).jpg,5,Rice gall midge,7,Rice stem fly,0.13436517
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (742).jpg,5,Rice gall midge,7,Rice stem fly,0.13593338
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (743).jpg,5,Rice gall midge,3,Asiatic rice borer,0.14120498
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (744).jpg,5,Rice gall midge,7,Rice stem fly,0.13175191
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (745).jpg,5,Rice gall midge,7,Rice stem fly,0.13791345
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (746).jpg,5,Rice gall midge,3,Asiatic rice borer,0.14021473
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (747).jpg,5,Rice gall midge,7,Rice stem fly,0.13361406
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (748).jpg,5,Rice gall midge,7,Rice stem fly,0.12825797
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (749).jpg,5,Rice gall midge,3,Asiatic rice borer,0.13339889
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (75).jpg,5,Rice gall midge,7,Rice stem fly,0.12965621
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (750).jpg,5,Rice gall midge,3,Asiatic rice borer,0.13475691
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (751).jpg,5,Rice gall midge,3,Asiatic rice borer,0.13797097
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (752).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13222925
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (753).jpg,5,Rice gall midge,7,Rice stem fly,0.13821767
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (754).jpg,5,Rice gall midge,7,Rice stem fly,0.12739347
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (755).jpg,5,Rice gall midge,7,Rice stem fly,0.12443713
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (756).jpg,5,Rice gall midge,2,Paddy stem maggot,0.129734
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (757).jpg,5,Rice gall midge,7,Rice stem fly,0.12936032
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (758).jpg,5,Rice gall midge,2,Paddy stem maggot,0.11532992
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (759).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13936521
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (76).jpg,5,Rice gall midge,3,Asiatic rice borer,0.12902665
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (760).jpg,5,Rice gall midge,7,Rice stem fly,0.12427963
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (761).jpg,5,Rice gall midge,7,Rice stem fly,0.13400112
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (762).jpg,5,Rice gall midge,7,Rice stem fly,0.13036108
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (763).jpg,5,Rice gall midge,7,Rice stem fly,0.12713392
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (764).jpg,5,Rice gall midge,2,Paddy stem maggot,0.12173028
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (765).jpg,5,Rice gall midge,7,Rice stem fly,0.13026567
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (766).jpg,5,Rice gall midge,7,Rice stem fly,0.13240895
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (767).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13819948
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (768).jpg,5,Rice gall midge,2,Paddy stem maggot,0.15476483
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (769).jpg,5,Rice gall midge,7,Rice stem fly,0.13247222
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (77).jpg,5,Rice gall midge,7,Rice stem fly,0.13834488
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (770).jpg,5,Rice gall midge,3,Asiatic rice borer,0.13909855
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (771).jpg,5,Rice gall midge,7,Rice stem fly,0.12610787
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (772).jpg,5,Rice gall midge,7,Rice stem fly,0.13193408
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (773).jpg,5,Rice gall midge,7,Rice stem fly,0.12939426
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (774).jpg,5,Rice gall midge,7,Rice stem fly,0.13332573
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (775).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13027279
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (776).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13149226
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (777).jpg,5,Rice gall midge,7,Rice stem fly,0.13136075
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (778).jpg,5,Rice gall midge,7,Rice stem fly,0.123751424
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (779).jpg,5,Rice gall midge,7,Rice stem fly,0.13274157
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (78).jpg,5,Rice gall midge,8,Rice water weevil,0.14224245
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (780).jpg,5,Rice gall midge,7,Rice stem fly,0.12282885
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (781).jpg,5,Rice gall midge,3,Asiatic rice borer,0.11778497
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (782).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13194917
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (783).jpg,5,Rice gall midge,2,Paddy stem maggot,0.12771866
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (784).jpg,5,Rice gall midge,7,Rice stem fly,0.13331333
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (785).jpg,5,Rice gall midge,7,Rice stem fly,0.12564287
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (786).jpg,5,Rice gall midge,2,Paddy stem maggot,0.12464791
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (787).jpg,5,Rice gall midge,7,Rice stem fly,0.12482967
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (788).jpg,5,Rice gall midge,7,Rice stem fly,0.1362599
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (789).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13576452
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (79).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13187021
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (790).jpg,5,Rice gall midge,2,Paddy stem maggot,0.14573352
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (8).jpg,5,Rice gall midge,7,Rice stem fly,0.12812544
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (80).jpg,5,Rice gall midge,7,Rice stem fly,0.12916084
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (81).jpg,5,Rice gall midge,7,Rice stem fly,0.12398624
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (82).jpg,5,Rice gall midge,7,Rice stem fly,0.13261265
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (83).jpg,5,Rice gall midge,7,Rice stem fly,0.13791284
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (84).jpg,5,Rice gall midge,3,Asiatic rice borer,0.12953657
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (85).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13025601
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (86).jpg,5,Rice gall midge,7,Rice stem fly,0.13370194
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (87).jpg,5,Rice gall midge,2,Paddy stem maggot,0.13013129
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (88).jpg,5,Rice gall midge,7,Rice stem fly,0.13167907
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (89).jpg,5,Rice gall midge,7,Rice stem fly,0.117392436
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (9).jpg,5,Rice gall midge,7,Rice stem fly,0.13658595
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (90).jpg,5,Rice gall midge,2,Paddy stem maggot,0.14465359
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (91).jpg,5,Rice gall midge,7,Rice stem fly,0.12932666
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (92).jpg,5,Rice gall midge,7,Rice stem fly,0.13307428
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (93).jpg,5,Rice gall midge,7,Rice stem fly,0.12943289
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (94).jpg,5,Rice gall midge,7,Rice stem fly,0.13255693
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (95).jpg,5,Rice gall midge,11,Thrips,0.14821035
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (96).jpg,5,Rice gall midge,7,Rice stem fly,0.12958996
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (97).jpg,5,Rice gall midge,11,Thrips,0.14209796
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (98).jpg,5,Rice gall midge,7,Rice stem fly,0.1329423
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/5/5 (99).jpg,5,Rice gall midge,2,Paddy stem maggot,0.12464741
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (73).jpg,6,Brown plant hopper,2,Paddy stem maggot,0.12940574
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (74).jpg,6,Brown plant hopper,7,Rice stem fly,0.13596565
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (75).jpg,6,Brown plant hopper,7,Rice stem fly,0.12793352
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (76).jpg,6,Brown plant hopper,2,Paddy stem maggot,0.13502304
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (77).jpg,6,Brown plant hopper,2,Paddy stem maggot,0.13347282
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (78).jpg,6,Brown plant hopper,3,Asiatic rice borer,0.14092961
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (79).jpg,6,Brown plant hopper,7,Rice stem fly,0.13819633
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (8).jpg,6,Brown plant hopper,7,Rice stem fly,0.12922023
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (80).jpg,6,Brown plant hopper,2,Paddy stem maggot,0.14286941
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (81).jpg,6,Brown plant hopper,7,Rice stem fly,0.12654242
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (82).jpg,6,Brown plant hopper,7,Rice stem fly,0.1339702
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (83).jpg,6,Brown plant hopper,7,Rice stem fly,0.11918042
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (84).jpg,6,Brown plant hopper,8,Rice water weevil,0.19753475
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (85).jpg,6,Brown plant hopper,2,Paddy stem maggot,0.12778933
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (86).jpg,6,Brown plant hopper,7,Rice stem fly,0.12347042
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (87).jpg,6,Brown plant hopper,7,Rice stem fly,0.12977381
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (88).jpg,6,Brown plant hopper,7,Rice stem fly,0.121918015
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (89).jpg,6,Brown plant hopper,2,Paddy stem maggot,0.15605219
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (9).jpg,6,Brown plant hopper,7,Rice stem fly,0.12521291
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (90).jpg,6,Brown plant hopper,7,Rice stem fly,0.13676503
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (91).jpg,6,Brown plant hopper,7,Rice stem fly,0.12928104
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (92).jpg,6,Brown plant hopper,2,Paddy stem maggot,0.17320086
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (93).jpg,6,Brown plant hopper,3,Asiatic rice borer,0.14146669
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (94).jpg,6,Brown plant hopper,2,Paddy stem maggot,0.15075888
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (95).jpg,6,Brown plant hopper,7,Rice stem fly,0.13294429
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (96).jpg,6,Brown plant hopper,7,Rice stem fly,0.13322607
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (97).jpg,6,Brown plant hopper,2,Paddy stem maggot,0.15211101
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (98).jpg,6,Brown plant hopper,7,Rice stem fly,0.13048624
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/6/6 (99).jpg,6,Brown plant hopper,11,Thrips,0.17363448
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (9).jpg,7,Rice stem fly,7,Rice stem fly,0.11517397
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (90).jpg,7,Rice stem fly,7,Rice stem fly,0.12836392
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (900).jpg,7,Rice stem fly,7,Rice stem fly,0.14625199
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (901).jpg,7,Rice stem fly,3,Asiatic rice borer,0.14726292
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (902).jpg,7,Rice stem fly,7,Rice stem fly,0.1344436
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (903).jpg,7,Rice stem fly,7,Rice stem fly,0.12926899
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (904).jpg,7,Rice stem fly,7,Rice stem fly,0.12581232
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (905).jpg,7,Rice stem fly,7,Rice stem fly,0.13318115
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (906).jpg,7,Rice stem fly,7,Rice stem fly,0.13849284
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (907).jpg,7,Rice stem fly,7,Rice stem fly,0.12705135
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (908).jpg,7,Rice stem fly,8,Rice water weevil,0.14993215
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (909).jpg,7,Rice stem fly,2,Paddy stem maggot,0.1480606
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (91).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13971126
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (910).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13725096
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (911).jpg,7,Rice stem fly,2,Paddy stem maggot,0.115342975
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (912).jpg,7,Rice stem fly,7,Rice stem fly,0.1376438
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (913).jpg,7,Rice stem fly,7,Rice stem fly,0.1354285
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (914).jpg,7,Rice stem fly,7,Rice stem fly,0.1370257
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (915).jpg,7,Rice stem fly,7,Rice stem fly,0.13277541
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (916).jpg,7,Rice stem fly,7,Rice stem fly,0.12481975
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (917).jpg,7,Rice stem fly,7,Rice stem fly,0.12788638
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (918).jpg,7,Rice stem fly,7,Rice stem fly,0.1422886
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (919).jpg,7,Rice stem fly,2,Paddy stem maggot,0.16625224
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (92).jpg,7,Rice stem fly,2,Paddy stem maggot,0.137809
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (920).jpg,7,Rice stem fly,2,Paddy stem maggot,0.13356549
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (921).jpg,7,Rice stem fly,2,Paddy stem maggot,0.1132344
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (922).jpg,7,Rice stem fly,7,Rice stem fly,0.1323174
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (923).jpg,7,Rice stem fly,3,Asiatic rice borer,0.118695825
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (924).jpg,7,Rice stem fly,2,Paddy stem maggot,0.13674358
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (925).jpg,7,Rice stem fly,7,Rice stem fly,0.12670897
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (926).jpg,7,Rice stem fly,7,Rice stem fly,0.1353137
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (927).jpg,7,Rice stem fly,7,Rice stem fly,0.12165309
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (928).jpg,7,Rice stem fly,2,Paddy stem maggot,0.13894424
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (929).jpg,7,Rice stem fly,7,Rice stem fly,0.13686131
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (93).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13728814
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (930).jpg,7,Rice stem fly,3,Asiatic rice borer,0.14351268
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (931).jpg,7,Rice stem fly,7,Rice stem fly,0.1251515
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (932).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13911718
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (933).jpg,7,Rice stem fly,7,Rice stem fly,0.11862798
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (934).jpg,7,Rice stem fly,7,Rice stem fly,0.13994625
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (935).jpg,7,Rice stem fly,11,Thrips,0.1253035
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (936).jpg,7,Rice stem fly,2,Paddy stem maggot,0.14303882
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (937).jpg,7,Rice stem fly,2,Paddy stem maggot,0.15218866
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (938).jpg,7,Rice stem fly,7,Rice stem fly,0.12006419
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (939).jpg,7,Rice stem fly,7,Rice stem fly,0.12434293
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (94).jpg,7,Rice stem fly,2,Paddy stem maggot,0.13485521
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (940).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13336422
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (941).jpg,7,Rice stem fly,7,Rice stem fly,0.13527279
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (942).jpg,7,Rice stem fly,7,Rice stem fly,0.13519086
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (943).jpg,7,Rice stem fly,2,Paddy stem maggot,0.12521227
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (944).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13577336
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (945).jpg,7,Rice stem fly,7,Rice stem fly,0.13203636
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (946).jpg,7,Rice stem fly,7,Rice stem fly,0.13948978
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (947).jpg,7,Rice stem fly,7,Rice stem fly,0.14369671
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (948).jpg,7,Rice stem fly,8,Rice water weevil,0.13181084
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (949).jpg,7,Rice stem fly,7,Rice stem fly,0.13159512
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (95).jpg,7,Rice stem fly,7,Rice stem fly,0.13378285
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (950).jpg,7,Rice stem fly,9,Rice leaf hopper,0.13242784
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (951).jpg,7,Rice stem fly,7,Rice stem fly,0.12783472
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (952).jpg,7,Rice stem fly,7,Rice stem fly,0.12353697
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (953).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13846187
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (954).jpg,7,Rice stem fly,7,Rice stem fly,0.13547766
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (955).jpg,7,Rice stem fly,2,Paddy stem maggot,0.12168709
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (956).jpg,7,Rice stem fly,7,Rice stem fly,0.13026235
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (957).jpg,7,Rice stem fly,2,Paddy stem maggot,0.15324025
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (958).jpg,7,Rice stem fly,7,Rice stem fly,0.12929459
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (959).jpg,7,Rice stem fly,7,Rice stem fly,0.1315856
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (96).jpg,7,Rice stem fly,2,Paddy stem maggot,0.12932076
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (960).jpg,7,Rice stem fly,7,Rice stem fly,0.12721513
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (961).jpg,7,Rice stem fly,7,Rice stem fly,0.13270009
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (962).jpg,7,Rice stem fly,7,Rice stem fly,0.13683596
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (963).jpg,7,Rice stem fly,7,Rice stem fly,0.1330243
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (964).jpg,7,Rice stem fly,2,Paddy stem maggot,0.12637182
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (965).jpg,7,Rice stem fly,7,Rice stem fly,0.14328341
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (966).jpg,7,Rice stem fly,7,Rice stem fly,0.14047225
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (967).jpg,7,Rice stem fly,7,Rice stem fly,0.11584643
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (968).jpg,7,Rice stem fly,7,Rice stem fly,0.13287367
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (969).jpg,7,Rice stem fly,10,Rice shell pest,0.120941795
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (97).jpg,7,Rice stem fly,7,Rice stem fly,0.13292493
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (970).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13628921
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (971).jpg,7,Rice stem fly,7,Rice stem fly,0.12225511
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (972).jpg,7,Rice stem fly,7,Rice stem fly,0.14088
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (973).jpg,7,Rice stem fly,2,Paddy stem maggot,0.15957813
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (974).jpg,7,Rice stem fly,7,Rice stem fly,0.14073594
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (975).jpg,7,Rice stem fly,7,Rice stem fly,0.1375366
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (976).jpg,7,Rice stem fly,7,Rice stem fly,0.12810048
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (977).jpg,7,Rice stem fly,2,Paddy stem maggot,0.16734837
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (978).jpg,7,Rice stem fly,9,Rice leaf hopper,0.18016785
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (979).jpg,7,Rice stem fly,7,Rice stem fly,0.12096719
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (98).jpg,7,Rice stem fly,7,Rice stem fly,0.14076921
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (980).jpg,7,Rice stem fly,3,Asiatic rice borer,0.14085495
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (981).jpg,7,Rice stem fly,3,Asiatic rice borer,0.14807177
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (982).jpg,7,Rice stem fly,7,Rice stem fly,0.14137046
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (983).jpg,7,Rice stem fly,8,Rice water weevil,0.15060025
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (984).jpg,7,Rice stem fly,7,Rice stem fly,0.12218024
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (985).jpg,7,Rice stem fly,3,Asiatic rice borer,0.14158438
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (986).jpg,7,Rice stem fly,7,Rice stem fly,0.13060325
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (987).jpg,7,Rice stem fly,2,Paddy stem maggot,0.13582295
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (988).jpg,7,Rice stem fly,7,Rice stem fly,0.14264753
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (989).jpg,7,Rice stem fly,7,Rice stem fly,0.1192432
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (99).jpg,7,Rice stem fly,7,Rice stem fly,0.13692133
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (990).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13972257
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (991).jpg,7,Rice stem fly,7,Rice stem fly,0.12558794
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (992).jpg,7,Rice stem fly,7,Rice stem fly,0.1263155
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (993).jpg,7,Rice stem fly,7,Rice stem fly,0.12782717
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (994).jpg,7,Rice stem fly,0,Rice leaf roller,0.12236042
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (995).jpg,7,Rice stem fly,2,Paddy stem maggot,0.1449085
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (996).jpg,7,Rice stem fly,7,Rice stem fly,0.12070605
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (997).jpg,7,Rice stem fly,3,Asiatic rice borer,0.13577409
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (998).jpg,7,Rice stem fly,7,Rice stem fly,0.12644495
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/7/7 (999).jpg,7,Rice stem fly,7,Rice stem fly,0.1370932
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (891).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13344176
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (892).jpg,8,Rice water weevil,2,Paddy stem maggot,0.16288799
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (893).jpg,8,Rice water weevil,7,Rice stem fly,0.13532206
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (894).jpg,8,Rice water weevil,7,Rice stem fly,0.12719879
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (895).jpg,8,Rice water weevil,2,Paddy stem maggot,0.1416529
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (896).jpg,8,Rice water weevil,7,Rice stem fly,0.12695818
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (897).jpg,8,Rice water weevil,7,Rice stem fly,0.13520719
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (898).jpg,8,Rice water weevil,8,Rice water weevil,0.15779483
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (899).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14731903
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (9).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13372244
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (90).jpg,8,Rice water weevil,7,Rice stem fly,0.1206309
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (900).jpg,8,Rice water weevil,2,Paddy stem maggot,0.1663549
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (901).jpg,8,Rice water weevil,2,Paddy stem maggot,0.12715992
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (902).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13373856
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (903).jpg,8,Rice water weevil,2,Paddy stem maggot,0.1431296
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (904).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14399494
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (905).jpg,8,Rice water weevil,2,Paddy stem maggot,0.12517598
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (906).jpg,8,Rice water weevil,7,Rice stem fly,0.12839259
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (907).jpg,8,Rice water weevil,2,Paddy stem maggot,0.114998706
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (908).jpg,8,Rice water weevil,8,Rice water weevil,0.1826362
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (909).jpg,8,Rice water weevil,7,Rice stem fly,0.12166453
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (91).jpg,8,Rice water weevil,2,Paddy stem maggot,0.12603933
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (910).jpg,8,Rice water weevil,3,Asiatic rice borer,0.12687027
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (911).jpg,8,Rice water weevil,7,Rice stem fly,0.13336831
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (912).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14168127
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (913).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14758338
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (914).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13549097
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (915).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14505556
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (916).jpg,8,Rice water weevil,8,Rice water weevil,0.12930802
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (917).jpg,8,Rice water weevil,11,Thrips,0.13114335
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (918).jpg,8,Rice water weevil,2,Paddy stem maggot,0.15550575
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (919).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14668417
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (92).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14394224
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (920).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14381036
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (921).jpg,8,Rice water weevil,11,Thrips,0.15260483
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (922).jpg,8,Rice water weevil,2,Paddy stem maggot,0.168066
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (923).jpg,8,Rice water weevil,2,Paddy stem maggot,0.17286299
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (924).jpg,8,Rice water weevil,7,Rice stem fly,0.12062156
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (925).jpg,8,Rice water weevil,2,Paddy stem maggot,0.1258688
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (926).jpg,8,Rice water weevil,2,Paddy stem maggot,0.12570086
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (927).jpg,8,Rice water weevil,3,Asiatic rice borer,0.14608587
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (928).jpg,8,Rice water weevil,2,Paddy stem maggot,0.140888
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (929).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13292955
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (93).jpg,8,Rice water weevil,3,Asiatic rice borer,0.11929554
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (930).jpg,8,Rice water weevil,7,Rice stem fly,0.124259636
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (931).jpg,8,Rice water weevil,7,Rice stem fly,0.12922935
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (932).jpg,8,Rice water weevil,8,Rice water weevil,0.18179178
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (933).jpg,8,Rice water weevil,7,Rice stem fly,0.1191913
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (934).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14947252
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (935).jpg,8,Rice water weevil,7,Rice stem fly,0.13665642
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (936).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13224286
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (937).jpg,8,Rice water weevil,7,Rice stem fly,0.12048353
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (938).jpg,8,Rice water weevil,7,Rice stem fly,0.1300089
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (939).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13752988
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (94).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13866626
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (940).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14645672
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (941).jpg,8,Rice water weevil,11,Thrips,0.14394513
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (942).jpg,8,Rice water weevil,7,Rice stem fly,0.13079128
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (943).jpg,8,Rice water weevil,7,Rice stem fly,0.13668033
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (944).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14805086
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (945).jpg,8,Rice water weevil,11,Thrips,0.12844999
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (946).jpg,8,Rice water weevil,2,Paddy stem maggot,0.17166235
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (947).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13234854
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (948).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13827668
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (949).jpg,8,Rice water weevil,7,Rice stem fly,0.122686304
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (95).jpg,8,Rice water weevil,2,Paddy stem maggot,0.1396309
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (950).jpg,8,Rice water weevil,3,Asiatic rice borer,0.14844261
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (951).jpg,8,Rice water weevil,11,Thrips,0.1259165
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (952).jpg,8,Rice water weevil,8,Rice water weevil,0.11860417
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (953).jpg,8,Rice water weevil,8,Rice water weevil,0.22532195
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (954).jpg,8,Rice water weevil,2,Paddy stem maggot,0.1362303
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (955).jpg,8,Rice water weevil,2,Paddy stem maggot,0.12864627
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (956).jpg,8,Rice water weevil,2,Paddy stem maggot,0.1263431
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (957).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13733374
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (958).jpg,8,Rice water weevil,2,Paddy stem maggot,0.12796599
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (959).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13935116
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (96).jpg,8,Rice water weevil,7,Rice stem fly,0.12684944
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (960).jpg,8,Rice water weevil,2,Paddy stem maggot,0.133957
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (961).jpg,8,Rice water weevil,2,Paddy stem maggot,0.16088456
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (962).jpg,8,Rice water weevil,2,Paddy stem maggot,0.16094513
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (963).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14837469
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (964).jpg,8,Rice water weevil,2,Paddy stem maggot,0.1466831
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (965).jpg,8,Rice water weevil,7,Rice stem fly,0.13605385
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (966).jpg,8,Rice water weevil,2,Paddy stem maggot,0.16000828
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (967).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14301091
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (968).jpg,8,Rice water weevil,7,Rice stem fly,0.13759184
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (969).jpg,8,Rice water weevil,2,Paddy stem maggot,0.11676815
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (97).jpg,8,Rice water weevil,7,Rice stem fly,0.12952475
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (970).jpg,8,Rice water weevil,7,Rice stem fly,0.13949497
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (971).jpg,8,Rice water weevil,2,Paddy stem maggot,0.12337246
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (972).jpg,8,Rice water weevil,7,Rice stem fly,0.12547879
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (973).jpg,8,Rice water weevil,7,Rice stem fly,0.13545017
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (974).jpg,8,Rice water weevil,8,Rice water weevil,0.16901898
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (975).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14942427
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (976).jpg,8,Rice water weevil,7,Rice stem fly,0.10965348
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (977).jpg,8,Rice water weevil,11,Thrips,0.1536588
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (978).jpg,8,Rice water weevil,11,Thrips,0.13999699
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (979).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14345115
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (98).jpg,8,Rice water weevil,7,Rice stem fly,0.12982444
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (980).jpg,8,Rice water weevil,3,Asiatic rice borer,0.12418557
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (981).jpg,8,Rice water weevil,8,Rice water weevil,0.1270209
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (982).jpg,8,Rice water weevil,8,Rice water weevil,0.13983773
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (983).jpg,8,Rice water weevil,7,Rice stem fly,0.119576104
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (984).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13382
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (985).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14273375
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (986).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13477616
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (987).jpg,8,Rice water weevil,7,Rice stem fly,0.118339516
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (988).jpg,8,Rice water weevil,2,Paddy stem maggot,0.17533548
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (989).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13842955
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (99).jpg,8,Rice water weevil,2,Paddy stem maggot,0.12496134
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (990).jpg,8,Rice water weevil,2,Paddy stem maggot,0.116666205
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (991).jpg,8,Rice water weevil,3,Asiatic rice borer,0.12580979
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (992).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13026844
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (993).jpg,8,Rice water weevil,2,Paddy stem maggot,0.12889913
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (994).jpg,8,Rice water weevil,2,Paddy stem maggot,0.13416842
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (995).jpg,8,Rice water weevil,2,Paddy stem maggot,0.17103508
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (996).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14750877
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (997).jpg,8,Rice water weevil,2,Paddy stem maggot,0.14326586
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (998).jpg,8,Rice water weevil,0,Rice leaf roller,0.1122167
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/8/8 (999).jpg,8,Rice water weevil,2,Paddy stem maggot,0.15220602
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (653).jpg,9,Rice leaf hopper,0,Rice leaf roller,0.12260651
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (654).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13160467
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (655).jpg,9,Rice leaf hopper,11,Thrips,0.124553725
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (656).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13931546
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (657).jpg,9,Rice leaf hopper,11,Thrips,0.13114691
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (658).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.14539969
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (659).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12385655
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (66).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12346146
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (660).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12847078
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (661).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.15753978
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (662).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.12419753
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (663).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13865405
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (664).jpg,9,Rice leaf hopper,11,Thrips,0.13223234
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (665).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13959347
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (666).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13802655
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (667).jpg,9,Rice leaf hopper,11,Thrips,0.11429389
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (668).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13873763
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (669).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13396093
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (67).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.1413037
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (670).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13587822
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (671).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12354285
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (672).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13591407
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (673).jpg,9,Rice leaf hopper,11,Thrips,0.11783416
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (674).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.1493483
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (675).jpg,9,Rice leaf hopper,7,Rice stem fly,0.1364834
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (676).jpg,9,Rice leaf hopper,11,Thrips,0.12430301
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (677).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13488378
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (678).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.1388524
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (679).jpg,9,Rice leaf hopper,11,Thrips,0.11550824
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (68).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12535508
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (680).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13088444
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (681).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.1419541
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (682).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13682719
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (683).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12820272
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (684).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13390186
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (685).jpg,9,Rice leaf hopper,11,Thrips,0.12824678
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (69).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13682105
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (7).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.14536625
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (70).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.1354396
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (71).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12696822
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (72).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.13011737
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (73).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12811503
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (74).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.13419852
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (75).jpg,9,Rice leaf hopper,7,Rice stem fly,0.14071164
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (76).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.12836617
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (77).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.13880809
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (78).jpg,9,Rice leaf hopper,7,Rice stem fly,0.1282541
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (79).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13920178
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (8).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13237761
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (80).jpg,9,Rice leaf hopper,0,Rice leaf roller,0.118307374
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (81).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13191704
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (82).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.14074479
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (83).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12818421
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (84).jpg,9,Rice leaf hopper,7,Rice stem fly,0.15365423
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (85).jpg,9,Rice leaf hopper,8,Rice water weevil,0.17378299
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (86).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.12870792
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (87).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.12868133
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (88).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.1319623
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (89).jpg,9,Rice leaf hopper,7,Rice stem fly,0.12461088
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (9).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13418162
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (90).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13529222
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (91).jpg,9,Rice leaf hopper,9,Rice leaf hopper,0.28936034
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (92).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13966763
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (93).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.13250485
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (94).jpg,9,Rice leaf hopper,2,Paddy stem maggot,0.14767843
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (95).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13757317
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (96).jpg,9,Rice leaf hopper,7,Rice stem fly,0.13602896
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (97).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.14533827
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (98).jpg,9,Rice leaf hopper,3,Asiatic rice borer,0.13766962
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/9/9 (99).jpg,9,Rice leaf hopper,11,Thrips,0.14683878
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (56).jpg,10,Rice shell pest,7,Rice stem fly,0.12921186
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (57).jpg,10,Rice shell pest,3,Asiatic rice borer,0.12817565
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (58).jpg,10,Rice shell pest,2,Paddy stem maggot,0.13397606
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (59).jpg,10,Rice shell pest,7,Rice stem fly,0.13306448
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (6).jpg,10,Rice shell pest,7,Rice stem fly,0.12666227
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (60).jpg,10,Rice shell pest,2,Paddy stem maggot,0.12281402
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (61).jpg,10,Rice shell pest,2,Paddy stem maggot,0.13183837
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (62).jpg,10,Rice shell pest,2,Paddy stem maggot,0.14204684
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (63).jpg,10,Rice shell pest,2,Paddy stem maggot,0.15695351
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (64).jpg,10,Rice shell pest,2,Paddy stem maggot,0.12460542
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (65).jpg,10,Rice shell pest,2,Paddy stem maggot,0.12077914
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (66).jpg,10,Rice shell pest,7,Rice stem fly,0.121787444
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (67).jpg,10,Rice shell pest,7,Rice stem fly,0.13083607
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (68).jpg,10,Rice shell pest,8,Rice water weevil,0.1532042
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (69).jpg,10,Rice shell pest,7,Rice stem fly,0.13217016
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (7).jpg,10,Rice shell pest,7,Rice stem fly,0.13725986
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (70).jpg,10,Rice shell pest,7,Rice stem fly,0.12362464
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (71).jpg,10,Rice shell pest,2,Paddy stem maggot,0.12679845
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (72).jpg,10,Rice shell pest,7,Rice stem fly,0.122333884
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (73).jpg,10,Rice shell pest,7,Rice stem fly,0.13877968
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (74).jpg,10,Rice shell pest,7,Rice stem fly,0.1318675
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (75).jpg,10,Rice shell pest,2,Paddy stem maggot,0.13251281
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (76).jpg,10,Rice shell pest,7,Rice stem fly,0.13096234
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (77).jpg,10,Rice shell pest,2,Paddy stem maggot,0.12543659
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (78).jpg,10,Rice shell pest,7,Rice stem fly,0.1339521
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (79).jpg,10,Rice shell pest,2,Paddy stem maggot,0.1303397
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (8).jpg,10,Rice shell pest,2,Paddy stem maggot,0.13041878
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (80).jpg,10,Rice shell pest,7,Rice stem fly,0.13710569
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (81).jpg,10,Rice shell pest,7,Rice stem fly,0.13058348
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (82).jpg,10,Rice shell pest,7,Rice stem fly,0.13297221
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (83).jpg,10,Rice shell pest,7,Rice stem fly,0.14098203
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (84).jpg,10,Rice shell pest,2,Paddy stem maggot,0.116721965
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (85).jpg,10,Rice shell pest,3,Asiatic rice borer,0.1518599
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (86).jpg,10,Rice shell pest,7,Rice stem fly,0.12534381
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (87).jpg,10,Rice shell pest,7,Rice stem fly,0.12024823
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (88).jpg,10,Rice shell pest,2,Paddy stem maggot,0.14414474
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (89).jpg,10,Rice shell pest,2,Paddy stem maggot,0.12732592
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (9).jpg,10,Rice shell pest,7,Rice stem fly,0.13896908
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (90).jpg,10,Rice shell pest,7,Rice stem fly,0.12083425
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (91).jpg,10,Rice shell pest,7,Rice stem fly,0.12995033
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (92).jpg,10,Rice shell pest,7,Rice stem fly,0.121587224
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (93).jpg,10,Rice shell pest,7,Rice stem fly,0.12622127
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (94).jpg,10,Rice shell pest,7,Rice stem fly,0.13311832
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (95).jpg,10,Rice shell pest,11,Thrips,0.1541579
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (96).jpg,10,Rice shell pest,11,Thrips,0.13712865
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (97).jpg,10,Rice shell pest,8,Rice water weevil,0.15171136
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (98).jpg,10,Rice shell pest,7,Rice stem fly,0.13793384
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/10/10 (99).jpg,10,Rice shell pest,7,Rice stem fly,0.12223422
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (569).jpg,11,Thrips,7,Rice stem fly,0.13469844
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (57).jpg,11,Thrips,7,Rice stem fly,0.12397418
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (570).jpg,11,Thrips,2,Paddy stem maggot,0.16860448
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (571).jpg,11,Thrips,2,Paddy stem maggot,0.15002738
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (572).jpg,11,Thrips,7,Rice stem fly,0.12098445
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (573).jpg,11,Thrips,7,Rice stem fly,0.11537756
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (574).jpg,11,Thrips,2,Paddy stem maggot,0.1312121
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (575).jpg,11,Thrips,2,Paddy stem maggot,0.12474562
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (576).jpg,11,Thrips,11,Thrips,0.15235418
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (577).jpg,11,Thrips,7,Rice stem fly,0.12513483
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (578).jpg,11,Thrips,7,Rice stem fly,0.13335496
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (579).jpg,11,Thrips,2,Paddy stem maggot,0.12320153
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (58).jpg,11,Thrips,3,Asiatic rice borer,0.13960886
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (59).jpg,11,Thrips,2,Paddy stem maggot,0.14220488
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (6).jpg,11,Thrips,2,Paddy stem maggot,0.12618598
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (60).jpg,11,Thrips,7,Rice stem fly,0.120228365
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (61).jpg,11,Thrips,3,Asiatic rice borer,0.1279231
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (62).jpg,11,Thrips,2,Paddy stem maggot,0.1332675
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (63).jpg,11,Thrips,7,Rice stem fly,0.117807105
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (64).jpg,11,Thrips,7,Rice stem fly,0.12458066
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (65).jpg,11,Thrips,2,Paddy stem maggot,0.1683466
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (66).jpg,11,Thrips,2,Paddy stem maggot,0.14612702
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (67).jpg,11,Thrips,3,Asiatic rice borer,0.13262998
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (68).jpg,11,Thrips,2,Paddy stem maggot,0.15232976
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (69).jpg,11,Thrips,2,Paddy stem maggot,0.16285042
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (7).jpg,11,Thrips,2,Paddy stem maggot,0.11053803
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (70).jpg,11,Thrips,11,Thrips,0.15491007
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (71).jpg,11,Thrips,7,Rice stem fly,0.13476664
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (72).jpg,11,Thrips,7,Rice stem fly,0.13210574
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (73).jpg,11,Thrips,7,Rice stem fly,0.13581851
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (74).jpg,11,Thrips,3,Asiatic rice borer,0.11614096
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (75).jpg,11,Thrips,7,Rice stem fly,0.13054301
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (76).jpg,11,Thrips,2,Paddy stem maggot,0.15711968
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (77).jpg,11,Thrips,2,Paddy stem maggot,0.15757892
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (78).jpg,11,Thrips,7,Rice stem fly,0.13817103
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (79).jpg,11,Thrips,2,Paddy stem maggot,0.12420072
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (8).jpg,11,Thrips,2,Paddy stem maggot,0.17377229
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (80).jpg,11,Thrips,7,Rice stem fly,0.1291863
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (81).jpg,11,Thrips,2,Paddy stem maggot,0.16544688
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (82).jpg,11,Thrips,3,Asiatic rice borer,0.1330359
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (83).jpg,11,Thrips,3,Asiatic rice borer,0.13435449
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (84).jpg,11,Thrips,7,Rice stem fly,0.12969768
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (85).jpg,11,Thrips,2,Paddy stem maggot,0.12338618
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (86).jpg,11,Thrips,2,Paddy stem maggot,0.11425345
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (87).jpg,11,Thrips,7,Rice stem fly,0.12365432
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (88).jpg,11,Thrips,11,Thrips,0.11812878
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (89).jpg,11,Thrips,2,Paddy stem maggot,0.15002723
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (9).jpg,11,Thrips,3,Asiatic rice borer,0.12914413
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (90).jpg,11,Thrips,2,Paddy stem maggot,0.1335747
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (91).jpg,11,Thrips,7,Rice stem fly,0.12217944
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (92).jpg,11,Thrips,3,Asiatic rice borer,0.13638516
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (93).jpg,11,Thrips,11,Thrips,0.13267936
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (94).jpg,11,Thrips,7,Rice stem fly,0.12915036
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (95).jpg,11,Thrips,2,Paddy stem maggot,0.16771767
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (96).jpg,11,Thrips,7,Rice stem fly,0.13099226
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (97).jpg,11,Thrips,2,Paddy stem maggot,0.15936184
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (98).jpg,11,Thrips,11,Thrips,0.16294031
+/kaggle/input/datasets/mathumithram/rice-pest-detection/preprocessedDataset/11/11 (99).jpg,11,Thrips,2,Paddy stem maggot,0.1795264
